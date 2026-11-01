@@ -1,0 +1,141 @@
+{
+  "audit_date": "2026-11-01",
+  "scope": "Read-only static inspection of collaborator production sources and saved artifacts; no scientific program execution, no remote writes",
+  "collaborator_identity_evidence": "/mnt/WG1/j.fagnoni/OS_CT_directory/NLO_BFM/CTs_no_quark_mixing/dMf143/g_only/Numerical.nb:34-44 contains /Users/justinfagnoni/Dropbox/UMass Amherst and /Users/justinfagnoni/ABISS_beta paths",
+  "mass_prescription": {
+    "conclusion": "Original ABISS generation does not use the agent's external-spinor helper. The massless external kinematics and native SetZeroMassParticles rules act at different stages; both are present in real production scripts.",
+    "evidence": [
+      {"path": "/mnt/WG1/j.fagnoni/2L_Tran_g_Z/input/kinematics.m", "lines": "13-19", "finding": "SP[p1,p1]=SP[p2,p2]=0, outgoing mb^2, s/t/u constraints"},
+      {"path": "/mnt/WG1/j.fagnoni/2L_Tran_g_Z/00_generate_amplitudes.wl", "lines": "9,41", "finding": "zeroMass includes mu,md,mc,ms,me -> 0 and is passed to SetZeroMassParticles"},
+      {"path": "/home/ziyanghuang/ABISS/Abiss-main/Abiss.m", "lines": "355,786,1102,1110-1111,1475", "finding": "SetZeroMassParticles stores zeroMassSub; ExtractAmplitude does not do mass replacement; AmpSquare maps ME to me and applies zeroMassSub to both amplitudes"},
+      {"path": "/mnt/WG1/j.fagnoni/2L_Tran_g_Z_from_home/feynArts_amplitudes/BornAmplitudes.m", "lines": "2,6,15,19", "finding": "Saved FeynArts Born still contains DiracSpinor[...,ME]"}
+    ],
+    "backend_change": "Use native process cards, kinematics and SetZeroMassParticles as authoritative inputs; remove the invented helper from the claimed historical workflow. Do not assert that kinematics alone changes every spinor or propagator mass."
+  },
+  "closed_electron_department": {
+    "root": "/mnt/WG1/j.fagnoni/EW_QCD_BFM_WORK/NNLO/factorizable/se1L+vtx1L_vtx1L/VV+eeV_bbg/VVeL_bbg",
+    "generation": {"file": "00_generate_amplitudes.wl", "lines": "9,13,19,24,27,33-36,41", "finding": "External F[2,{2}] (muon label), mm->0 rather than me->0, NoMuonScalarCoupling, selected two-loop topologies 103/237 and internal electron F[2,{1}]"},
+    "stage_10_metadata": {"file": "10_ampsquare_export.wl", "lines": "9,31,45-46,65-69", "finding": "Correct mm->0; prc metadata says first-generation external fermion, but loaded saved amplitudes carry MM and neutral-current couplings. AmpSquare consumes these amplitudes rather than regenerating them."},
+    "saved_artifacts": [
+      {"file": "feynArts_amplitudes/BornAmplitudes.m", "finding": "External MM, generation-independent neutral couplings gAl/gZlL/gZlR"},
+      {"file": "interferences/dim4/Contribution_1_1.m", "bytes": 18306, "lines": "3-5", "finding": "Closed-loop KiraPropagator[q2,me] and KiraPropagator[-p1-p2+q2,me], explicit me^2 terms; mm/MM absent"},
+      {"file": "kira_input/dim4/Contribution_1_1.m", "bytes": 29680, "lines": "4", "finding": "userIntegral[BOX$C2$1708,{mb,me},...] retains internal electron mass"}
+    ],
+    "why_metadata_difference_not_yet_a_physics_bug": "In the inspected ABISS source SetProcess stores userProcess; AmpSquare uses it for spin averaging, external leg counts, momentum routing/read-point defaults and color-index bookkeeping. Actual couplings come from loaded amplitudes. Both external generations are charged leptons with the same neutral-current couplings and massless external approximation in this selected department.",
+    "source_evidence": [
+      {"path": "/home/ziyanghuang/ABISS/Abiss-main/Abiss.m", "lines": "252-253,529-538,834-837,937-951,1081,1091,1397,1448,1480"},
+      {"path": "/home/ziyanghuang/ABISS/ABISS_beta-main/FeynArts-3.12/Models/SMbgf_Anglerfish_Modified.mod", "lines": "770,779,791,803", "finding": "Neutral-current charged-lepton couplings generation-independent apart from IndexDelta"}
+    ],
+    "limit": "Do not generalize the external-muon labeling trick to arbitrary flavor-dependent Yukawa couplings, counterterms or processes. Unify stage metadata in a future native adapter, with regression comparison first."
+  },
+  "native_nlo_self_energy_baseline": {
+    "root": "/mnt/WG1/j.fagnoni/EW_QCD_BFM_WORK/NLO/se/se1L/VV",
+    "files": [
+      {"file": "VVeL/result_dim4.m", "bytes": 69244},
+      {"file": "VVeL/result_dim6.m", "bytes": 1217},
+      {"file": "VVnoeL/result_dim4.m", "bytes": 539645},
+      {"file": "VVnoeL/result_dim6.m", "bytes": 12601}
+    ],
+    "mtime": "2026-04-29",
+    "conclusion": "Bare neutral self energies are available as original production results. Agent baseline_manifest missing status is stale. No need to reconstruct them from factorizable two-loop amplitudes for the primary production route; reconstruction can remain a separate cross-check.",
+    "gap": "These copied NLO directories contain result files only; local generating scripts/inputs are not present in the same directories."
+  },
+  "counterterms": {
+    "available_numeric_libraries": [
+      {"path": "/mnt/WG1/j.fagnoni/OS_CT_reps/1LCT_BFM/EW/1LCT_EW.m", "bytes": 232698, "parameters": "de1,dMWsq1,dMZsq1,dMf1[4,3],dZfL/R1[4,3,3],dZfL/R1[2,1,1]"},
+      {"path": "/mnt/WG1/j.fagnoni/OS_CT_reps/1LCT_BFM/EW+QCD/1LCT_EW+QCD.m", "bytes": 243889, "parameters": "Same plus QCD terms and dMf1[3,3]"},
+      {"path": "/mnt/WG1/j.fagnoni/OS_CT_reps/1LCT_BFM/QCD/1LCT_QCD.m", "bytes": 11421, "parameters": "dMf1[3,3],dMf1[4,3],dZfL/R1[4,3,3]"},
+      {"path": "/mnt/WG1/j.fagnoni/OS_CT_reps/2LCT_BFM/EW_QCD/2LCT_EW_QCD.m", "bytes": 2127673, "parameters": "de2,dMWsq2,dMZsq2,dMf2[4,3],dZfL/R2[4,3,3]"}
+    ],
+    "availability_qualification": "Numerical masses are already specialized; coupling factors, epsilon and Log[mu] remain. This is not a general arbitrary-process CT generator. Full top EW mass and field CTs are not supplied by these bbbar-oriented lists.",
+    "available_derivation_material": [
+      "OS_CT_directory/NLO_BFM/CTs_no_quark_mixing and NNLO_EW_QCD_BFM/CTs_no_quark_mixing contain component Coeffs.m, Masters.m, Numerical.m and derivation/evaluation notebooks.",
+      "dMZsq1/F_only/F_only.nb:63-71 evaluates self energy at p1sq=mz^2 and exports coefficients/masters.",
+      "dMf143/g_only/Numerical.nb:139-156 forms Series[Plus@@(coeffs*masters)/.repAMFlow,{epsilon,0,2}], substitutes coupling/mass conventions and evaluates at 70 digits; 377-378 exports Numerical.m."
+    ],
+    "missing_upstream_at_referenced_locations": [
+      "OS_CT_directory/NLO_BFM/self_energies and associated original self-energy-generating files are absent from this copied server CT tree.",
+      "OS_CT_directory/NLO_BFM/AMFlow_MIs/bottom_SE/OS_MI_replacement/OS_MI_rep.m referenced by original Mac notebooks is absent here.",
+      "The notebooks reference /Users/justinfagnoni/... original Mac inputs. Presence of numerical component outputs does not prove all inputs needed for from-zero regeneration are available on this server."
+    ],
+    "available_model_relations": {
+      "path": "/home/ziyanghuang/ABISS/ABISS_beta-main/FeynArts-3.12/Models/SMbgf_Anglerfish_Modified.mod",
+      "lines": "1452-1482",
+      "finding": "MassRC, FieldRC, dMZsq1, dMWsq1, dZAA1, background-field mixing relations, dTH1=TadpoleRC[S[10]], dZe1=-dZAA1/2 exist. The model is not missing."
+    },
+    "finite_hadronic_convention_gap": {
+      "older": {"path": "/mnt/WG1/j.fagnoni/OS_CT_directory/NLO_BFM/CTs_no_quark_mixing/dZe1/full_result/Numerical.m", "line": 7, "mtime": "2026-07-01", "term": "-EL^2 HoldForm[DeltaAlphaHad5/ELsq]/2"},
+      "current": {"path": "/mnt/WG1/j.fagnoni/OS_CT_reps/1LCT_BFM/EW/1LCT_EW.m", "line": 6, "mtime": "2026-09-21", "term": "de1 includes +EL^3 HoldForm[DeltaAlphaHad5/alpha]/(8 Pi); consumers use dZe1=de1/EL"},
+      "status": "Apparent sign/convention/version difference requires author/definition or assembly-source resolution. Do not assert an error or that old Numerical.m exactly generated the current replacement list."
+    }
+  },
+  "normalization": {
+    "color_roots": [
+      "/mnt/WG1/j.fagnoni/EW_QCD_BFM_WORK/NNLO/vtx/vtx2L/bbgA",
+      "/mnt/WG1/j.fagnoni/EW_QCD_BFM_WORK_color_sum/NNLO/vtx/vtx2L/bbgA"
+    ],
+    "color_evidence": "Generation 00 lines13/27 uses o1,o2 versus o,o. 10 scripts and kinematics are identical. Saved two-loop amplitudes match textually after color-label replacement. Born matches after color-label replacement and removal of IndexDelta[o1,o2]. First interference term is exactly factor3 different after stripping fixed external color: ordinary coefficient /(3 s^2) times IndexDelta*SUNT, color_sum coefficient /s^2 with external color heads absent.",
+    "limit": "Only structural/text comparison and one representative interference term checked, not a full symbolic equality. A color_sum directory name is insufficient to establish consistent Born/loop/CT color convention.",
+    "ordered_interference": "/home/ziyanghuang/ABISS/Abiss-main/Abiss.m:1499-1501 applies extraFactor then returns result, without taking 2 Re. Inspected consumers strip external colors and coupling coefficients without an additional 2 Re/Nc at that layer. Complex ordered interference is not directly a cross section.",
+    "complex_mass": "Representative evaluation.wl defines mw,mz and independent conjugate mwC,mzC; cw=mw/mz and sw=Sqrt[1-cw^2] have separate conjugate replacements. Preserve these symbols and exact mass inputs."
+  },
+  "ir_convention": {
+    "path": "/mnt/WG1/j.fagnoni/EW_QCD_BFM_WORK/NNLO/eebb_numerical_results/s_6561_t_minus_956/vtx/bbgV+S/evaluation.wl",
+    "lines": "96-117",
+    "finding": "Uses (s/mu^2)^(-epsilon) times massive final-state logarithmic IR kernels, mu -> sqrt(4 Pi/exp(EulerGamma))*mu, lower-loop amplitudes including dimension-shift contributions, then Series through epsilon^0. Thus the subtracted operator contains finite expansion terms; not automatically the same finite convention as the agent's minimal-Laurent-poles subtraction.",
+    "backend_change": "Represent the subtraction convention explicitly, compare pole coefficients first, and derive any finite conversion before comparing finite remainders.",
+    "historical_aggregator_gap": "/mnt/WG1/j.fagnoni/EW_QCD_BFM_WORK/NNLO/eebb_numerical_results/s_6561_t_minus_956/full_result/eps_power_coeffs.wl:7-9 uses WWg UVfinite_no_dim8; historical full_result assembly must not be mistaken for the completed latest Dim8 coverage."
+  },
+  "stored_crosscheck": {
+    "path": "/mnt/WG1/j.fagnoni/OS_CT_directory/NNLO_EW_QCD_BFM/CTs_no_quark_mixing/dMf243/Jiang_result/TEST_QCD.nb",
+    "lines": "528-538,646,721,752-762,825-835",
+    "finding": "Stored comparison between locally assembled one-loop CT insertions and Jiang MB1LCTQCDN/NS expressions. Displayed epsilon^-1 and finite residuals roughly 1e-17 to 1e-16; epsilon^-2 zero at about23-digit precision. Existing notebook evidence, not rerun."
+  },
+  "golden_candidates": [
+    {
+      "name": "Native closed-electron mass preservation",
+      "expected": "Saved VVeL_bbg Born/two-loop external MM becomes massless via native mm->0, while reduced coefficients retain me and integral family masses {mb,me}; exact structural checks before numerical comparison"
+    },
+    {
+      "name": "Four original NLO neutral self-energy results",
+      "expected": "Consume original VVeL/VVnoeL D4/D6 results at identical kinematics, mass/coupling and normalization conventions; compare with agent independent algebra reconstruction, recognizing shared MI/CT inputs"
+    },
+    {
+      "name": "Fixed color versus color sum",
+      "expected": "For this color-diagonal e+e- -> bbbar process, consistently color-summed Born and interferences should equal Nc times the matching fixed-color quantities; check Born, bare loops and CTs together, and apply 2 Re only at the observable layer"
+    },
+    {
+      "name": "Original NNLO self-energy finite artifact",
+      "path": "/mnt/WG1/j.fagnoni/EW_QCD_BFM_WORK/NNLO/se/full_result/VV_s_6561_t_minus_956_together_300_100/UVfinite.m",
+      "bytes": 301,
+      "value_approx": "0.2002238688744977522 - 0.04184061992621349650 I",
+      "evidence": "pole_test_3.wl:69 exports coupling-stripped EL^6 GS^2 coefficient; logs/master.log records 2026-08-31 completion"
+    },
+    {
+      "name": "Original factorizable pole cancellation artifact",
+      "path": "/mnt/WG1/j.fagnoni/EW_QCD_BFM_WORK/NNLO/factorizable/full_result/VV+eeV_bbg_s_6561_t_minus_956_together_300_100/UVIRfinite.m",
+      "bytes": 2227,
+      "value_approx": "-0.7904410193827978837 - 0.8648158196634211238 I + (0.1235515300535046421 - 0.02331283492604631163 I) HoldForm[DeltaAlphaHad5/alpha]",
+      "evidence": "Stored epsilon^-1/log(mu) residuals around1e-60; logs 2026-09-21 completion. Finite subtraction convention must match. Pole cancellation is not a Ward-identity proof."
+    }
+  ],
+  "precision_warning_supported_by_source": {
+    "path": "/mnt/WG1/j.fagnoni/EW_QCD_BFM_WORK/NNLO/vtx/full_result/bbgV+S_s_6561_t_minus_956_together_300_100",
+    "finding": "UVIRfinite.m displays 70-digit precision but decimal values have binary-looking padded tails. pole_test_3.wl:64-94,104-125 repeatedly uses SetPrecision[...,70]. SetPrecision metadata does not establish actual accuracy; use this as an approximate regression candidate until numerical input precision is traced."
+  },
+  "ward_gamma5_tadpole_limits": {
+    "search_scope": "Bounded scan of2758 script/small files in EW_QCD_BFM_WORK, EW_EW-related and OS_CT roots; excluded large expressions; no scientific execution",
+    "finding": "No unambiguous explicit Ward, PRTS or general gamma5 conversion audit report found in the inspected files. This is a scoped absence, not a claim about every collaborator file.",
+    "native_gamma5_source": "/home/ziyanghuang/ABISS/Abiss-main/Abiss.m:1074,1397-1413,1432-1435,1448-1452 implements reading-point controls and trace handling; reuse native source route rather than equating it with FormCalc defaults without a demonstrated comparison.",
+    "tadpole": "Model dTH1=TadpoleRC exists; inspected numerical CT replacement lists do not contain dTH1/dTH2. A PRTS completion ledger cannot be inferred from this alone."
+  },
+  "backend_priorities": [
+    "Retain exact native generation/kinematics/zero-mass and physical-department selections; do not replace them with an ad hoc universal spinor wrapper.",
+    "Separate original team artifacts, newly run native stages and independent cross-check routes in metadata and user-facing explanations.",
+    "Fix stale missing-baseline assumptions: original NLO neutral self energies and substantial CT libraries exist.",
+    "Treat current CT replacement lists as versioned fixed-parameter scientific inputs; from-zero regeneration still needs missing self-energy/MI provenance and a resolved hadronic convention.",
+    "Keep dimensional remainder factors, complex-conjugate parameters, coupling order, external color, initial spin average, ordered interference and finite IR scheme explicit.",
+    "Use native ABISS as primary symbolic route; FormCalc can remain a deliberately scoped independent algebra/projection check, not a silently substituted production source.",
+    "Build automatic generation per process only after validating the selected model/contribution cards; bbbar CT coverage does not automatically extend to full ttbar EW."
+  ]
+}

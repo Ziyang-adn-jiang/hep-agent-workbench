@@ -1,0 +1,31 @@
+✔ opening history and switching records never replay an old launch (1.70825ms)
+✔ a failed provider request stops active borders without claiming tools ran (0.178583ms)
+✔ retry shows only the current attempt, without inherited completed branches (0.066625ms)
+✔ proposal submission means waiting for human review, never approval (0.053334ms)
+✔ an unsupported proposal is visible as needing attention (0.051375ms)
+✔ events without server sequence numbers remain distinct (0.06625ms)
+✔ every displayed graph maps to one actual source amplitude and complete particle assignment (6.623583ms)
+✔ all snippets are exact line slices of the executed snapshot, with registered full-file links (0.137917ms)
+✔ actual plan, resume and human review meanings are preserved (0.061958ms)
+✔ every rendered formula parses as TeX, every literal evidence link is registered (27.565ms)
+✔ displayed result remains the actual v4 result, not a replacement numerical fixture (0.409375ms)
+✔ key Mathematica fragments preserve the executed source, including symbols and strings (0.287584ms)
+✔ every actual graph denominator has a readable, valid mathematical representation (45.081375ms)
+✔ pole residuals and finite comparison errors are taken from the saved scientific report (1.067709ms)
+✔ physics explanations link only to registered evidence, including expanded source fragments (0.391375ms)
+✔ the new ABISS input explanation is backed by the native run and real shared source (1.322708ms)
+✔ every explanation links to evidence registered for the actual study (0.850791ms)
+✔ the four physical validations map to separate saved check records (1.452458ms)
+✔ a request keeps one stable task when its calculation appears (3.460875ms)
+✔ explicit grouping retains every source and its own record ID (0.181334ms)
+✔ same title or process never silently merges separate research tasks (15.301208ms)
+✔ partial polling preserves group identity and never opens a missing record (0.11725ms)
+✔ an intent linked to a grouped run joins that same task (0.280417ms)
+ℹ tests 23
+ℹ suites 0
+ℹ pass 23
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 255.051041

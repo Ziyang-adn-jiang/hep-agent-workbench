@@ -1,0 +1,41 @@
+[
+  {
+    "id": "bbbar-bfm-one-loop-20261031",
+    "title": "bb̄ · BFM 一圈振幅",
+    "preferred": { "kind": "experiment", "id": "bbbar-bfm-one-loop-20261031" },
+    "members": [
+      { "kind": "experiment", "id": "bbbar-bfm-one-loop-20261031" },
+      { "kind": "run", "id": "bbbar-recipe-v4-20261031-a" },
+      { "kind": "run", "id": "web-intent-1500c8ee87ea4bb0b71d6e95bb0404b6" },
+      { "kind": "run", "id": "bbbar-recipe-v2-20261031-a" },
+      { "kind": "run", "id": "bbbar-20261030-212023-9fad28c2" }
+    ],
+    "labels": {
+      "run:bbbar-recipe-v4-20261031-a": "v4 · 完整螺旋度振幅",
+      "run:web-intent-1500c8ee87ea4bb0b71d6e95bb0404b6": "v3 · 有序干涉测试计划",
+      "run:bbbar-recipe-v2-20261031-a": "v2 · 13 阶段验证",
+      "run:bbbar-20261030-212023-9fad28c2": "v2 · 有序干涉研究计划"
+    }
+  },
+  {
+    "id": "ttbar-single-vertex-validation",
+    "title": "tt̄ · 单顶点验证",
+    "preferred": { "kind": "run", "id": "web-intent-8ca26073a25747daa687da4ec6cd2b20" },
+    "members": [
+      { "kind": "intent", "id": "intent-8ca26073a25747daa687da4ec6cd2b20" },
+      { "kind": "run", "id": "web-intent-8ca26073a25747daa687da4ec6cd2b20" },
+      { "kind": "run", "id": "web-20261030-055156-0098383b" },
+      { "kind": "run", "id": "web-20261030-053935-fe391f51" }
+    ],
+    "labels": {
+      "run:web-intent-8ca26073a25747daa687da4ec6cd2b20": "√s = 550 GeV · cos θ = 1/4",
+      "run:web-20261030-055156-0098383b": "√s = 600 GeV · cos θ = −1/2",
+      "run:web-20261030-053935-fe391f51": "√s = 500 GeV · cos θ = 1/3"
+    }
+  },
+  {
+    "id": "ttbar-mixed-two-loop",
+    "title": "tt̄ · 混合 QCD–EW 两圈研究",
+    "members": [{ "kind": "intent", "id": "intent-7fecd0a416b244c68714eb7772775a96" }]
+  }
+]

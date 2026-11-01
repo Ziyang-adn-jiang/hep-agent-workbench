@@ -1,0 +1,258 @@
+{
+  "scope": {
+    "remote_root": "/mnt/WG1/jiangzhu",
+    "mode": "read-only, no Wolfram/Kira/AMFlow execution; source, bounded text, directory metadata and archived logs only",
+    "date": "2026-11-01"
+  },
+  "triangle_branches": [
+    {
+      "sector": "gA",
+      "amplitudes": 110,
+      "born": 2,
+      "contribution_pairs": 220,
+      "master_count": 39,
+      "masters_identical_order_D4_D6_D8": true,
+      "all_D8_contributions_zero": true,
+      "source": "2L_Tran_g_A/00_generate_amplitudes.wl:36-41",
+      "last_selections": "V[5], V[1]",
+      "exclude_particles": "S[10|20|30], V[2|3]"
+    },
+    {
+      "sector": "gW",
+      "amplitudes": 49,
+      "born": 2,
+      "contribution_pairs": 98,
+      "master_count": 300,
+      "masters_identical_order_D4_D6_D8": true,
+      "all_D8_contributions_zero": true,
+      "source": "2L_Tran_g_W/00_generate_amplitudes.wl:36-41",
+      "last_selections": "V[5], V[3]",
+      "exclude_particles": "V[1|2], S[10|20|30]"
+    },
+    {
+      "sector": "gZ",
+      "amplitudes": 142,
+      "born": 2,
+      "contribution_pairs": 284,
+      "master_count": 281,
+      "masters_identical_order_D4_D6_D8": true,
+      "all_D8_contributions_zero": true,
+      "source": "2L_Tran_g_Z/00_generate_amplitudes.wl:36-41",
+      "last_selections": "V[5], V[2]",
+      "exclude_particles": "V[1|3], S[10|20|30]"
+    }
+  ],
+  "native_dimension_split": {
+    "file": "/home/ziyanghuang/ABISS/Abiss-main/Abiss.m",
+    "source_lines": {
+      "physical_dimension_substitution": 1568,
+      "dimension_rules": 1716,
+      "D6_D8_split": 1580,
+      "D6_pi_factor": 1586,
+      "D8_pi_factor": 1587,
+      "epsilon_prefactor": 1665,
+      "two_loop_epsilon_factors": [
+        1692,
+        1702
+      ]
+    },
+    "meaning": "Original interference d->4-2eps; SP4-generated remnants are represented through dimension-shifted integrals. D6 carries pi^(-nloop), D8 pi^(-2*nloop); coefficients acquire eps/eps(eps-1)/(-eps/2) factors. These are dimensional remnants, not UV counterterms."
+  },
+  "confirmed_artifact_defects": [
+    {
+      "id": "ZZ_ZERO_COEFFICIENT",
+      "classification": "confirmed malformed generated artifact",
+      "source": "ZZg_kira_together/BOX_D2_6094/Rules_decomposition_v4.wl:78-81",
+      "artifact": "ZZg_kira_together/BOX_D2_6094/coefficients/BOX$D2$6094[-1, 0, 0, 1, 0, 1, 0, 2, 1]/coefficient.m",
+      "artifact_text": "{0}[[2]]",
+      "log": "ZZg_kira_together/BOX_D2_6094/logs/Rules_decomposition_v4_20261008_095940.log:19",
+      "counts": {
+        "D2_6094": 16,
+        "D2_1717": 1
+      },
+      "cause": "CoefficientArrays of zero has no linear-array second part; code unconditionally takes [[2]].",
+      "downstream": "A subsequent per-integral Together log repeats Part::partw; no coefficient_together file for that sample. No evidence that malformed artifact reached final amplitude."
+    },
+    {
+      "id": "JUSTIN_NONFINITE",
+      "classification": "confirmed failed table; detailed algebraic cause not yet localized",
+      "artifact": "Justin_ckeck/AAg/table_dim6.m",
+      "table_indices_1_based": [
+        4,
+        10
+      ],
+      "lines": [
+        10,
+        35
+      ],
+      "coefficient_files": [
+        "coefficients/dim6/Coefficients_2_2.m",
+        "coefficients/dim6/Coefficients_5_2.m"
+      ],
+      "log": "Justin_ckeck/AAg/logs/70_generate_table_dim6_20260407_235346.log:10,14",
+      "excluded_causes": "The table script substitutes d->6-2epsilon, not integer d->6. MIs_rep.m has no Infinity/Indeterminate tokens, and AMFlow card and consumer share s=87362/625,t=-43681/2500. Coefficient inputs stream-scanned with no pre-existing nonfinite or unresolved userIntegral tokens.",
+      "uncertain": "Whether exact kinematic denominator cancellation, precision loss from N before Series, or a specific missing cancellation is responsible requires isolated symbolic/numerical replay."
+    }
+  ],
+  "static_contract_defects": [
+    {
+      "id": "MASTER_ORDER",
+      "source": "/home/ziyanghuang/ABISS/Abiss-main/Abiss.m:2357-2365,2402-2405",
+      "mechanism": "SaveResult only checks sorted master equality but computes new coefficients in in-memory ordering, retaining existing Masters.m. Different permutation can pass while writing inconsistent coefficients.",
+      "concrete_fixture": {
+        "a": "WWg_dim8_kira_together/dim8/Masters.m",
+        "b": "WWg_together/coefficients/dim8/Masters.m",
+        "count": 177,
+        "same_set": true,
+        "mismatched_positions": 28,
+        "first_position": 124,
+        "a_item": "userIntegral[BOX$A3$50233,{mw,mb,mt},0,0,2,1,0,0,0,0,1]",
+        "b_item": "userIntegral[BOX$A3$50233,{mw,mb,mt},0,0,1,0,0,0,0,1,0]"
+      },
+      "limitation": "No demonstrated corruption of current WWg: custom coefficient script pre-exports a consistent ordering; log:3712-3720 confirms initial basis creation then worker loading."
+    },
+    {
+      "id": "DIMREM_RESTART",
+      "source": "/home/ziyanghuang/ABISS/Abiss-main/Abiss.m:1525-1529,1535,1541-1556",
+      "mechanism": "Only backs up original dim4 once, then always reads and overwrites current dim4. Re-running stage20 alone can reprocess the already stripped D4 and replace nonzero D6 with zero.",
+      "fixture": "2L_Tran_g_Z/interferences/{dim4/no_dimrem,dim4,dim6}/Contribution_101_2.m",
+      "original_SP4_count": 10,
+      "processed_D4_SP4_count": 0,
+      "D6_nonzero_bytes": 2895,
+      "limitation": "No replay done; historical contamination not proven."
+    },
+    {
+      "id": "PARTIAL_RULE_RECONSTRUCTION",
+      "source": "ZZg_kira_together/BOX_D2_6094/coefficients/Reconstruct_kira_rules.wl:20-26,46-55",
+      "mechanism": "Only selects directories with coefficient_together.m and warns rather than aborts on basis length mismatch; expected LHS coverage is not checked.",
+      "present_coverage": {
+        "D2_6094": {
+          "raw": 319,
+          "together": 21
+        },
+        "D2_1717": {
+          "raw": 280,
+          "together": 2
+        }
+      },
+      "limitation": "No final reconstructed rules artifact observed here."
+    },
+    {
+      "id": "RULE_REPLACEMENT_BY_EXPR",
+      "source": "WWg_new_rules_p1p2p3p4/BOXA350233_mw_mb_mt/Rules_compensate.wl:7-10 and Rules_reconbination.wl:7-10",
+      "mechanism": "Complement compares whole rules, not LHS keys. If new and old RHS differ for same LHS, older rule may survive and precede replacement in Join.",
+      "classification": "engineering risk, not demonstrated duplicate-LHS artifact"
+    },
+    {
+      "id": "CLOSURE_ORDER_ASSUMPTION",
+      "source": "WWg_new_rules_p1p2p3p4/reduce_raw_by_masters_server.wl:153-163,185-193,279-309",
+      "mechanism": "Single reverse pass assumes dependency-compatible input ordering; self-reference/residual checks only report. Missing proof that final RHS is terminal cannot be replaced by successful process exit.",
+      "classification": "engineering risk, not demonstrated wrong closure"
+    }
+  ],
+  "WWg_rule_pipeline": {
+    "D8_input_integrals": {
+      "A3_50233": 14,
+      "C3_9273": 15
+    },
+    "master_basis_sizes": {
+      "A3": 80,
+      "C3": 75
+    },
+    "steps": [
+      "Find_dim8_integral.wl extracts 29 required LHS keys",
+      "Find_rules.wl selects matching rules from original multi-GB tables",
+      "Rules_decomposition outputs per-integral coefficient vectors in fixed MI basis",
+      "Per-integral Together script substitutes physical masses and d->8-2epsilon then compacts each coefficient",
+      "Reconstruct_kira_rules.wl dots compact vectors with Masters.m",
+      "Rules_reconbination.wl joins with complement rules",
+      "WWg_together/50_generate_coefficient.wl imports combined rules, creates 177-item common basis, writes 8 contribution vectors per dimension",
+      "WWg_together/combine_together_coeffs_dimx.wl numerically specializes, compacts each contribution vector, sums and saves coeffs_dim8.m"
+    ],
+    "old_rule_sizes": {
+      "A3": 5800431384,
+      "C3": 2016300270
+    },
+    "new_october_rule_sizes": {
+      "A3": 5767030011,
+      "C3": 1984808424
+    },
+    "copy_evidence": "WWg_together loaded rules have matching size and first/last 4096 bytes to September reconstructed finals. October new-rules finals differ. No whole-file identity claim.",
+    "D8_specialized_LHS_overlap_with_D4_inputs": 0,
+    "D8_specialized_LHS_overlap_with_D6_inputs": 0,
+    "input_sets": {
+      "D4": 555,
+      "D6": 269,
+      "D8": 29
+    },
+    "actual_save_log": "WWg_together/logs/50_generate_coefficient_20260913_153409.log:3709-3715",
+    "rules_loaded": 746,
+    "unreduced_input_integrals_promoted_to_basis": 88,
+    "basis": 177,
+    "compaction_bytes": {
+      "A3": {
+        "raw_vectors": 13997577608,
+        "compact_vectors": 1533298701
+      },
+      "C3": {
+        "raw_vectors": 3461571940,
+        "compact_vectors": 748942392
+      }
+    },
+    "open_questions": [
+      "Exact p1p2p3p4 momentum mapping for October rules is not documented in inspected folder; directory name is not proof of mapping.",
+      "Whether latest rules were intended to replace September consumer copy must be tied to actual source and kinematic convention, not timestamp alone."
+    ]
+  },
+  "recommended_changes": [
+    "Represent process/model/diagram subset/mass approximation/kinematics as explicit inputs to native ABISS entrypoints; do not introduce custom spinor mass replacement as presumed team practice.",
+    "Use immutable original interference as stage20 input and separate D4/D6/D8 outputs; resumability must reproduce these artifacts instead of destructively reading previous stage output.",
+    "Bind every coefficient vector to exact ordered MI keys and dimension. Compare ordering exactly or explicitly permute coefficients before pairing.",
+    "Separate generic IBP rules from rules specialized in masses and/or D0. Persist specialization and momentum mapping beside every imported rule bundle.",
+    "Preserve zero RHS as a zero vector of full basis length. Before reconstruction verify zero constant part, no unknown integrals, basis length, and complete expected LHS coverage.",
+    "Replace rules by LHS keys, reject conflicting duplicate LHS, and verify closure against an explicit final MI basis rather than treating every unresolved input as a master.",
+    "Skip provably zero dimensional sectors, as in the current triangle D8 examples; do not launch tasks based only on directory presence.",
+    "Retain original small per-contribution artifacts and targeted rule bundles so numerical failures can be replayed without loading global multi-GB tables.",
+    "Treat N before Series and precision promotion as explicit numerical choices; validate finite coefficient accuracy from cancellation and independent comparisons, not advertised WP alone."
+  ],
+  "golden_cases": [
+    {
+      "id": "triangle_dimension_restart",
+      "files": [
+        "2L_Tran_g_Z/interferences/dim4/no_dimrem/Contribution_101_2.m",
+        "2L_Tran_g_Z/interferences/dim4/Contribution_101_2.m",
+        "2L_Tran_g_Z/interferences/dim6/Contribution_101_2.m",
+        "2L_Tran_g_Z/coefficients/dim6/Coefficients_101_2.m",
+        "2L_Tran_g_Z/coefficients/dim6/Masters.m"
+      ],
+      "compare": "Native dimension split versus saved D4/D6; epsilon/pi normalization; staged repeated resume must preserve outputs; coefficient vector dot MI basis versus reduced contribution.",
+      "why": "Small real nonzero D6 example exposes lost SP4 on restart and basis-order errors."
+    },
+    {
+      "id": "WWg_dim8_rule_compaction",
+      "files": [
+        "WWg_dim8_kira_together/BOX$C3$9273/dim8_coefficients/BOX$C3$9273[1, 1, 2, 0, 2, 1, 1, 1, 0]/coefficient.m",
+        "WWg_dim8_kira_together/BOX$C3$9273/dim8_coefficients/BOX$C3$9273[1, 1, 2, 0, 2, 1, 1, 1, 0]/coefficient_together.m",
+        "WWg_dim8_kira_together/BOX$C3$9273/dim8_coefficients/Masters.m"
+      ],
+      "sizes": [
+        152595140,
+        38787846,
+        3177
+      ],
+      "compare": "75 ordered coefficients under identical masses and d=8-2epsilon, then reconstructed rule; sample at multiple regular rational s,t,epsilon values and compare Laurent terms to needed order.",
+      "why": "Exercises exact-to-numeric specialization, real nontrivial compression and rule reconstruction without loading whole rule library."
+    },
+    {
+      "id": "negative_artifact_gate",
+      "files": [
+        "Justin_ckeck/AAg/table_dim6.m",
+        "Justin_ckeck/AAg/coefficients/dim6/Coefficients_2_2.m",
+        "Justin_ckeck/AAg/coefficients/dim6/Coefficients_5_2.m",
+        "ZZg_kira_together/BOX_D2_6094/coefficients/BOX$D2$6094[-1, 0, 0, 1, 0, 1, 0, 2, 1]/coefficient.m"
+      ],
+      "compare": "Ensure artifacts with ComplexInfinity or unevaluated Part expressions cannot be accepted; replay isolated failing pairs when calculation is authorized.",
+      "why": "Known failed outputs with exit/Done messages establish a meaningful acceptance negative fixture."
+    }
+  ]
+}

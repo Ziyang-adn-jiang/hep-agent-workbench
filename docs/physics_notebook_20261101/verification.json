@@ -1,0 +1,28 @@
+{
+  "date": "2026-11-01",
+  "scope": "Physicist-facing research notebook revision; saved calculation results and computation workflow unchanged.",
+  "server_write_root": "/mnt/WG1/ziyanghuang/agent_build",
+  "changes": [
+    "Engineering identifiers and synthetic review records moved to collapsed appendix.",
+    "Physical setup and complete declared contribution scope.",
+    "Actual per-diagram propagators rendered as mathematics; Higgs vertex numerator example.",
+    "Eight exact, whitespace-formatted Mathematica snippets with physical explanation; full source collapsed.",
+    "Scalar-integral identities, normalization, epsilon convolution, parameter/field counterterms and PRTS completion explained with formulas.",
+    "Separate Ward, UV and IR derivations, provenance and evidence.",
+    "Saved IR residuals and finite Born-interference errors shown directly.",
+    "Notebook-style code cells and direct chapter navigation."
+  ],
+  "verification": {
+    "frontend_tests_passed": 22,
+    "typescript": "pass",
+    "vite_build": "pass, existing bundle-size advisory",
+    "actual_graphs_checked": 219,
+    "actual_propagators_checked": 858,
+    "raw_numerical_results": "compared to saved v4 result",
+    "ir_max_residuals": "exactly match 16 saved checks at each of epsilon^-2 and epsilon^-1",
+    "code_fragments": "all eight match executed source after whitespace normalization",
+    "browser": "desktop and 390-pixel native-browser visual checks; source expansion and physics tabs checked"
+  },
+  "scientific_acceptance": false,
+  "new_scientific_jobs": 0
+}

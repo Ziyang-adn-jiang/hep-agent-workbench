@@ -1,0 +1,38 @@
+{
+  "passed": true,
+  "scientific_acceptance": false,
+  "scope": "ABISS native mass/kinematics interface at photon Born; not a one-loop equivalence or gamma5 test",
+  "checks": [
+    {
+      "name": "one_photon_born",
+      "passed": true
+    },
+    {
+      "name": "input_kinematics_imported_exactly",
+      "passed": true
+    },
+    {
+      "name": "external_lightlike_does_not_remove_spinor_mass",
+      "passed": true
+    },
+    {
+      "name": "explicit_massless_spinors_equal_global_massless_for_photon_born",
+      "passed": true
+    },
+    {
+      "name": "native_projection_has_no_uncontracted_spinors_or_chains",
+      "passed": true
+    },
+    {
+      "name": "kinematics_only_mass_residual_matches_exact_formula",
+      "passed": true
+    },
+    {
+      "name": "global_mass_rule_also_removes_nonspinor_mass_factor",
+      "passed": true
+    }
+  ],
+  "abiss_source": "/mnt/WG1/ziyanghuang/agent_build/vendor/Abiss/Abiss.m",
+  "difference": "(8*EL^4*gAd^2*gAl^2*mb^2*me^2)/s^2 - (4*EL^4*gAd^2*gAl^2*me^2)/s + (2*d*EL^4*gAd^2*gAl^2*me^2)/s",
+  "elapsed_seconds": 6.061956
+}

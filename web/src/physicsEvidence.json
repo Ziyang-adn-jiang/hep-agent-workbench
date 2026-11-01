@@ -1,0 +1,255 @@
+{
+  "source": "runs/bbbar-recipe-v4-20261031-a/attempts/fresh_helicity/0002/report.json",
+  "ir": {
+    "-2": {
+      "max_scaled_error": "6.89300108236209925263168019561e-43",
+      "checks": [
+        {
+          "phase": "ew_finite",
+          "name": "Helicity [-1, -1, -1, -1] renormalized EW minus independent IR epsilon^-2",
+          "passed": true,
+          "scaled_error": "1.40120877611193558957943527699e-115",
+          "threshold": "1e-20"
+        },
+        {
+          "phase": "ew_finite",
+          "name": "Helicity [-1, -1, -1, 1] renormalized EW minus independent IR epsilon^-2",
+          "passed": true,
+          "scaled_error": "6.39023351414490467595906661647e-113",
+          "threshold": "1e-20"
+        },
+        {
+          "phase": "ew_finite",
+          "name": "Helicity [-1, -1, 1, -1] renormalized EW minus independent IR epsilon^-2",
+          "passed": true,
+          "scaled_error": "1.19790175497349663654697776642e-114",
+          "threshold": "1e-20"
+        },
+        {
+          "phase": "ew_finite",
+          "name": "Helicity [-1, -1, 1, 1] renormalized EW minus independent IR epsilon^-2",
+          "passed": true,
+          "scaled_error": "1.40120877611193558957943527699e-115",
+          "threshold": "1e-20"
+        },
+        {
+          "phase": "ew_finite",
+          "name": "Helicity [-1, 1, -1, -1] renormalized EW minus independent IR epsilon^-2",
+          "passed": true,
+          "scaled_error": "7.6929939106982720567945003511e-44",
+          "threshold": "1e-20"
+        },
+        {
+          "phase": "ew_finite",
+          "name": "Helicity [-1, 1, -1, 1] renormalized EW minus independent IR epsilon^-2",
+          "passed": true,
+          "scaled_error": "3.41524336960233551109461598175e-43",
+          "threshold": "1e-20"
+        },
+        {
+          "phase": "ew_finite",
+          "name": "Helicity [-1, 1, 1, -1] renormalized EW minus independent IR epsilon^-2",
+          "passed": true,
+          "scaled_error": "6.89300108236209925263168019561e-43",
+          "threshold": "1e-20"
+        },
+        {
+          "phase": "ew_finite",
+          "name": "Helicity [-1, 1, 1, 1] renormalized EW minus independent IR epsilon^-2",
+          "passed": true,
+          "scaled_error": "7.6929939106982720567945003511e-44",
+          "threshold": "1e-20"
+        },
+        {
+          "phase": "ew_finite",
+          "name": "Helicity [1, -1, -1, -1] renormalized EW minus independent IR epsilon^-2",
+          "passed": true,
+          "scaled_error": "5.38177960687277133124679702566e-43",
+          "threshold": "1e-20"
+        },
+        {
+          "phase": "ew_finite",
+          "name": "Helicity [1, -1, -1, 1] renormalized EW minus independent IR epsilon^-2",
+          "passed": true,
+          "scaled_error": "3.46517827110722771528202061586e-43",
+          "threshold": "1e-20"
+        },
+        {
+          "phase": "ew_finite",
+          "name": "Helicity [1, -1, 1, -1] renormalized EW minus independent IR epsilon^-2",
+          "passed": true,
+          "scaled_error": "6.46811169319629478461368355329e-44",
+          "threshold": "1e-20"
+        },
+        {
+          "phase": "ew_finite",
+          "name": "Helicity [1, -1, 1, 1] renormalized EW minus independent IR epsilon^-2",
+          "passed": true,
+          "scaled_error": "5.38177960687277133124679702566e-43",
+          "threshold": "1e-20"
+        },
+        {
+          "phase": "ew_finite",
+          "name": "Helicity [1, 1, -1, -1] renormalized EW minus independent IR epsilon^-2",
+          "passed": true,
+          "scaled_error": "4.79548848645084133837487783035e-115",
+          "threshold": "1e-20"
+        },
+        {
+          "phase": "ew_finite",
+          "name": "Helicity [1, 1, -1, 1] renormalized EW minus independent IR epsilon^-2",
+          "passed": true,
+          "scaled_error": "2.18552662561549912740256341228e-114",
+          "threshold": "1e-20"
+        },
+        {
+          "phase": "ew_finite",
+          "name": "Helicity [1, 1, 1, -1] renormalized EW minus independent IR epsilon^-2",
+          "passed": true,
+          "scaled_error": "3.90148938510867819999574805989e-115",
+          "threshold": "1e-20"
+        },
+        {
+          "phase": "ew_finite",
+          "name": "Helicity [1, 1, 1, 1] renormalized EW minus independent IR epsilon^-2",
+          "passed": true,
+          "scaled_error": "4.79548848645084133837487783035e-115",
+          "threshold": "1e-20"
+        }
+      ]
+    },
+    "-1": {
+      "max_scaled_error": "6.70685507591943857659698077476e-40",
+      "checks": [
+        {
+          "phase": "ew_finite",
+          "name": "Helicity [-1, -1, -1, -1] renormalized EW minus independent IR epsilon^-1",
+          "passed": true,
+          "scaled_error": "2.27627191966977091809594728649e-112",
+          "threshold": "1e-20"
+        },
+        {
+          "phase": "ew_finite",
+          "name": "Helicity [-1, -1, -1, 1] renormalized EW minus independent IR epsilon^-1",
+          "passed": true,
+          "scaled_error": "4.14322359198863387098460623987e-110",
+          "threshold": "1e-20"
+        },
+        {
+          "phase": "ew_finite",
+          "name": "Helicity [-1, -1, 1, -1] renormalized EW minus independent IR epsilon^-1",
+          "passed": true,
+          "scaled_error": "3.08737131045455808672895231789e-112",
+          "threshold": "1e-20"
+        },
+        {
+          "phase": "ew_finite",
+          "name": "Helicity [-1, -1, 1, 1] renormalized EW minus independent IR epsilon^-1",
+          "passed": true,
+          "scaled_error": "2.27627191966977091809594728649e-112",
+          "threshold": "1e-20"
+        },
+        {
+          "phase": "ew_finite",
+          "name": "Helicity [-1, 1, -1, -1] renormalized EW minus independent IR epsilon^-1",
+          "passed": true,
+          "scaled_error": "2.04099300560728851690116857098e-41",
+          "threshold": "1e-20"
+        },
+        {
+          "phase": "ew_finite",
+          "name": "Helicity [-1, 1, -1, 1] renormalized EW minus independent IR epsilon^-1",
+          "passed": true,
+          "scaled_error": "6.70685507591943857659698077476e-40",
+          "threshold": "1e-20"
+        },
+        {
+          "phase": "ew_finite",
+          "name": "Helicity [-1, 1, 1, -1] renormalized EW minus independent IR epsilon^-1",
+          "passed": true,
+          "scaled_error": "7.70099510040889978936599977462e-41",
+          "threshold": "1e-20"
+        },
+        {
+          "phase": "ew_finite",
+          "name": "Helicity [-1, 1, 1, 1] renormalized EW minus independent IR epsilon^-1",
+          "passed": true,
+          "scaled_error": "2.04099300560728851690116857097e-41",
+          "threshold": "1e-20"
+        },
+        {
+          "phase": "ew_finite",
+          "name": "Helicity [1, -1, -1, -1] renormalized EW minus independent IR epsilon^-1",
+          "passed": true,
+          "scaled_error": "5.51508281305592864590586417553e-41",
+          "threshold": "1e-20"
+        },
+        {
+          "phase": "ew_finite",
+          "name": "Helicity [1, -1, -1, 1] renormalized EW minus independent IR epsilon^-1",
+          "passed": true,
+          "scaled_error": "5.7618737725247074305531889588e-40",
+          "threshold": "1e-20"
+        },
+        {
+          "phase": "ew_finite",
+          "name": "Helicity [1, -1, 1, -1] renormalized EW minus independent IR epsilon^-1",
+          "passed": true,
+          "scaled_error": "3.74908310329656402407271962992e-40",
+          "threshold": "1e-20"
+        },
+        {
+          "phase": "ew_finite",
+          "name": "Helicity [1, -1, 1, 1] renormalized EW minus independent IR epsilon^-1",
+          "passed": true,
+          "scaled_error": "5.51508281305592864590586417553e-41",
+          "threshold": "1e-20"
+        },
+        {
+          "phase": "ew_finite",
+          "name": "Helicity [1, 1, -1, -1] renormalized EW minus independent IR epsilon^-1",
+          "passed": true,
+          "scaled_error": "1.37619354546136734782464499799e-112",
+          "threshold": "1e-20"
+        },
+        {
+          "phase": "ew_finite",
+          "name": "Helicity [1, 1, -1, 1] renormalized EW minus independent IR epsilon^-1",
+          "passed": true,
+          "scaled_error": "4.04218426494838114414507096051e-112",
+          "threshold": "1e-20"
+        },
+        {
+          "phase": "ew_finite",
+          "name": "Helicity [1, 1, 1, -1] renormalized EW minus independent IR epsilon^-1",
+          "passed": true,
+          "scaled_error": "3.50085290769165494677157853902e-112",
+          "threshold": "1e-20"
+        },
+        {
+          "phase": "ew_finite",
+          "name": "Helicity [1, 1, 1, 1] renormalized EW minus independent IR epsilon^-1",
+          "passed": true,
+          "scaled_error": "1.37619354546136734782464499799e-112",
+          "threshold": "1e-20"
+        }
+      ]
+    }
+  },
+  "finite": [
+    {
+      "phase": "ew_finite",
+      "name": "Independent original full d-dimensional finite Born interference constant",
+      "passed": true,
+      "scaled_error": "6.09980666776265958608325717063e-39",
+      "threshold": "1e-20"
+    },
+    {
+      "phase": "ew_finite",
+      "name": "Independent original full d-dimensional finite Born interference hadronic",
+      "passed": true,
+      "scaled_error": "1.78747257140368483324930347374e-41",
+      "threshold": "1e-20"
+    }
+  ]
+}

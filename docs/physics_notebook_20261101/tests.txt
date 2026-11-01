@@ -1,0 +1,30 @@
+✔ opening history and switching records never replay an old launch (1.23825ms)
+✔ a failed provider request stops active borders without claiming tools ran (0.166417ms)
+✔ retry shows only the current attempt, without inherited completed branches (0.061458ms)
+✔ proposal submission means waiting for human review, never approval (0.052209ms)
+✔ an unsupported proposal is visible as needing attention (0.052125ms)
+✔ events without server sequence numbers remain distinct (0.061333ms)
+✔ every displayed graph maps to one actual source amplitude and complete particle assignment (6.257959ms)
+✔ all snippets are exact line slices of the executed snapshot, with registered full-file links (0.147459ms)
+✔ actual plan, resume and human review meanings are preserved (0.068125ms)
+✔ every rendered formula parses as TeX, every literal evidence link is registered (22.700833ms)
+✔ displayed result remains the actual v4 result, not a replacement numerical fixture (0.385792ms)
+✔ key Mathematica fragments preserve the executed source, including symbols and strings (0.302542ms)
+✔ every actual graph denominator has a readable, valid mathematical representation (41.385084ms)
+✔ pole residuals and finite comparison errors are taken from the saved scientific report (0.6805ms)
+✔ physics explanations link only to registered evidence, including expanded source fragments (0.344ms)
+✔ every explanation links to evidence registered for the actual study (0.707625ms)
+✔ the four physical validations map to separate saved check records (0.079542ms)
+✔ a request keeps one stable task when its calculation appears (1.488875ms)
+✔ explicit grouping retains every source and its own record ID (0.149292ms)
+✔ same title or process never silently merges separate research tasks (7.153125ms)
+✔ partial polling preserves group identity and never opens a missing record (0.118ms)
+✔ an intent linked to a grouped run joins that same task (0.084875ms)
+ℹ tests 22
+ℹ suites 0
+ℹ pass 22
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 201.49025

@@ -1,0 +1,28 @@
+$HistoryLength=0;
+ffStart=AbsoluteTime[];ffRoot=Environment["HEP_AGENT_ROOT"];
+ffWork=Environment["HEP_PROBE_DIR"];SetDirectory[ffWork];
+Symbol["FeynArts`Discard"];
+Get[ffRoot<>"/vendor/FeynArts-3.12/FeynArts.m"];
+Get[ffRoot<>"/vendor/FormCalc-9.10/FormCalc.m"];
+$KeepDir=ffWork;
+ffSource=ffRoot<>"/experiments/goal_5h_20261031/formfactor-a3/work/";
+If[StringQ[Environment["HEP_FF_SOURCE"]],ffSource=Environment["HEP_FF_SOURCE"]<>"/"];
+ffBornFA=Get[ffSource<>"born_feynarts.m"];
+ffLoopFA=Get[ffSource<>"loop_feynarts.m"];
+ffBorn=CalcFeynAmp[ffBornFA,FermionChains->Chiral,FermionOrder->None,Dimension->D,PaVeReduce->True];
+ffLoop=CalcFeynAmp[ffLoopFA,FermionChains->Chiral,FermionOrder->None,Dimension->D,PaVeReduce->True];
+Put[ffBorn,"born_formfactors.m"];Put[ffLoop,"qcd_scalar_formfactors.m"];
+ffAbbr=Join[Subexpr[],Abbr[]];Put[ffAbbr,"all_abbreviations.m"];
+ffExpr=(Plus@@ffLoop/.Mat->Identity)//.ffAbbr;
+ffIntegrals=DeleteDuplicates[Cases[ffExpr,_A0|_B0i|_C0i|_D0i,Infinity]];
+Put[ffExpr,"qcd_expanded_formfactors.m"];Put[ffIntegrals,"scalar_integrals.m"];
+ffResidual=DeleteCases[ffIntegrals,_A0|B0i[bb0,___]|C0i[cc0,___]|D0i[dd0,___]];
+ffChecks={<|"name"->"native_amplitude_evaluated","passed"->FreeQ[ffLoop,_CalcFeynAmp]|>,
+ <|"name"->"only_scalar_PV_integrals","passed"->(ffResidual==={})|>,
+ <|"name"->"nonempty_integral_basis","passed"->(Length[ffIntegrals]>0)|>,
+ <|"name"->"uncontracted_Dirac_chains_retained","passed"->(!FreeQ[ffExpr,_DiracChain])|>};
+Export["probe_report.json",<|"passed"->And@@Lookup[ffChecks,"passed"],"checks"->ffChecks,
+ "scalar_integrals"->(ToString[#,InputForm]&/@ffIntegrals),
+ "leaf_count"->LeafCount[ffExpr],"elapsed_seconds"->N[AbsoluteTime[]-ffStart],
+ "scope"->"QCD full gamma/Z vertex in native uncontracted form factors; no numerical helicity evaluation yet"|>,"RawJSON"];
+Exit[If[And@@Lookup[ffChecks,"passed"],0,2]];

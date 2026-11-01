@@ -1,0 +1,7 @@
+kinematics:
+  incoming_momenta: []
+  outgoing_momenta: []
+  momentum_conservation: []
+  kinematic_invariants:
+    - [m2, 2]
+  scalarproduct_rules: []

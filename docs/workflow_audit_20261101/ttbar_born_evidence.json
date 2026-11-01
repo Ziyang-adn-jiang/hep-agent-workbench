@@ -1,0 +1,611 @@
+{
+  "ttbar_born/report.json": {
+    "passed": true,
+    "scope": "Parameterized stable on-shell e- e+ -> ttbar: Born and one bare photon-mediated QCD vertex: born",
+    "stage": "born",
+    "checks": [
+      {
+        "name": "fresh_ABISS_gamma_Z_generation_and_existing_controls",
+        "passed": true,
+        "evidence": "/mnt/WG1/ziyanghuang/agent_build/experiments/workflow_audit_20261101/ttbar_born/tool/report.json"
+      },
+      {
+        "name": "independent_requested_point_Dirac_algebra",
+        "passed": true
+      },
+      {
+        "name": "fresh_ABISS_requested_point_is_numeric",
+        "passed": true
+      },
+      {
+        "name": "requested_point_all_four_Born_contributions_match_independent_trace",
+        "passed": true
+      },
+      {
+        "name": "requested_point_total_positive",
+        "passed": true
+      }
+    ],
+    "executions": [
+      {
+        "argv": [
+          "/usr/local/bin/WolframKernel",
+          "-noinit",
+          "-script",
+          "/mnt/WG1/ziyanghuang/agent_build/fixtures/ew_born_probe.wls"
+        ],
+        "cwd": "/mnt/WG1/ziyanghuang/agent_build/experiments/workflow_audit_20261101/ttbar_born/tool",
+        "exit_code": 0,
+        "elapsed_seconds": 10.105563,
+        "stdout": "/mnt/WG1/ziyanghuang/agent_build/experiments/workflow_audit_20261101/ttbar_born/tool/abiss_born.stdout.log",
+        "stderr": "/mnt/WG1/ziyanghuang/agent_build/experiments/workflow_audit_20261101/ttbar_born/tool/abiss_born.stderr.log"
+      },
+      {
+        "argv": [
+          "/usr/local/bin/WolframKernel",
+          "-noinit",
+          "-script",
+          "/mnt/WG1/ziyanghuang/agent_build/experiments/workflow_audit_20261101/ttbar_born/work/born_point.wls"
+        ],
+        "cwd": "/mnt/WG1/ziyanghuang/agent_build/experiments/workflow_audit_20261101/ttbar_born/work",
+        "exit_code": 0,
+        "elapsed_seconds": 1.500125,
+        "stdout": "/mnt/WG1/ziyanghuang/agent_build/experiments/workflow_audit_20261101/ttbar_born/work/requested_point.stdout.log",
+        "stderr": "/mnt/WG1/ziyanghuang/agent_build/experiments/workflow_audit_20261101/ttbar_born/work/requested_point.stderr.log"
+      }
+    ],
+    "artifacts": {
+      "native_report": "/mnt/WG1/ziyanghuang/agent_build/experiments/workflow_audit_20261101/ttbar_born/tool/report.json",
+      "generated": "/mnt/WG1/ziyanghuang/agent_build/experiments/workflow_audit_20261101/ttbar_born/tool",
+      "mathematical_report": "/mnt/WG1/ziyanghuang/agent_build/experiments/workflow_audit_20261101/ttbar_born/work/born_point_report.json"
+    },
+    "result_summary": {
+      "input": {
+        "sqrt_s_GeV": "500",
+        "cos_theta": "1/3",
+        "mt_GeV": "172.69",
+        "target_digits": 15
+      },
+      "kinematics": {
+        "sqrt_s_GeV": "500",
+        "mt_GeV": "172.69",
+        "cos_theta": "1/3",
+        "s_GeV2": "250000.000000000000000000000000000000000000000",
+        "t_GeV2": "-65049.6595395110777812310734454261826171459164",
+        "u_GeV2": "-125306.668260488922218768926554573817382854084",
+        "s_over_mt2": "8.38311897234255136959860093926275719823971536",
+        "beta": "0.723084104651734133250454237309771617188498007",
+        "renormalization_scale_GeV": "172.69"
+      },
+      "born": {
+        "value": "3.15655964178493161259690150255760010012714967",
+        "normalization": "e=1; gamma+Z; initial-spin average; final-spin and colour sum; squared amplitude, no phase space",
+        "components": [
+          {
+            "name": "gamma_gamma",
+            "real": "2.04699185493333333333333333333333333333333333",
+            "imaginary": "0"
+          },
+          {
+            "name": "gamma_Z",
+            "real": "0.382811727723776714380041433062929778921285706",
+            "imaginary": "0"
+          },
+          {
+            "name": "Z_gamma",
+            "real": "0.382811727723776714380041433062929778921285706",
+            "imaginary": "0"
+          },
+          {
+            "name": "Z_Z",
+            "real": "0.343944331404044850503485303098407208951244925",
+            "imaginary": "0"
+          }
+        ],
+        "photon_fixed_colour": {
+          "real": "0.682330618311111111111111111111111111111111111",
+          "imaginary": "0",
+          "normalization": "e=1; photon only; fixed diagonal colour; initial-spin average"
+        }
+      }
+    },
+    "limitations": [
+      "One bare QCD photon-top vertex; no complete one-loop or two-loop amplitude, counterterms, or cross section.",
+      "Born contains gamma/Z and colour sum; vertex is photon ordered interference at fixed diagonal colour. These are distinct displayed quantities.",
+      "Stable on-shell top, massless electron, real electroweak parameters, mu_R=mt; 4.01<=s/mt^2<=100.",
+      "The user-defined upper contour chooses the physical sheet; automatic segment subdivision does not select the sheet."
+    ],
+    "input": {
+      "sqrt_s_GeV": "500",
+      "cos_theta": "1/3",
+      "mt_GeV": "172.69",
+      "target_digits": 15
+    },
+    "canonical_point": {
+      "input": {
+        "sqrt_s_GeV": "500",
+        "cos_theta": "1/3",
+        "mt_GeV": "172.69",
+        "target_digits": 15
+      },
+      "exact": {
+        "sqrt_s": "500",
+        "mass": "17269/100",
+        "s": "250000",
+        "cosine": "1/3",
+        "normalized_s": "2500000000/298218361"
+      }
+    },
+    "thread_environment": {
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "MPS_JOBS": "1"
+    },
+    "cpu_affinity": [
+      100
+    ],
+    "elapsed_seconds": 11.607331
+  },
+  "ttbar_born/tool/report.json": {
+    "schema_version": 1,
+    "passed": true,
+    "process": "e- e+ -> t tbar",
+    "loop_order": 0,
+    "model": "SMbgfQCD_Anglerfish_Modified",
+    "scope": "Full gamma/Z Born squared amplitude and ordered interference checked against independent chiral Dirac traces at three angles, with explicit external-colour summation.",
+    "abiss_source": "/mnt/WG1/ziyanghuang/agent_build/vendor/Abiss/Abiss.m",
+    "limitations": [
+      "Tree level, four-dimensional gamma5, real weak couplings and real Z mass only.",
+      "Stable top, massless electron, zero Z width; this does not test the complex-mass scheme.",
+      "No loop-level Ward or Slavnov-Taylor, UV-renormalization or infrared-subtraction validation."
+    ],
+    "colour_channels": [
+      {
+        "top_colour": 1,
+        "antitop_colour": 1,
+        "gamma_amplitudes": 1,
+        "Z_amplitudes": 1
+      },
+      {
+        "top_colour": 1,
+        "antitop_colour": 2,
+        "gamma_amplitudes": 0,
+        "Z_amplitudes": 0
+      },
+      {
+        "top_colour": 1,
+        "antitop_colour": 3,
+        "gamma_amplitudes": 0,
+        "Z_amplitudes": 0
+      },
+      {
+        "top_colour": 2,
+        "antitop_colour": 1,
+        "gamma_amplitudes": 0,
+        "Z_amplitudes": 0
+      },
+      {
+        "top_colour": 2,
+        "antitop_colour": 2,
+        "gamma_amplitudes": 1,
+        "Z_amplitudes": 1
+      },
+      {
+        "top_colour": 2,
+        "antitop_colour": 3,
+        "gamma_amplitudes": 0,
+        "Z_amplitudes": 0
+      },
+      {
+        "top_colour": 3,
+        "antitop_colour": 1,
+        "gamma_amplitudes": 0,
+        "Z_amplitudes": 0
+      },
+      {
+        "top_colour": 3,
+        "antitop_colour": 2,
+        "gamma_amplitudes": 0,
+        "Z_amplitudes": 0
+      },
+      {
+        "top_colour": 3,
+        "antitop_colour": 3,
+        "gamma_amplitudes": 1,
+        "Z_amplitudes": 1
+      }
+    ],
+    "normalization": "e=1; average initial spins, sum final spins and all nine top/antitop colour combinations",
+    "physical_parameters": {
+      "sqrt_s_GeV": "500",
+      "mt_GeV": "172.69",
+      "MZ_GeV": "91.1876",
+      "sin2_thetaW": "0.23122",
+      "GammaZ_GeV": "0",
+      "electron_mass_GeV": "0"
+    },
+    "kinematics_adapter": "SP and SP4 products are evaluated only for explicitly supplied external four-vectors with metric (+---); no loop-dimensional products are identified.",
+    "comparisons": [
+      {
+        "mode": "physical",
+        "costheta": "-3/5",
+        "abiss_contributions": {
+          "gamma_gamma": "2.220500802218666666666666666666666666666666666666666666666667",
+          "gamma_Z": "-0.596274893993706985366542442912581926372600752221853371832358",
+          "Z_gamma": "-0.596274893993706985366542442912581926372600752221853371832358",
+          "Z_Z": "0.3418019322753829303558041957269945799948404981564179093422882"
+        },
+        "independent_contributions": {
+          "gamma_gamma": "2.220500802218666666666666666666666666666666666666666666666667",
+          "gamma_Z": "-0.596274893993706985366542442912581926372600752221853371832358",
+          "Z_gamma": "-0.596274893993706985366542442912581926372600752221853371832358",
+          "Z_Z": "0.3418019322753829303558041957269945799948404981564179093422882"
+        },
+        "exact_residuals": {
+          "gamma_gamma": "0",
+          "gamma_Z": "0",
+          "Z_gamma": "0",
+          "Z_Z": "0"
+        },
+        "abiss_total": "1.369752946506635626289385976568497393916305660379377832344239",
+        "independent_total": "1.369752946506635626289385976568497393916305660379377832344239",
+        "scaled_errors": {
+          "gamma_gamma": "0",
+          "gamma_Z": "0",
+          "Z_gamma": "0",
+          "Z_Z": "0"
+        }
+      },
+      {
+        "mode": "physical",
+        "costheta": "0",
+        "abiss_contributions": {
+          "gamma_gamma": "1.969532503466666666666666666666666666666666666666666666666667",
+          "gamma_Z": "0.0309471299385025177051513897991819739481117502721727757667909",
+          "Z_gamma": "0.0309471299385025177051513897991819739481117502721727757667909",
+          "Z_Z": "0.2953134594759826234799154884094707511250167627507605503019301"
+        },
+        "independent_contributions": {
+          "gamma_gamma": "1.969532503466666666666666666666666666666666666666666666666667",
+          "gamma_Z": "0.0309471299385025177051513897991819739481117502721727757667909",
+          "Z_gamma": "0.0309471299385025177051513897991819739481117502721727757667909",
+          "Z_Z": "0.2953134594759826234799154884094707511250167627507605503019301"
+        },
+        "exact_residuals": {
+          "gamma_gamma": "0",
+          "gamma_Z": "0",
+          "Z_gamma": "0",
+          "Z_Z": "0"
+        },
+        "abiss_total": "2.326740222819654325556884934674501365687906929961772768502179",
+        "independent_total": "2.326740222819654325556884934674501365687906929961772768502179",
+        "scaled_errors": {
+          "gamma_gamma": "0",
+          "gamma_Z": "0",
+          "Z_gamma": "0",
+          "Z_Z": "0"
+        }
+      },
+      {
+        "mode": "physical",
+        "costheta": "3/5",
+        "abiss_contributions": {
+          "gamma_gamma": "2.220500802218666666666666666666666666666666666666666666666667",
+          "gamma_Z": "0.6660560494037915148465558234347800653658250480856840254874097",
+          "Z_gamma": "0.6660560494037915148465558234347800653658250480856840254874097",
+          "Z_Z": "0.4211416124521838651275738330660162189142372910489145566149282"
+        },
+        "independent_contributions": {
+          "gamma_gamma": "2.220500802218666666666666666666666666666666666666666666666667",
+          "gamma_Z": "0.6660560494037915148465558234347800653658250480856840254874097",
+          "Z_gamma": "0.6660560494037915148465558234347800653658250480856840254874097",
+          "Z_Z": "0.4211416124521838651275738330660162189142372910489145566149282"
+        },
+        "exact_residuals": {
+          "gamma_gamma": "0",
+          "gamma_Z": "0",
+          "Z_gamma": "0",
+          "Z_Z": "0"
+        },
+        "abiss_total": "3.973754513478433561487352146602243016312554053886949274256414",
+        "independent_total": "3.973754513478433561487352146602243016312554053886949274256414",
+        "scaled_errors": {
+          "gamma_gamma": "0",
+          "gamma_Z": "0",
+          "Z_gamma": "0",
+          "Z_Z": "0"
+        }
+      },
+      {
+        "mode": "vector_control",
+        "costheta": "3/5",
+        "abiss_contributions": {
+          "gamma_gamma": "2.220500802218666666666666666666666666666666666666666666666667",
+          "gamma_Z": "-3.445345865321403542374522214909266695045801650884120716741291",
+          "Z_gamma": "-3.445345865321403542374522214909266695045801650884120716741291",
+          "Z_Z": "5.345824743601392889417483960693251539828803752535751021950652"
+        },
+        "independent_contributions": {
+          "gamma_gamma": "2.220500802218666666666666666666666666666666666666666666666667",
+          "gamma_Z": "-3.445345865321403542374522214909266695045801650884120716741291",
+          "Z_gamma": "-3.445345865321403542374522214909266695045801650884120716741291",
+          "Z_Z": "5.345824743601392889417483960693251539828803752535751021950652"
+        },
+        "exact_residuals": {
+          "gamma_gamma": "0",
+          "gamma_Z": "0",
+          "Z_gamma": "0",
+          "Z_Z": "0"
+        },
+        "abiss_total": "0.6756338151772524713351061975413848164038671174341762551347367",
+        "independent_total": "0.6756338151772524713351061975413848164038671174341762551347367",
+        "scaled_errors": {
+          "gamma_gamma": "0",
+          "gamma_Z": "0",
+          "Z_gamma": "0",
+          "Z_Z": "0"
+        }
+      },
+      {
+        "mode": "axial_control",
+        "costheta": "3/5",
+        "abiss_contributions": {
+          "gamma_gamma": "2.220500802218666666666666666666666666666666666666666666666667",
+          "gamma_Z": "-1.795108438782648828503298999460222555227551845429970407712184",
+          "Z_gamma": "-1.795108438782648828503298999460222555227551845429970407712184",
+          "Z_Z": "2.282543467450314204319755097124627834449115953340088766611344"
+        },
+        "independent_contributions": {
+          "gamma_gamma": "2.220500802218666666666666666666666666666666666666666666666667",
+          "gamma_Z": "-1.795108438782648828503298999460222555227551845429970407712184",
+          "Z_gamma": "-1.795108438782648828503298999460222555227551845429970407712184",
+          "Z_Z": "2.282543467450314204319755097124627834449115953340088766611344"
+        },
+        "exact_residuals": {
+          "gamma_gamma": "0",
+          "gamma_Z": "0",
+          "Z_gamma": "0",
+          "Z_Z": "0"
+        },
+        "abiss_total": "0.9128273921036832139798237648708493906606789291468146178536438",
+        "independent_total": "0.9128273921036832139798237648708493906606789291468146178536438",
+        "scaled_errors": {
+          "gamma_gamma": "0",
+          "gamma_Z": "0",
+          "Z_gamma": "0",
+          "Z_Z": "0"
+        }
+      }
+    ],
+    "forward_minus_backward_at_abs_costheta_0p6": "2.604001566971797935197966170033745622396248393507571441912175",
+    "parity_note": "Pointwise angular difference, not an integrated forward-backward asymmetry.",
+    "elapsed_seconds": 3.506094,
+    "checks": [
+      {
+        "name": "explicit_gamma_Z_colour_channel_counts",
+        "passed": true
+      },
+      {
+        "name": "physical_cos_-3/5_gamma5_algebra",
+        "passed": true
+      },
+      {
+        "name": "physical_cos_-3/5_all_contributions_numeric",
+        "passed": true
+      },
+      {
+        "name": "physical_cos_-3/5_gamma_gamma_exact",
+        "passed": true
+      },
+      {
+        "name": "physical_cos_-3/5_gamma_Z_exact",
+        "passed": true
+      },
+      {
+        "name": "physical_cos_-3/5_Z_gamma_exact",
+        "passed": true
+      },
+      {
+        "name": "physical_cos_-3/5_Z_Z_exact",
+        "passed": true
+      },
+      {
+        "name": "physical_cos_-3/5_total_exact",
+        "passed": true
+      },
+      {
+        "name": "physical_cos_0_gamma5_algebra",
+        "passed": true
+      },
+      {
+        "name": "physical_cos_0_all_contributions_numeric",
+        "passed": true
+      },
+      {
+        "name": "physical_cos_0_gamma_gamma_exact",
+        "passed": true
+      },
+      {
+        "name": "physical_cos_0_gamma_Z_exact",
+        "passed": true
+      },
+      {
+        "name": "physical_cos_0_Z_gamma_exact",
+        "passed": true
+      },
+      {
+        "name": "physical_cos_0_Z_Z_exact",
+        "passed": true
+      },
+      {
+        "name": "physical_cos_0_total_exact",
+        "passed": true
+      },
+      {
+        "name": "physical_cos_3/5_gamma5_algebra",
+        "passed": true
+      },
+      {
+        "name": "physical_cos_3/5_all_contributions_numeric",
+        "passed": true
+      },
+      {
+        "name": "physical_cos_3/5_gamma_gamma_exact",
+        "passed": true
+      },
+      {
+        "name": "physical_cos_3/5_gamma_Z_exact",
+        "passed": true
+      },
+      {
+        "name": "physical_cos_3/5_Z_gamma_exact",
+        "passed": true
+      },
+      {
+        "name": "physical_cos_3/5_Z_Z_exact",
+        "passed": true
+      },
+      {
+        "name": "physical_cos_3/5_total_exact",
+        "passed": true
+      },
+      {
+        "name": "vector_control_cos_3/5_gamma5_algebra",
+        "passed": true
+      },
+      {
+        "name": "vector_control_cos_3/5_all_contributions_numeric",
+        "passed": true
+      },
+      {
+        "name": "vector_control_cos_3/5_gamma_gamma_exact",
+        "passed": true
+      },
+      {
+        "name": "vector_control_cos_3/5_gamma_Z_exact",
+        "passed": true
+      },
+      {
+        "name": "vector_control_cos_3/5_Z_gamma_exact",
+        "passed": true
+      },
+      {
+        "name": "vector_control_cos_3/5_Z_Z_exact",
+        "passed": true
+      },
+      {
+        "name": "vector_control_cos_3/5_total_exact",
+        "passed": true
+      },
+      {
+        "name": "axial_control_cos_3/5_gamma5_algebra",
+        "passed": true
+      },
+      {
+        "name": "axial_control_cos_3/5_all_contributions_numeric",
+        "passed": true
+      },
+      {
+        "name": "axial_control_cos_3/5_gamma_gamma_exact",
+        "passed": true
+      },
+      {
+        "name": "axial_control_cos_3/5_gamma_Z_exact",
+        "passed": true
+      },
+      {
+        "name": "axial_control_cos_3/5_Z_gamma_exact",
+        "passed": true
+      },
+      {
+        "name": "axial_control_cos_3/5_Z_Z_exact",
+        "passed": true
+      },
+      {
+        "name": "axial_control_cos_3/5_total_exact",
+        "passed": true
+      },
+      {
+        "name": "physical_photon_even_under_angle_reversal",
+        "passed": true
+      },
+      {
+        "name": "physical_parity_odd_part_nonzero_and_correct",
+        "passed": true
+      },
+      {
+        "name": "physical_total_positive",
+        "passed": true
+      }
+    ]
+  },
+  "ttbar_born/work/born_point_report.json": {
+    "passed": true,
+    "checks": [
+      {
+        "name": "independent_requested_point_Dirac_algebra",
+        "passed": true
+      },
+      {
+        "name": "fresh_ABISS_requested_point_is_numeric",
+        "passed": true
+      },
+      {
+        "name": "requested_point_all_four_Born_contributions_match_independent_trace",
+        "passed": true
+      },
+      {
+        "name": "requested_point_total_positive",
+        "passed": true
+      }
+    ],
+    "kinematics": {
+      "sqrt_s_GeV": "500",
+      "mt_GeV": "172.69",
+      "cos_theta": "1/3",
+      "s_GeV2": "250000.000000000000000000000000000000000000000",
+      "t_GeV2": "-65049.6595395110777812310734454261826171459164",
+      "u_GeV2": "-125306.668260488922218768926554573817382854084",
+      "s_over_mt2": "8.38311897234255136959860093926275719823971536",
+      "beta": "0.723084104651734133250454237309771617188498007",
+      "renormalization_scale_GeV": "172.69"
+    },
+    "born": {
+      "value": "3.15655964178493161259690150255760010012714967",
+      "normalization": "e=1; gamma+Z; initial-spin average; final-spin and colour sum; squared amplitude, no phase space",
+      "components": [
+        {
+          "name": "gamma_gamma",
+          "real": "2.04699185493333333333333333333333333333333333",
+          "imaginary": "0"
+        },
+        {
+          "name": "gamma_Z",
+          "real": "0.382811727723776714380041433062929778921285706",
+          "imaginary": "0"
+        },
+        {
+          "name": "Z_gamma",
+          "real": "0.382811727723776714380041433062929778921285706",
+          "imaginary": "0"
+        },
+        {
+          "name": "Z_Z",
+          "real": "0.343944331404044850503485303098407208951244925",
+          "imaginary": "0"
+        }
+      ],
+      "photon_fixed_colour": {
+        "real": "0.682330618311111111111111111111111111111111111",
+        "imaginary": "0",
+        "normalization": "e=1; photon only; fixed diagonal colour; initial-spin average"
+      }
+    },
+    "normalized_errors": {
+      "gamma_gamma": "0",
+      "gamma_Z": "0",
+      "Z_gamma": "0",
+      "Z_Z": "0"
+    }
+  }
+}

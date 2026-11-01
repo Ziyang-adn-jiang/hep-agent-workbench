@@ -1,0 +1,455 @@
+{
+  "schema_version": 1,
+  "audit_kind": "engineering_scientific_coverage",
+  "created_at": "2026-10-30T21:03:19.060890+00:00",
+  "process": "e- e+ -> b bbar",
+  "loop_order": 1,
+  "contributions": [
+    "QCD",
+    "EW"
+  ],
+  "numerical_report": "/mnt/WG1/ziyanghuang/agent_build/experiments/bbbar_v1_20261031/combined_b/report.json",
+  "recommended_display_title": "Candidate one-loop QCD/EW finite ordered Born interference",
+  "numerical_combination_passed": true,
+  "numerical_combination_check_count": 22,
+  "coverage_proven_complete": false,
+  "scientific_acceptance": false,
+  "scope_qualification": "All identified named sectors are summed; full graph/scheme completeness is not established by the successful pole checks.",
+  "point": {
+    "s_GeV2": "6561",
+    "t_GeV2": "-956",
+    "mu_GeV": "1",
+    "mb_GeV": "4.18"
+  },
+  "sectors": [
+    {
+      "id": "born",
+      "label": "Born gamma/Z",
+      "sources": [
+        "/mnt/WG1/j.fagnoni/EW_QCD_BFM_WORK/born/result_dim4.m"
+      ],
+      "dimensions": [
+        4
+      ],
+      "coupling": "EL^4",
+      "aggregation": "reference and IR convolution; not added to the loop correction",
+      "included": true,
+      "historical_graph_manifest_available": false
+    },
+    {
+      "id": "bottom_qcd_raw",
+      "label": "Bottom QCD vertex",
+      "sources": [
+        "/mnt/WG1/j.fagnoni/EW_QCD_BFM_WORK/NLO/vtx/vtx1L/bbg/result_dim4.m",
+        "/mnt/WG1/j.fagnoni/EW_QCD_BFM_WORK/NLO/vtx/vtx1L/bbg/result_dim6.m"
+      ],
+      "dimensions": [
+        4,
+        6
+      ],
+      "coupling": "EL^4 GS^2",
+      "aggregation": "included once",
+      "included": true,
+      "historical_graph_manifest_available": false
+    },
+    {
+      "id": "bottom_ew_raw",
+      "label": "Bottom EW vector/scalar vertex",
+      "sources": [
+        "/mnt/WG1/j.fagnoni/EW_QCD_BFM_WORK/NLO/vtx/vtx1L/bbV+S/result_dim4.m",
+        "/mnt/WG1/j.fagnoni/EW_QCD_BFM_WORK/NLO/vtx/vtx1L/bbV+S/result_dim6.m"
+      ],
+      "dimensions": [
+        4,
+        6
+      ],
+      "coupling": "EL^6",
+      "aggregation": "combined source only; bbA/bbZ/bbW/bbNS/bbCS not added again",
+      "included": true,
+      "historical_graph_manifest_available": false
+    },
+    {
+      "id": "electron_ew_raw",
+      "label": "Electron EW vertex",
+      "sources": [
+        "/mnt/WG1/j.fagnoni/EW_QCD_BFM_WORK/NLO/vtx/vtx1L/eeV/result_dim4.m",
+        "/mnt/WG1/j.fagnoni/EW_QCD_BFM_WORK/NLO/vtx/vtx1L/eeV/result_dim6.m"
+      ],
+      "dimensions": [
+        4,
+        6
+      ],
+      "coupling": "EL^6",
+      "aggregation": "native exact-point masters replace old table-based value",
+      "included": true,
+      "historical_graph_manifest_available": false
+    },
+    {
+      "id": "box_aaza_raw",
+      "label": "AA and ZA boxes",
+      "sources": [
+        "/mnt/WG1/j.fagnoni/EW_QCD_BFM_WORK/NLO/box/box1L/AA_ZA/result_dim4.m",
+        "/mnt/WG1/j.fagnoni/EW_QCD_BFM_WORK/NLO/box/box1L/AA_ZA/result_dim6.m"
+      ],
+      "dimensions": [
+        4,
+        6
+      ],
+      "coupling": "EL^6",
+      "aggregation": "combined source only; AA/ZA not added separately",
+      "included": true,
+      "historical_graph_manifest_available": false
+    },
+    {
+      "id": "box_zz_raw",
+      "label": "ZZ boxes",
+      "sources": [
+        "/mnt/WG1/j.fagnoni/EW_QCD_BFM_WORK/NLO/box/box1L/ZZ/result_dim4.m",
+        "/mnt/WG1/j.fagnoni/EW_QCD_BFM_WORK/NLO/box/box1L/ZZ/result_dim6.m"
+      ],
+      "dimensions": [
+        4,
+        6
+      ],
+      "coupling": "EL^6",
+      "aggregation": "included once",
+      "included": true,
+      "historical_graph_manifest_available": false
+    },
+    {
+      "id": "box_ww_raw",
+      "label": "WW boxes",
+      "sources": [
+        "/mnt/WG1/j.fagnoni/EW_QCD_BFM_WORK/NLO/box/box1L/WW/result_dim4.m",
+        "/mnt/WG1/j.fagnoni/EW_QCD_BFM_WORK/NLO/box/box1L/WW/result_dim6.m"
+      ],
+      "dimensions": [
+        4,
+        6
+      ],
+      "coupling": "EL^6",
+      "aggregation": "included once",
+      "included": true,
+      "historical_graph_manifest_available": false
+    },
+    {
+      "id": "bottom_field_ct",
+      "label": "Bottom external-field CT",
+      "sources": [
+        "/mnt/WG1/j.fagnoni/EW_QCD_BFM_WORK/NLO/vtx/vtx1LCT/bb1LCT/result_dim4.m"
+      ],
+      "dimensions": [
+        4
+      ],
+      "coupling": "EL^4 GS^2 and EL^6",
+      "aggregation": "one source, coupling powers separated",
+      "included": true,
+      "historical_graph_manifest_available": false
+    },
+    {
+      "id": "electron_field_ct",
+      "label": "Electron external-field CT",
+      "sources": [
+        "/mnt/WG1/j.fagnoni/EW_QCD_BFM_WORK/NLO/vtx/vtx1LCT/ee1LCT/result_dim4.m"
+      ],
+      "dimensions": [
+        4
+      ],
+      "coupling": "EL^6",
+      "aggregation": "included once",
+      "included": true,
+      "historical_graph_manifest_available": false
+    },
+    {
+      "id": "neutral_parameter_ct",
+      "label": "Charge, weak-angle, neutral-mass CT",
+      "sources": [
+        "/mnt/WG1/j.fagnoni/EW_QCD_BFM_WORK/NLO/se/se1LCT/VV1LCT/result_dim4.m"
+      ],
+      "dimensions": [
+        4
+      ],
+      "coupling": "EL^6",
+      "aggregation": "included once; combined CT archive not added",
+      "included": true,
+      "historical_graph_manifest_available": false
+    },
+    {
+      "id": "neutral_selfenergy_fresh",
+      "label": "Fresh internal neutral two-point and mixing insertions",
+      "sources": [
+        "/mnt/WG1/ziyanghuang/agent_build/experiments/goal_5h_20261031/selfenergy-a2/generate_report.json",
+        "/mnt/WG1/ziyanghuang/agent_build/experiments/goal_5h_20261031/selfenergy-integrate-a1/selfenergy_series.m"
+      ],
+      "dimensions": [
+        4,
+        6,
+        8
+      ],
+      "coupling": "EL^6",
+      "aggregation": "included once; archived direct and factorizable self energies are comparison only",
+      "included": true,
+      "historical_graph_manifest_available": true,
+      "generated_amplitudes": 135,
+      "ordered_interferences_per_dimension": 270,
+      "d8_total_zero": true
+    }
+  ],
+  "counterterms": {
+    "library": "/mnt/WG1/j.fagnoni/OS_CT_reps/1LCT_BFM/EW+QCD/1LCT_EW+QCD.m",
+    "keys": [
+      "de1",
+      "dMWsq1",
+      "dMZsq1",
+      "dMf1[4, 3]",
+      "dMf1[3, 3]",
+      "dZfL1[4, 3, 3]",
+      "dZfR1[4, 3, 3]",
+      "dZfL1[2, 1, 1]",
+      "dZfR1[2, 1, 1]"
+    ],
+    "explicit_uv_ir_tags": false,
+    "derived_rules": {
+      "dZe1": "de1/EL",
+      "dSWsq1": "-cw^2 (dMWsq1/mw^2-dMZsq1/mz^2)"
+    },
+    "separate_bare_external_leg_graphs_added": false,
+    "lsz_weight_identity_verified_for": [
+      "bottom",
+      "electron"
+    ],
+    "cms_field_conjugation_consistency": "pending"
+  },
+  "normalization": {
+    "observable": "ordered A1 A0*",
+    "initial_spin_average": true,
+    "final_colour_sum": false,
+    "two_re_applied": false,
+    "gauge_group": "SU(3), internal group factors already evaluated",
+    "loop_measure": "raw master integral d^D k; measure and dimension shift already in coefficients",
+    "finite_scheme": "minimal Laurent IR poles with full d-dimensional Born and stated S_epsilon convention",
+    "hadronic_input": "DeltaAlpha_had^(5)/alpha remains symbolic",
+    "target_digits": 15,
+    "guard_digits": 5
+  },
+  "archive_correction": {
+    "cause": "Initial shallow scan examined parents and missed nested existing results.",
+    "corrected_paths": [
+      "/mnt/WG1/j.fagnoni/EW_QCD_BFM_WORK/NLO/se/se1L/VV/VVeL",
+      "/mnt/WG1/j.fagnoni/EW_QCD_BFM_WORK/NLO/se/se1L/VV/VVnoeL",
+      "/mnt/WG1/j.fagnoni/EW_QCD_BFM_WORK/NLO/combinations/se+vtx/se1LCT+vtx1LCT/VV1LCT+ee1LCT"
+    ],
+    "original_files_modified": false,
+    "double_counting_introduced": false
+  },
+  "new_checks": {
+    "report": "/mnt/WG1/ziyanghuang/agent_build/experiments/bbbar_v1_20261031/coverage_c/coverage_check.json",
+    "job_id": "bbbar-coverage-20261031-c",
+    "passed": true,
+    "count": 17,
+    "elapsed_seconds": 13.045588,
+    "worker_elapsed_seconds": 19.800671815872192,
+    "checks": [
+      {
+        "name": "AA_ZA equals AA plus ZA at actual mu=1 D4",
+        "passed": true,
+        "timed_out": false
+      },
+      {
+        "name": "bbV+S equals bbA bbZ bbW bbNS bbCS D4",
+        "passed": true,
+        "timed_out": false
+      },
+      {
+        "name": "AA_ZA equals AA plus ZA at actual mu=1 D6",
+        "passed": true,
+        "timed_out": false
+      },
+      {
+        "name": "bbV+S equals bbA bbZ bbW bbNS bbCS D6",
+        "passed": true,
+        "timed_out": false
+      },
+      {
+        "name": "Unit bottom chiral field CT equals Born",
+        "passed": true,
+        "timed_out": false
+      },
+      {
+        "name": "Unit electron chiral field CT equals Born",
+        "passed": true,
+        "timed_out": false
+      },
+      {
+        "name": "Combined neutral plus electron CT equals separate sources",
+        "passed": true,
+        "timed_out": false
+      },
+      {
+        "name": "Original NLO versus factored unit-field lineage VVeL D4",
+        "passed": true,
+        "timed_out": false
+      },
+      {
+        "name": "Original NLO versus factored unit-field lineage VVnoeL D4",
+        "passed": true,
+        "timed_out": false
+      },
+      {
+        "name": "Original NLO versus factored unit-field lineage VVeL D6",
+        "passed": true,
+        "timed_out": false
+      },
+      {
+        "name": "Original NLO versus factored unit-field lineage VVnoeL D6",
+        "passed": true,
+        "timed_out": false
+      },
+      {
+        "name": "Direct original NLO MI coverage VVeL D4",
+        "passed": true
+      },
+      {
+        "name": "Direct original NLO MI coverage VVnoeL D4",
+        "passed": true
+      },
+      {
+        "name": "Direct original NLO MI coverage VVeL D6",
+        "passed": true
+      },
+      {
+        "name": "Direct original NLO MI coverage VVnoeL D6",
+        "passed": true
+      },
+      {
+        "name": "Direct original NLO versus fresh SE eps-1",
+        "passed": true
+      },
+      {
+        "name": "Direct original NLO versus fresh SE eps0",
+        "passed": true
+      }
+    ],
+    "direct_original_vs_fresh": [
+      {
+        "epsilon_power": -1,
+        "original": "-2.4526815849355654214107740596090745768358662364392822303499`40.14514930437713 - 0.387940670806856343849977384985667019226675201127152465432`39.34427344644759*I",
+        "fresh": "-2.4526815849355654214107740596090745768358662364392822303499`40.14514930437713 - 0.387940670806856343849977384985667019226675201127152465432`39.34427344644759*I",
+        "difference": "0``63.70440330713401 + 0``63.70557012903268*I",
+        "scaled_error": "0``63.94947780033022",
+        "threshold": "1e-30",
+        "passed": true
+      },
+      {
+        "epsilon_power": 0,
+        "original": "26.7674042699854537372726890752719459459958560383545181164976`40.132282857643055 + 7.9218711840580605745634693781064173476358644801810646458239`39.60350437563974*I",
+        "fresh": "26.7674042699854537372726890752719459459958560383545181164976`40.132282857643055 + 7.9218711840580605745634693781064173476358644801810646458239`39.60350437563974*I",
+        "difference": "0``62.813826284485195 + 0``62.81680188443591*I",
+        "scaled_error": "0``64.11063238812743",
+        "threshold": "1e-30",
+        "passed": true
+      }
+    ],
+    "exact_integral_alias": "A1$6 masses {0,m,m,0}: tadpole slot3 -> slot2 by loop translation",
+    "claims_graph_completeness": false
+  },
+  "open_items": [
+    {
+      "id": "graph_census",
+      "status": "unproven",
+      "scope": "archived vertices and boxes",
+      "finding": "No historical complete topology/insertion list, exclusions, model version or gamma5 reading-point manifest was recovered. Algebraic subgroup equality does not certify graph completeness."
+    },
+    {
+      "id": "prts_accounting",
+      "status": "pending",
+      "scope": "one-point tadpoles and CT scheme",
+      "finding": "Fresh SelfEnergiesOnly generation contains seagull integrals but no demonstrated one-point tadpole cancellation ledger. CT numbers have no explicit dTH1 or PRTS provenance; model TadpoleRC definition is not itself that proof."
+    },
+    {
+      "id": "cms_external_field_conjugation",
+      "status": "under_investigation",
+      "scope": "independent renormalized background-photon Ward identity",
+      "finding": "Current generated selfenergy CT uses conjugated field constants whereas vertex CT does not; independent Ward residual is proportional to EL gAd mb s ((ZL-ZR)-Conjugate[ZL-ZR]). Requires convention/source reconciliation, without fitting finite results.",
+      "source": "Parent and Ward-agent ongoing source review; not a completed result of this coverage job."
+    },
+    {
+      "id": "independent_vertex_uv",
+      "status": "fresh_native_symbolic_uv_verified_archive_matching_pending",
+      "scope": "electron and bottom vertices",
+      "finding": "Fresh native FormCalc bottom and electron EW vertices each cancel independent FieldRC UV counterterms exactly before Born contraction. Original archived finite gamma5/CMS convention and graph-by-graph matching remain pending; the stored numerical CT library still has no separate UV/IR tags."
+    },
+    {
+      "id": "general_mu_archive_mismatch",
+      "status": "confirmed_input_inconsistency",
+      "scope": "AA/ZA D6 subgroup sources",
+      "finding": "AA and ZA D6 have mu^(-1+2 epsilon); AA_ZA D6 has mu^(2 epsilon). At current mu=1 they agree. General scale cannot be exposed until provenance is resolved.",
+      "affects_current_mu1_value": false
+    },
+    {
+      "id": "helicity_amplitude",
+      "status": "unavailable",
+      "scope": "observable",
+      "finding": "Ordered Born interferences cannot reconstruct independent helicity/form-factor amplitudes."
+    },
+    {
+      "id": "multi_point_precision",
+      "status": "not_yet_verified",
+      "scope": "generality",
+      "finding": "Current assembly is the fixed reference point and inherited numerical CT mass set; it does not certify arbitrary kinematics or mass changes."
+    }
+  ],
+  "derived_view_proposal": {
+    "implemented": false,
+    "default": "ordered_fixed_colour",
+    "allowed_views": [
+      "ordered_fixed_colour",
+      "two_re_fixed_colour",
+      "two_re_colour_summed"
+    ],
+    "optional_exact_string_inputs": [
+      "alpha_em",
+      "alpha_s",
+      "hadronic_delta_alpha_over_alpha"
+    ],
+    "null_means": "leave symbolic",
+    "coupling_map": {
+      "EL^2": "4 Pi alpha_em",
+      "GS^2": "4 Pi alpha_s"
+    },
+    "colour_summed_formula": "3 * 2 Re[(4 Pi alpha_em)^2 (4 Pi alpha_s) C_QCD + (4 Pi alpha_em)^3 (C_EW + C_had H)]",
+    "spin_reaverage": false,
+    "free_Nc_supported": false,
+    "mass_or_mu_change_is_display_conversion": false,
+    "chooses_helicity_vs_interference_for_user": false
+  },
+  "independent_ew_vertex_uv": {
+    "report": "/mnt/WG1/ziyanghuang/agent_build/experiments/bbbar_v1_20261031/ew_uv_b/report.json",
+    "job_id": "bbbar-ew-uv-20261031-b",
+    "passed": true,
+    "check_count": 11,
+    "adapter_elapsed_seconds": 19.97641519200988,
+    "worker_elapsed_seconds": 20.2655611038208,
+    "cpu_ids": [
+      100
+    ],
+    "graph_counts": {
+      "bottom_loop": 22,
+      "electron_loop": 7,
+      "bottom_counterterm": 2,
+      "electron_counterterm": 2
+    },
+    "residuals": {
+      "bottom": "0",
+      "electron": "0",
+      "total": "0"
+    },
+    "before_Born_contraction": true,
+    "read_numerical_ct_library": false,
+    "used_IR_subtraction": false,
+    "negative_control_omitted_field_ct_nonzero": true,
+    "scope": "Fresh native FeynArts/FormCalc symbolic EW vertices and independent FieldRC UV, real symbolic masses, chiral D-dimensional spinor chains",
+    "establishes_archived_finite_gamma5_CMS_matching": false,
+    "scientific_acceptance": false
+  }
+}

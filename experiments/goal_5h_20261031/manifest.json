@@ -1,0 +1,1111 @@
+{
+  "id": "bbbar-bfm-one-loop-20261031",
+  "title": "BFM · e⁻e⁺ → bb̄ · 完整一圈研究",
+  "status": "COMPLETE",
+  "scope": "Complete fixed-point QCD/EW finite one-loop helicity candidate with explicit counterterms and minimal-pole IR subtraction. Fresh 15-task workflow, actual cancellation/resume, and supplemental UV/gamma5 checks passed. Final human scientific review remains required.",
+  "point": {
+    "s_GeV2": "6561",
+    "t_GeV2": "-956",
+    "mb_GeV": "4.18",
+    "mu_GeV": "1"
+  },
+  "driver": "Codex research loop",
+  "model_api_used": false,
+  "updated_at": "2026-10-31T01:17:50.977167+00:00",
+  "deadline": "2026-10-31T09:15:00+08:00",
+  "summary": "本轮固定点完整QCD/EW有限振幅已算出，16个外态组合通过检查。新v4全15任务、21阶段和892项检查完成；受控取消后复用4阶段、重算未完成EW，另补68项UV与10项γ₅检查。已到五小时截止，不再新增实验；最终科学人审未代签。模型连接仍返回429。",
+  "checks": [
+    {
+      "id": "scope",
+      "label": "完整贡献覆盖",
+      "status": "PASS",
+      "detail": "219张原生EW图按163非tadpole＋56插入逐项分解；PRTS显式补齐闭合电子H环及一点反项。完整QCD/EW的参数/外线场CT计入一次。"
+    },
+    {
+      "id": "ward",
+      "label": "Ward identity",
+      "status": "PASS",
+      "detail": "声明的中性两点＋H tadpole、底夸克γ/Zχ、无质量电子γ/Zχ Ward通过；实际删图/错相位/错CMS反项负对照均检出。不是对完整散射量子规范参数独立性的证明。"
+    },
+    {
+      "id": "uv",
+      "label": "独立 UV 验证",
+      "status": "PASS",
+      "detail": "QCD/EW未收缩顶点＋独立field CT、neutral self-energy＋参数CT分别闭合；实际BFM传播子CT与修复后的Born参数变分精确相等，PRTS各attachment精确取消。"
+    },
+    {
+      "id": "ir",
+      "label": "IR 极点匹配",
+      "status": "PASS",
+      "detail": "完整QCD/EW逐helicity双/单极点匹配独立IR算子；丢CT或反转IR符号的负对照失败。有限项采用声明的minimal-poles方案。"
+    },
+    {
+      "id": "finite",
+      "label": "有限虚余项",
+      "status": "PASS",
+      "detail": "完整QCD/EW 16个helicity有限系数已出；EW 72项验收通过，与原d维Born路线的有限干涉通过1e−20比较。耦合及H保留外部输入，最终真人科学审核尚未记录。"
+    }
+  ],
+  "iterations": [
+    {
+      "id": "frontend-v2",
+      "title": "01 · 紧凑研究工作区",
+      "status": "PASS",
+      "hypothesis": "可调三栏、文档页签与按需日志可改善长过程阅读。",
+      "result": "真实桌面1440×900和窄屏319px检查；结果、深浅主题和活动抽屉可用。",
+      "decision": "采用；继续接入本轮实际实验。",
+      "jobs": []
+    },
+    {
+      "id": "inventory",
+      "title": "02 · 原始材料覆盖审计",
+      "status": "PASS",
+      "hypothesis": "原NLO结果可覆盖整套一圈。",
+      "result": "首次浅扫描误判自能父目录为空；递归检查发现VVeL/VVnoeL子目录实际有原NLO结果。现已作为独立对照，不与fresh自能重复相加。",
+      "decision": "纠正扫描；保留独立fresh生成，并用原NLO直接交叉检查。",
+      "jobs": []
+    },
+    {
+      "id": "se-a1",
+      "title": "03 · 自能生成与外线质量检查",
+      "status": "FAIL",
+      "hypothesis": "单独将外线电子spinor设零可保留内部轻子质量。",
+      "result": "生成135个raw自能对象；读回发现第一版模式漏匹配负动量的positron spinor。",
+      "decision": "修正匹配并增加对实际spinor的检查；a1不进入数值装配。",
+      "jobs": [
+        "bbbar-se-generate-20261031-a1"
+      ]
+    },
+    {
+      "id": "baseline",
+      "title": "04 · 同点裸图＋反项装配",
+      "status": "PASS",
+      "hypothesis": "复用同点MI，按耦合阶分离QCD/EW并保留符号强子输入。",
+      "result": "第二次装配72/72输入和数值检查通过；CT颜色替换顺序已修正。10sector/11coupling channels，仍不含裸自能。",
+      "decision": "采用同点partial baseline；保留首次失败。",
+      "jobs": [
+        "bbbar-baseline-20261031-a",
+        "bbbar-baseline-20261031-b"
+      ]
+    },
+    {
+      "id": "se-a2",
+      "title": "05 · 自能重生、投影与 Born 一致性",
+      "status": "PASS",
+      "hypothesis": "修正正负Incoming匹配，仅将外线电子无质量化。",
+      "result": "135个raw对象，270干涉×D4/D6/D8；内部me保留；fresh Born与原Born符号差值0。",
+      "decision": "采用a2作为自能积分输入；a1弃用。",
+      "jobs": [
+        "bbbar-se-generate-20261031-a2",
+        "bbbar-se-project-20261031-a2",
+        "bbbar-se-borncheck-20261031-a2"
+      ]
+    },
+    {
+      "id": "ir-qcd",
+      "title": "06 · 独立 IR 极点与负对照",
+      "status": "PASS",
+      "hypothesis": "独立cusp/外腿反常维数算子能复现QCD与EW双极点。",
+      "result": "QCD闭合；删CT和错IR符号检出非零。EW单极点缺口保留。QCD finite = −0.52583420341998465030 + 1.03339854037983525337 i，乘EL⁴GS²。",
+      "decision": "QCD有序干涉通过联合极点检查；不推断完整Ward或全EW已通过。",
+      "jobs": [
+        "bbbar-ir-check-20261031-a"
+      ]
+    },
+    {
+      "id": "tensor-qa",
+      "title": "07 · 独立张量积分交叉检查",
+      "status": "PASS",
+      "hypothesis": "独立Feynman参数积分可检查AMFlow归一化、分支和维数余项。",
+      "result": "66/66通过：D4/D6、四类质量的32个标量比较、32个张量恒等式和2个错分支/测度负对照。",
+      "decision": "采用独立积分器，保存原生同点AMFlow比较。",
+      "jobs": [
+        "bbbar-se-reference-20261031-a",
+        "bbbar-se-assemble-20261031-a1"
+      ]
+    },
+    {
+      "id": "complete-interference",
+      "title": "08 · 补齐自能与全QCD/EW IR闭合",
+      "status": "PASS",
+      "hypothesis": "独立生成/积分的自能应补齐EW缺口，无需从缺口反推贡献。",
+      "result": "combined_b 22/22通过，QCD/EW减除后有限；新自能与独立原档案提取一致。原eeV表约24位差异已定位，原生同点MI消除该比较差异。",
+      "decision": "采用combined_b；不以保存300位精度替代实际准确度，不以干涉替代全振幅。",
+      "jobs": [
+        "bbbar-factored-20261031-a",
+        "bbbar-combined-20261031-b"
+      ]
+    },
+    {
+      "id": "ward-aa",
+      "title": "09 · 完整背景光子自能 Ward",
+      "status": "PASS",
+      "hypothesis": "真实17图在未加横向外极化、任意s和d下应纵向为零。",
+      "result": "6/6通过；9费米子环分别为零，完整W/Goldstone/ghost/seagull和为零；删4个seagull得到非零。",
+      "decision": "AA子集采用；扩展到混合、Goldstone和fermion Ward。",
+      "jobs": [
+        "ward_aa_check_20261031_a4"
+      ]
+    },
+    {
+      "id": "ward-neutral",
+      "title": "10 · 中性混合、Goldstone 与 tadpole",
+      "status": "PASS",
+      "hypothesis": "显式保留H tadpole后，真实中性两点函数应满足BFM恒等式。",
+      "result": "116图全部积分；9/9检查通过、恒等式精确为0。删seagull、删tadpole、反转混合相位均失败。",
+      "decision": "采用，保留CMS解析质量关系，不把重整化tadpole为零套入裸图。",
+      "jobs": [
+        "ward_neutral_generate_20261031_a1",
+        "ward_neutral_check_20261031_a1"
+      ]
+    },
+    {
+      "id": "ward-photon-bb",
+      "title": "11 · 光子bb顶点及CMS反项约定",
+      "status": "PASS",
+      "hypothesis": "9个顶点图与7个真实bb自能应满足在壳纵向Ward。",
+      "result": "裸式26/26符号检查、含独立OS反项12/12检查通过；识别原SECT复共轭与CMS不兼容，按原文Eq4.11–4.12隔离解析延拓后CT恒等式恢复。",
+      "decision": "采用显式CMS适配层；原model不改、原非零残差保留为负对照。",
+      "jobs": [
+        "bbward-reduce-b1",
+        "bbward-numeric-b1"
+      ]
+    },
+    {
+      "id": "qcd-uv",
+      "title": "12 · 独立QCD UV与未收缩形式因子",
+      "status": "PASS",
+      "hypothesis": "原生FormCalc可在不乘Born前分离UV并检验field CT。",
+      "result": "8/8通过：保留8个spinor结构、独立生成δZUV=−αs/(3π)×Divergence，完整QCD UV残差精确0；删CT非零。首次两次输入/颜色适配失败已保留。",
+      "decision": "采用UV-only证据；继续有限形式因子，不宣称全EW振幅已得到。",
+      "jobs": [
+        "bbbar-formfactor-20261031-a1",
+        "bbbar-formfactor-20261031-a2",
+        "bbbar-formfactor-20261031-a3"
+      ]
+    },
+    {
+      "id": "coverage-c",
+      "title": "13 · 原NLO直接对照与档案尺度问题",
+      "status": "PASS",
+      "hypothesis": "递归找到的原NLO自能应与fresh独立结果一致。",
+      "result": "17/17通过：D4/D6原NLO自能直接同点积分与fresh一致；分组和CT符号恒等式通过。发现单独AA/ZA D6文件与组合文件的μ幂不同，当前μ=1点不受影响。",
+      "decision": "本点采用组合文件；在修清尺度约定前不推广任意μ。",
+      "jobs": [
+        "bbbar-coverage-20261031-a",
+        "bbbar-coverage-20261031-b",
+        "bbbar-coverage-20261031-c"
+      ]
+    },
+    {
+      "id": "ward-zbb",
+      "title": "14 · Z/Goldstone 底夸克 Ward",
+      "status": "PASS",
+      "hypothesis": "使用独立结构和实际反例验证，不从数值缺口拟合缺失项。",
+      "result": "49/49符号＋13/13独立OSCT检查通过；真实SE与轴流左右插入、Higgs场关系均显式保留。",
+      "decision": "采用明确范围的证据，继续完整EW装配与最终人工审阅。",
+      "jobs": [
+        "zward_reduce_20261031_a2",
+        "zward_ct_20261031_a2"
+      ]
+    },
+    {
+      "id": "ward-lepton",
+      "title": "15 · 无质量电子离壳 Ward",
+      "status": "PASS",
+      "hypothesis": "使用独立结构和实际反例验证，不从数值缺口拟合缺失项。",
+      "result": "77/77精确检查通过；四个独立手征slash结构、真实W/ν删除负对照，避免在壳逐图零造成空泛检验。",
+      "decision": "采用明确范围的证据，继续完整EW装配与最终人工审阅。",
+      "jobs": [
+        "lepton_ward_generate_20261031_a1",
+        "lepton_ward_project_a2",
+        "lepton_ward_reduce_a1"
+      ]
+    },
+    {
+      "id": "ew-uv",
+      "title": "16 · EW 未收缩顶点独立 UV",
+      "status": "PASS",
+      "hypothesis": "使用独立结构和实际反例验证，不从数值缺口拟合缺失项。",
+      "result": "29个真实裸三角＋4个CT，bottom/electron各自未收缩UV残差精确0，11/11通过。",
+      "decision": "采用明确范围的证据，继续完整EW装配与最终人工审阅。",
+      "jobs": [
+        "bbbar-ew-uv-20261031-b"
+      ]
+    },
+    {
+      "id": "qcd-helicity",
+      "title": "17 · QCD 完整有限 helicity 振幅",
+      "status": "PASS",
+      "hypothesis": "使用独立结构和实际反例验证，不从数值缺口拟合缺失项。",
+      "result": "8个形式因子21项检查通过；显式旋量31项检查通过，Born及有限干涉与原ABISS路线比较达到1e−20。",
+      "decision": "采用明确范围的证据，继续完整EW装配与最终人工审阅。",
+      "jobs": [
+        "bbbar-formfactor-numeric-20261031-a7",
+        "bbbar-qcd-helicity-20261031-a2"
+      ]
+    },
+    {
+      "id": "full-ew-failure",
+      "title": "18 · 完整EW初次装配失败",
+      "status": "FAIL",
+      "hypothesis": "已有局部数值检查足以保证反项和tadpole读回正确。",
+      "result": "完整helicity单极点及finite未通过；定位Den替换顺序漏δMZ²、文本换行破坏PV规则导入并导致tadpole空泛零。",
+      "decision": "ct_c作废；改顺序与WXF精确往返，增加N前重建和全对象实际检查，不改变物理阈值。",
+      "jobs": [
+        "bbbar-ew-finite-20261031-a1"
+      ]
+    },
+    {
+      "id": "full-ew-accepted",
+      "title": "19 · 修复与完整EW有限振幅",
+      "status": "PASS",
+      "hypothesis": "修复两个明确适配错误后，完整helicity应满足独立IR与原ABISS有限结果。",
+      "result": "72项通过：16helicity极点、四sector重建、Born、实际CT/IR符号负对照、finite与H独立对照。EW finite差约1.7e−38。",
+      "decision": "采用ct_f＋ew-finite-a3；完整QCD/EW结果进入最终人工科学审阅，继续fresh配方重跑。",
+      "jobs": [
+        "bbbar-ew-basis-qa-20261031-a3",
+        "bbbar-ew-helicity-20261031-a2",
+        "bbbar-ew-finite-20261031-a3"
+      ]
+    },
+    {
+      "id": "recipe-v2",
+      "title": "20 · 真实工作流重跑与人工检查点",
+      "status": "PASS",
+      "hypothesis": "后台持久化和人工门应支持长计算及断开重接。",
+      "result": "v2全13阶段真实完成，631秒；Ward前combined未提交，重连gate/job ID保持；标注TEST_COMPLETE。v3新增电子Ward实际接线77/77。",
+      "decision": "保留真实研究审批，工程合成审批仅integration_test。",
+      "jobs": []
+    },
+    {
+      "id": "ew-gram",
+      "title": "21 · 覆盖 Born 正交方向的基检查",
+      "status": "PASS",
+      "hypothesis": "完整48个外态结构应可由8个独立物理结构表示，并覆盖Pauli方向。",
+      "result": "6项精确＋80项数值检查通过；rank精确8，删除scalar/Pauli后26个结构余项非零。全部16helicity重建通过1e−20。",
+      "decision": "采用为运动学完整性证据；不称第二个独立EW loop算法。",
+      "jobs": []
+    },
+    {
+      "id": "full-source-uv",
+      "title": "22 · 逐原生来源补齐 UV 验收",
+      "status": "PASS",
+      "hypothesis": "需要核实际box、额外电子图和全部中性自能，不能只引用幂次计数。",
+      "result": "68项通过：9box在实际Mandelstam关系下UV精确0；2个额外电子图完整表达式0；22+7顶点UV逐式相等；123中性自能UV与参数CT四个current同点抵消。",
+      "decision": "采用；中性部分是UV-only原生提取与同点反项数值对照，未使用IR算子。",
+      "jobs": []
+    },
+    {
+      "id": "gamma5-scope",
+      "title": "23 · γ₅ 与高阶 ε 适用范围",
+      "status": "PASS",
+      "hypothesis": "本过程实际闭合迹不包含异常三角，γ₅处方需要按来源说明。",
+      "result": "10项通过：107个实际闭合迹仅36一点＋71两点；odd-γ₅在D维协变积分后精确为0，两个负对照非零。",
+      "decision": "说明FormCalc实际代数及Kreimer参考；有限ε⁰包不用于未检查的NNLO正ε减除输入。",
+      "jobs": []
+    },
+    {
+      "id": "model-connection",
+      "title": "24 · 最小真实模型连接诊断",
+      "status": "FAIL",
+      "hypothesis": "独立于Deep Agents循环的最小请求可区分连接限制与编排问题。",
+      "result": "gpt-6-astra、effort=max、禁用重试的单次Responses请求4.595秒返回429：The usage limit has been reached。",
+      "decision": "停止自动API重试；原生科学链继续，界面分开显示配置与最后连接结果。",
+      "jobs": []
+    },
+    {
+      "id": "recipe-v4",
+      "title": "25 · 完整振幅复现与真实故障续算",
+      "status": "PASS",
+      "hypothesis": "将本轮已验收代码快照化后，应在新运行中重现完整振幅，并只复用已完成阶段。",
+      "result": "15任务/21阶段通过、892项检查，16helicity与发布包一致；取消清理3进程，4已验证阶段复用，未完成EW在attempt2重算。补充UV68/68、γ₅10/10。",
+      "decision": "采用显式v4完整振幅配方；新研究仍停在人工门。Born正交有限分量第二算法只完成方案盘点，未启动新实验。",
+      "jobs": []
+    }
+  ],
+  "artifacts": [
+    {
+      "id": "se-a1-generation",
+      "title": "首次自能生成报告（含已识别适配缺陷）",
+      "path": "experiments/goal_5h_20261031/selfenergy-a1/generate_report.json",
+      "kind": "json"
+    },
+    {
+      "id": "se-a1-log",
+      "title": "ABISS/FeynArts 原始生成日志",
+      "path": "experiments/goal_5h_20261031/selfenergy-a1/work/generate.stdout.log",
+      "kind": "text"
+    },
+    {
+      "id": "baseline-b",
+      "title": "同点 baseline 第二次实际报告",
+      "path": "experiments/bbbar_v1_20261031/baseline_b/report.json",
+      "kind": "json"
+    },
+    {
+      "id": "ir-qcd",
+      "title": "独立 IR 与负对照实际报告",
+      "path": "experiments/bbbar_v1_20261031/ir_check_a/report.json",
+      "kind": "json"
+    },
+    {
+      "id": "born-check",
+      "title": "新旧 Born 符号比较",
+      "path": "experiments/goal_5h_20261031/selfenergy-a2/work/born_check_report.json",
+      "kind": "json"
+    },
+    {
+      "id": "se-projection",
+      "title": "全部270个自能干涉投影",
+      "path": "experiments/goal_5h_20261031/selfenergy-a2/project_report.json",
+      "kind": "json"
+    },
+    {
+      "id": "combined",
+      "title": "完整QCD/EW装配、数值与负对照",
+      "path": "experiments/bbbar_v1_20261031/combined_b/report.json",
+      "kind": "json"
+    },
+    {
+      "id": "tensor-qa",
+      "title": "独立张量积分与AMFlow交叉检查",
+      "path": "experiments/bbbar_v1_20261031/se_reference_a/report.json",
+      "kind": "json"
+    },
+    {
+      "id": "ward-aa",
+      "title": "真实AA背景场Ward检查",
+      "path": "experiments/goal_5h_20261031/ward-aa-a4/check_report.json",
+      "kind": "json"
+    },
+    {
+      "id": "fresh-se",
+      "title": "新生成自能独立积分报告",
+      "path": "experiments/goal_5h_20261031/selfenergy-integrate-a1/report.json",
+      "kind": "json"
+    },
+    {
+      "id": "ward-neutral",
+      "title": "中性混合与Goldstone/tadpole Ward",
+      "path": "experiments/goal_5h_20261031/ward-neutral-a1/check_report.json",
+      "kind": "json"
+    },
+    {
+      "id": "ward-bb",
+      "title": "光子bb顶点与CMS反项检查",
+      "path": "experiments/goal_5h_20261031/bbward-numeric-b1/numeric_report.json",
+      "kind": "json"
+    },
+    {
+      "id": "qcd-uv",
+      "title": "未收缩QCD振幅的独立UV检查",
+      "path": "experiments/goal_5h_20261031/formfactor-a3/report.json",
+      "kind": "json"
+    },
+    {
+      "id": "coverage-c",
+      "title": "原NLO直接自能交叉检查",
+      "path": "experiments/bbbar_v1_20261031/coverage_c/coverage_check.json",
+      "kind": "json"
+    },
+    {
+      "id": "ward-zbb",
+      "title": "Z/Goldstone 底夸克反项检查",
+      "path": "experiments/goal_5h_20261031/zward-ct-a2/report.json",
+      "kind": "json"
+    },
+    {
+      "id": "ward-lepton",
+      "title": "电子离壳 Ward 实际报告",
+      "path": "experiments/goal_5h_20261031/lepton-ward-reduce-a1/reduce_report.json",
+      "kind": "json"
+    },
+    {
+      "id": "ew-uv",
+      "title": "独立EW顶点UV",
+      "path": "experiments/bbbar_v1_20261031/ew_uv_b/report.json",
+      "kind": "json"
+    },
+    {
+      "id": "qcd-formfactors",
+      "title": "QCD有限未收缩形式因子",
+      "path": "experiments/goal_5h_20261031/formfactor-numeric-a7/work/probe_report.json",
+      "kind": "json"
+    },
+    {
+      "id": "qcd-helicity",
+      "title": "QCD完整helicity及独立干涉对照",
+      "path": "experiments/goal_5h_20261031/qcd-helicity-a2/report.json",
+      "kind": "json"
+    },
+    {
+      "id": "ew-helicity",
+      "title": "完整EW helicity与独立有限干涉",
+      "path": "experiments/goal_5h_20261031/ew-finite-a3/report.json",
+      "kind": "json"
+    },
+    {
+      "id": "ew-failure",
+      "title": "首次完整EW失败与残差",
+      "path": "experiments/goal_5h_20261031/ew-finite-a1/report.json",
+      "kind": "json"
+    },
+    {
+      "id": "finite-amplitudes",
+      "title": "完整有限振幅数据包",
+      "path": "experiments/goal_5h_20261031/finite_amplitude_package/amplitudes.json",
+      "kind": "json"
+    },
+    {
+      "id": "prts",
+      "title": "真实PRTS补全与抵消",
+      "path": "experiments/goal_5h_20261031/prts-a4/report.json",
+      "kind": "json"
+    },
+    {
+      "id": "recipe-v2",
+      "title": "13阶段真实工作流验收",
+      "path": "experiments/goal_5h_20261031/recipe_v2_completion_a1.json",
+      "kind": "json"
+    },
+    {
+      "id": "ew-gram",
+      "title": "全部外态 Gram 与 Pauli 方向验收",
+      "path": "experiments/goal_5h_20261031/ew-gram-a2/report.json",
+      "kind": "json"
+    },
+    {
+      "id": "full-source-uv",
+      "title": "逐实际来源 UV 补充验收",
+      "path": "experiments/bbbar_v1_20261031/full_uv_coverage_b/report.json",
+      "kind": "json"
+    },
+    {
+      "id": "gamma5-scope",
+      "title": "实际闭合迹 γ₅ 范围证明",
+      "path": "experiments/goal_5h_20261031/gamma5-scope-a1/report.json",
+      "kind": "json"
+    },
+    {
+      "id": "model-connection",
+      "title": "最小模型请求：实际上游429",
+      "path": "experiments/goal_5h_20261031/model_transport_probe.json",
+      "kind": "json"
+    },
+    {
+      "id": "finite-usage",
+      "title": "有限振幅数据包使用说明",
+      "path": "experiments/goal_5h_20261031/finite_amplitude_package/README.md",
+      "kind": "text"
+    },
+    {
+      "id": "recipe-v4",
+      "title": "完整15任务与取消续算验收",
+      "path": "experiments/goal_5h_20261031/recipe_v4_completion_a1.json",
+      "kind": "json"
+    },
+    {
+      "id": "recipe-v4-extra",
+      "title": "同次fresh输入的UV与γ₅补验",
+      "path": "experiments/goal_5h_20261031/recipe_v4_supplements_a1.json",
+      "kind": "json"
+    },
+    {
+      "id": "v4-report",
+      "title": "完整892项原生阶段报告",
+      "path": "runs/bbbar-recipe-v4-20261031-a/attempts/fresh_helicity/0002/report.json",
+      "kind": "json"
+    },
+    {
+      "id": "scope-clarification",
+      "title": "实际γ₅、归一化与验收边界",
+      "path": "runs/bbbar-recipe-v4-20261031-a/scientific_scope_clarification.json",
+      "kind": "json"
+    },
+    {
+      "id": "run-plan",
+      "title": "v4 实际计划与命令",
+      "path": "runs/bbbar-recipe-v4-20261031-a/plan.json",
+      "kind": "json"
+    },
+    {
+      "id": "run-input",
+      "title": "v4 原始参数",
+      "path": "runs/bbbar-recipe-v4-20261031-a/input.json",
+      "kind": "json"
+    },
+    {
+      "id": "actual-ew-fields",
+      "title": "本次 EW 图的原始粒子插入",
+      "path": "runs/bbbar-recipe-v4-20261031-a/attempts/fresh_helicity/0002/phases/ew_generated/work/ew_fields.m",
+      "kind": "Wolfram"
+    },
+    {
+      "id": "actual-ew-sectors",
+      "title": "本次 EW 各部门 GraphID 覆盖",
+      "path": "runs/bbbar-recipe-v4-20261031-a/attempts/fresh_helicity/0002/phases/ew_sectors/report.json",
+      "kind": "json"
+    },
+    {
+      "id": "actual-ew-finite",
+      "title": "本次 EW 螺旋度、极点与有限结果",
+      "path": "runs/bbbar-recipe-v4-20261031-a/attempts/fresh_helicity/0002/phases/ew_finite/report.json",
+      "kind": "json"
+    },
+    {
+      "id": "notebook-dossier",
+      "title": "研究笔记的真实运行材料",
+      "path": "experiments/notebook_v1_20261031/dossier.json",
+      "kind": "json"
+    },
+    {
+      "id": "code-generation",
+      "title": "01 · 生成本轮的 EW 图与 d 维振幅 · 执行源文件",
+      "path": "runs/bbbar-recipe-v4-20261031-a/code/fixtures/bbbar_ew_scalar/probe.wls",
+      "kind": "mathematica"
+    },
+    {
+      "id": "code-reduction",
+      "title": "02 · 将 55 个标量积分接到实际主积分 · 执行源文件",
+      "path": "runs/bbbar-recipe-v4-20261031-a/code/fixtures/bbbar_ew_scalar/numeric.wls",
+      "kind": "mathematica"
+    },
+    {
+      "id": "code-counterterms",
+      "title": "03 · 从 Born 参数变分构造参数反项 · 执行源文件",
+      "path": "runs/bbbar-recipe-v4-20261031-a/code/fixtures/bbbar_ew_scalar/counterterms.wls",
+      "kind": "mathematica"
+    },
+    {
+      "id": "code-finite",
+      "title": "04 · 装配各外态并与独立有限干涉比较 · 执行源文件",
+      "path": "runs/bbbar-recipe-v4-20261031-a/code/scripts/bbbar_ew_finite.py",
+      "kind": "python"
+    },
+    {
+      "id": "code-ward-code",
+      "title": "Z / χ Ward 残差的实际检查 · 执行源文件",
+      "path": "runs/bbbar-recipe-v4-20261031-a/code/fixtures/bbbar_zward/reduce.wls",
+      "kind": "mathematica"
+    },
+    {
+      "id": "code-ir-code",
+      "title": "独立 IR 算子的实际实现 · 执行源文件",
+      "path": "runs/bbbar-recipe-v4-20261031-a/code/fixtures/bbbar_one_loop/ir_operator.wl",
+      "kind": "mathematica"
+    },
+    {
+      "id": "code-parameters-code",
+      "title": "精确质量和参数替换 · 执行源文件",
+      "path": "runs/bbbar-recipe-v4-20261031-a/code/fixtures/bbbar_ew_scalar/counterterms.wls",
+      "kind": "mathematica"
+    },
+    {
+      "id": "code-ward-reduction",
+      "title": "本轮张量约化笔记对应的代码 · 执行源文件",
+      "path": "runs/bbbar-recipe-v4-20261031-a/code/fixtures/bbbar_selfenergy/ward_aa_check.wls",
+      "kind": "mathematica"
+    }
+  ],
+  "result_summary": {
+    "process": "e- e+ -> b bbar",
+    "point": {
+      "s_GeV2": "6561",
+      "t_GeV2": "-956",
+      "mu_GeV": "1"
+    },
+    "observable": "ordered Born interference; initial spins averaged, fixed external colour; no extra 2Re or Nc",
+    "target_digits": 15,
+    "guard_digits": 5,
+    "target_supported_by_numerical_checks": true,
+    "finite_scheme": "minimal Laurent poles, stated S_epsilon convention, full d-dimensional Born",
+    "QCD": {
+      "coupling": "EL^4 GS^2",
+      "finite": {
+        "constant": {
+          "real": "-0.5258342034199846503025010975473133576746611141247682584057`40.",
+          "imaginary": "1.0333985403798352533658461062393536688868893625036257904805`40.",
+          "precision": "53.032241858063436"
+        },
+        "hadronic_delta_alpha_over_alpha": {
+          "real": "0",
+          "imaginary": "0",
+          "precision": "Infinity"
+        }
+      },
+      "pole_check": "joint renormalized-QCD/IR consistency"
+    },
+    "EW": {
+      "coupling": "EL^6",
+      "finite": {
+        "constant": {
+          "real": "-2.5637980867553998594108685998099114411158381124008912602706`40.",
+          "imaginary": "-1.1979087180384310737738675021185769525688847535673084389584`40.",
+          "precision": "41.615979515735"
+        },
+        "hadronic_delta_alpha_over_alpha": {
+          "real": "0.2910723857388413198411342210017063508374686121815929442825`40.",
+          "imaginary": "0``44.964784359079985",
+          "precision": "42.637214910535754"
+        }
+      },
+      "neutral_selfenergy_uv_check": "separate off-shell two-point-plus-parameter-CT pole cancellation",
+      "other_sector_pole_check": "joint renormalized EW/IR consistency"
+    },
+    "negative_controls": {
+      "remove_selfenergy_single_pole": {
+        "real": "2.4526815849355654214107740596090745768358662364392822303498`40.",
+        "imaginary": "0.387940670806856343849977384985667019226675201127152465432`40.",
+        "precision": "55.20018605839666"
+      },
+      "remove_counterterms_single_pole": {
+        "real": "-2.1890039621028068173080091704150039448833270607705136439404`40.",
+        "imaginary": "-0.383498597264022088214599486019702957979837920996358725792`40.",
+        "precision": "55.13486353774428"
+      }
+    },
+    "source_precision_diagnosis": {
+      "electron_vertex_new_minus_original_finite": {
+        "real": "-6.6622247671219290839739400865372035962891175591244004`32.19470656989218*^-24",
+        "imaginary": "4.5503092269649035383282738287127122630346608562504119`31.392691613237368*^-25",
+        "precision": "32.1584104893902"
+      },
+      "selfenergy_crosscheck_residual_after_consistent_sources": {
+        "real": "0``53.72916505067337",
+        "imaginary": "0``54.1411926837114",
+        "precision": "0."
+      },
+      "priority": "Native exact-point full factorizable AMFlow masters preferred over earlier table/mixed-source eeV; scalar normalization checked independently by Feynman-parameter reference",
+      "stored_precision_is_not_validation": true,
+      "differing_master_coefficient_count": 24
+    },
+    "full_helicity_amplitude_available": false,
+    "scientific_acceptance": false
+  },
+  "helicity_summary": {
+    "QCD_available": true,
+    "EW_available": true,
+    "source": "qcd-helicity",
+    "rows": [
+      {
+        "helicities": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "born": {
+          "real": "-2.749642895171839438220430250227968150835e-83",
+          "imaginary": "-5.671227508189199280192710412687651166923e-84"
+        },
+        "QCD": {
+          "real": "7.092298438810059773322433867093482885503e-84",
+          "imaginary": "-7.403096051054617574995397979721190063729e-84"
+        },
+        "EW": {
+          "constant": {
+            "real": "2.422185529387169917979721951609744148205e-73",
+            "imaginary": "1.43632183065332471742316927297413375923e-73"
+          },
+          "hadronic": {
+            "real": "-1.666830099926284678811948384952659048689e-74",
+            "imaginary": "-3.437891055154248395679801481054788088896e-75"
+          }
+        }
+      },
+      {
+        "helicities": [
+          -1,
+          -1,
+          -1,
+          1
+        ],
+        "born": {
+          "real": "-1.985039608884084220312815109995547597258e-81",
+          "imaginary": "-3.175182433001408784876321530630408732392e-82"
+        },
+        "QCD": {
+          "real": "3.749266124801766459185538258109317259175e-82",
+          "imaginary": "-5.151476426673914280077207165992621599751e-82"
+        },
+        "EW": {
+          "constant": {
+            "real": "1.03390245488072806950892857276326697303e-71",
+            "imaginary": "6.935166412602912145712983853426985037469e-72"
+          },
+          "hadronic": {
+            "real": "-1.203328539660097154820802720779079649469e-72",
+            "imaginary": "-1.924791637989473101521943876943784317568e-73"
+          }
+        }
+      },
+      {
+        "helicities": [
+          -1,
+          -1,
+          1,
+          -1
+        ],
+        "born": {
+          "real": "1.199454626442496610337787276742556270127e-82",
+          "imaginary": "8.966347019889112941409259747334731098994e-84"
+        },
+        "QCD": {
+          "real": "-1.959221136027969378809553237957792406546e-83",
+          "imaginary": "3.254062315846059840278157663621802017898e-83"
+        },
+        "EW": {
+          "constant": {
+            "real": "1.235843101156930905815461157136181247066e-73",
+            "imaginary": "-4.731227192625488678861767681394004222563e-74"
+          },
+          "hadronic": {
+            "real": "7.271079013063059132026598109613942047614e-74",
+            "imaginary": "5.435388400936879068166777047852671065157e-75"
+          }
+        }
+      },
+      {
+        "helicities": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "born": {
+          "real": "-2.749642895171839438220430250227968150835e-83",
+          "imaginary": "-5.671227508189199280192710412687651166923e-84"
+        },
+        "QCD": {
+          "real": "7.092298438810059773322433867093482885503e-84",
+          "imaginary": "-7.403096051054617574995397979721190063729e-84"
+        },
+        "EW": {
+          "constant": {
+            "real": "2.422185529387169917979721951609744148205e-73",
+            "imaginary": "1.43632183065332471742316927297413375923e-73"
+          },
+          "hadronic": {
+            "real": "-1.666830099926284678811948384952659048689e-74",
+            "imaginary": "-3.437891055154248395679801481054788088896e-75"
+          }
+        }
+      },
+      {
+        "helicities": [
+          -1,
+          1,
+          -1,
+          -1
+        ],
+        "born": {
+          "real": "0.05131512082169050185499431828525400064411",
+          "imaginary": "0.01058390983429272512508680242370310363335"
+        },
+        "QCD": {
+          "real": "-0.01323597882219830973052242569138709478017",
+          "imaginary": "0.01381600385204589243516745969243311564318"
+        },
+        "EW": {
+          "constant": {
+            "real": "-0.05934054935914422724516280290845882711424",
+            "imaginary": "-0.03518810819956650578561807639261122700794"
+          },
+          "hadronic": {
+            "real": "0.004083527567064942622151551070796473549097",
+            "imaginary": "0.0008422407836833050302838893989079266389736"
+          }
+        }
+      },
+      {
+        "helicities": [
+          -1,
+          1,
+          -1,
+          1
+        ],
+        "born": {
+          "real": "3.704573693718220876741018141128758203145",
+          "imaginary": "0.592567385628430320780467131770776188117"
+        },
+        "QCD": {
+          "real": "-0.699705567310951790271413044493383320084",
+          "imaginary": "0.9613926074147233796445224857162894199641"
+        },
+        "EW": {
+          "constant": {
+            "real": "-2.532933126386598780702799911156858231786",
+            "imaginary": "-1.699029986877446074155842870337083393457"
+          },
+          "hadronic": {
+            "real": "0.2948006077017279725819683172011525366506",
+            "imaginary": "0.04715501426890301287565059661821467413043"
+          }
+        }
+      },
+      {
+        "helicities": [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "born": {
+          "real": "-0.2238478283274882213613440295741212359382",
+          "imaginary": "-0.0167334158723931236907212424294441938608"
+        },
+        "QCD": {
+          "real": "0.03656390052985475061534272351271664439195",
+          "imaginary": "-0.06072883180290761039543420135279315589375"
+        },
+        "EW": {
+          "constant": {
+            "real": "-0.03027662730811341221411590417476368059605",
+            "imaginary": "0.01159092139504073565767929585666147894659"
+          },
+          "hadronic": {
+            "real": "-0.01781324418935287227461303595400905808475",
+            "imaginary": "-0.001331602925451872872371312045522813828638"
+          }
+        }
+      },
+      {
+        "helicities": [
+          -1,
+          1,
+          1,
+          1
+        ],
+        "born": {
+          "real": "0.05131512082169050185499431828525400064411",
+          "imaginary": "0.01058390983429272512508680242370310363335"
+        },
+        "QCD": {
+          "real": "-0.01323597882219830973052242569138709478017",
+          "imaginary": "0.01381600385204589243516745969243311564318"
+        },
+        "EW": {
+          "constant": {
+            "real": "-0.05934054935914422724516280290845882711424",
+            "imaginary": "-0.03518810819956650578561807639261122700794"
+          },
+          "hadronic": {
+            "real": "0.004083527567064942622151551070796473549097",
+            "imaginary": "0.0008422407836833050302838893989079266389736"
+          }
+        }
+      },
+      {
+        "helicities": [
+          1,
+          -1,
+          -1,
+          -1
+        ],
+        "born": {
+          "real": "0.08523685105434065369652447816879727275834",
+          "imaginary": "0.007964445507998172465752479326131897045413"
+        },
+        "QCD": {
+          "real": "-0.01901155961542303860306882877700637037364",
+          "imaginary": "0.0248159225354345203793786824222870701253"
+        },
+        "EW": {
+          "constant": {
+            "real": "0.01217055783773215414271695732589290134821",
+            "imaginary": "0.003120366125340878321275371930982900838009"
+          },
+          "hadronic": {
+            "real": "0.006782933089442972844587030506652345035914",
+            "imaginary": "0.0006337904357919752885307376863761261897304"
+          }
+        }
+      },
+      {
+        "helicities": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "born": {
+          "real": "-0.6882120876366873746288842440649176480643",
+          "imaginary": "-0.07648166029971332364680593316219275778767"
+        },
+        "QCD": {
+          "real": "0.1206197876189844720910884286777952274628",
+          "imaginary": "-0.1835002872416681809044221932765883295387"
+        },
+        "EW": {
+          "constant": {
+            "real": "-0.1555197401232473519571655895651162264568",
+            "imaginary": "-0.05620751557045882434113708580383230325817"
+          },
+          "hadronic": {
+            "real": "-0.05476617782148573234572878127004636354579",
+            "imaginary": "-0.006086217146287272397375906752599528014657"
+          }
+        }
+      },
+      {
+        "helicities": [
+          1,
+          -1,
+          1,
+          -1
+        ],
+        "born": {
+          "real": "0.02297809774413926530224498943229474209758",
+          "imaginary": "0.07309131449666646845905868275734805661838"
+        },
+        "QCD": {
+          "real": "-0.0216881021609816615623097103824892539604",
+          "imaginary": "-0.00492195665868065649097168652981805815032"
+        },
+        "EW": {
+          "constant": {
+            "real": "0.3351815395190952882829003521364624528999",
+            "imaginary": "0.1933296728434439197679460270324195732872"
+          },
+          "hadronic": {
+            "real": "0.001828538919414246680384293702695716258631",
+            "imaginary": "0.005816421999614388182536514475126936916806"
+          }
+        }
+      },
+      {
+        "helicities": [
+          1,
+          -1,
+          1,
+          1
+        ],
+        "born": {
+          "real": "0.08523685105434065369652447816879727275834",
+          "imaginary": "0.007964445507998172465752479326131897045413"
+        },
+        "QCD": {
+          "real": "-0.01901155961542303860306882877700637037364",
+          "imaginary": "0.0248159225354345203793786824222870701253"
+        },
+        "EW": {
+          "constant": {
+            "real": "0.01217055783773215414271695732589290134821",
+            "imaginary": "0.003120366125340878321275371930982900838009"
+          },
+          "hadronic": {
+            "real": "0.006782933089442972844587030506652345035914",
+            "imaginary": "0.0006337904357919752885307376863761261897304"
+          }
+        }
+      },
+      {
+        "helicities": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "born": {
+          "real": "4.567287344460881310637771769003856688861e-83",
+          "imaginary": "4.267627290822581220245595385260856187546e-84"
+        },
+        "QCD": {
+          "real": "-1.018705578114659548973688897883684531815e-83",
+          "imaginary": "1.329723558944635624133302556333633211852e-83"
+        },
+        "EW": {
+          "constant": {
+            "real": "4.967825441033220793325491103904504666542e-74",
+            "imaginary": "1.273683131823905630759905492649235700988e-74"
+          },
+          "hadronic": {
+            "real": "2.768683902235972755717884883789706122497e-74",
+            "imaginary": "2.587030350777746642263287812846483736567e-75"
+          }
+        }
+      },
+      {
+        "helicities": [
+          1,
+          1,
+          -1,
+          1
+        ],
+        "born": {
+          "real": "-3.687680057730119283227538698955143734884e-82",
+          "imaginary": "-4.098153731037535925224254459074427088997e-83"
+        },
+        "QCD": {
+          "real": "6.463228318142947673220123766546083210965e-83",
+          "imaginary": "-9.832584489653407494893774172138222791929e-83"
+        },
+        "EW": {
+          "constant": {
+            "real": "-6.34806499314173990810232951741538580643e-73",
+            "imaginary": "-2.294300142615545259188398849992751339167e-73"
+          },
+          "hadronic": {
+            "real": "-2.235467060073748440055663465872307454954e-73",
+            "imaginary": "-2.484295689819631074573285955762057956071e-74"
+          }
+        }
+      },
+      {
+        "helicities": [
+          1,
+          1,
+          1,
+          -1
+        ],
+        "born": {
+          "real": "1.231246505806340175631376384906959700778e-83",
+          "imaginary": "3.91648719493180758211062019742953149379e-83"
+        },
+        "QCD": {
+          "real": "-1.162124049632894742736610109494451915575e-83",
+          "imaginary": "-2.637355800819714015466746444193218628929e-84"
+        },
+        "EW": {
+          "constant": {
+            "real": "1.368156991313325364856226706151840157442e-72",
+            "imaginary": "7.891405472645574246562078035549466173871e-73"
+          },
+          "hadronic": {
+            "real": "7.463800989978421568935357067636240537818e-75",
+            "imaginary": "2.374169661795381335453019455126615005158e-74"
+          }
+        }
+      },
+      {
+        "helicities": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "born": {
+          "real": "4.567287344460881310637771769003856688861e-83",
+          "imaginary": "4.267627290822581220245595385260856187546e-84"
+        },
+        "QCD": {
+          "real": "-1.018705578114659548973688897883684531815e-83",
+          "imaginary": "1.329723558944635624133302556333633211852e-83"
+        },
+        "EW": {
+          "constant": {
+            "real": "4.967825441033220793325491103904504666542e-74",
+            "imaginary": "1.273683131823905630759905492649235700988e-74"
+          },
+          "hadronic": {
+            "real": "2.768683902235972755717884883789706122497e-74",
+            "imaginary": "2.587030350777746642263287812846483736567e-75"
+          }
+        }
+      }
+    ],
+    "scientific_acceptance": false
+  },
+  "replay_profile_id": "bbbar_bfm_reference_v4"
+}
