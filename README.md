@@ -9,7 +9,7 @@ It couples a persistent, human-gated **LangGraph** state machine and Linux **Lan
 
 ## Key Capabilities
 
-- **Declarative & Natural-Language Process Specification (`ProcessCalculationSpec` v2)**: SHA-256 locks reaction quantum numbers, perturbative orders ($\mathcal{O}(\alpha^m\alpha_s^n)$ Born, 1PI/1PR virtual, and 1-/2-loop counterterms), rational kinematics, BFM quantum gauge parameter $\xi_Q$, Complex-Mass Scheme poles $\mu_V^2 = M_V^2 - i M_V \Gamma_V$, PRTS tadpole scheme, Kreimer $\gamma_5$ spinor ordering, $+i0$ causal prescription, and working/target precision.
+- **Declarative & Natural-Language Process Specification (`ProcessCalculationSpec` v2)**: SHA-256 locks standard model process quantum numbers, perturbative orders ($\mathcal{O}(\alpha^m\alpha_s^n)$ Born, 1PI/1PR virtual, and 1-/2-loop counterterms), rational kinematics, BFM quantum gauge parameter $\xi_Q$, Complex-Mass Scheme poles $\mu_V^2 = M_V^2 - i M_V \Gamma_V$, PRTS tadpole scheme, Kreimer $\gamma_5$ spinor ordering, $+i0$ causal prescription, and working/target precision.
 - **Three Mandatory Physicist Review Gates**:
   - **Gate 1 (`AWAITING_PLAN_REVIEW`)**: Inspect locked physical conventions and 6-stage DAG before launching compute jobs.
   - **Gate 2 (`AWAITING_TASK_REVIEW`)**: Verify complete diagram-partition closure, one-loop UV cancellation, and $\xi_Q = 1 \leftrightarrow 2$ quantum-gauge invariance before releasing heavy two-loop IBP and master-integral stages.
