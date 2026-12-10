@@ -7,8 +7,8 @@ It couples a persistent, human-gated **LangGraph** state machine and Linux **Lan
 <img src="fig1_architecture.png" width="900">
 
 ---
-We summarized the key features and functions for the agent below. However to get a better understanding ofhow our agent works, we recommend user to read the Manuel of the agent
-[![Manual](https://img.shields.io/badge/📖-User%20Manual-blue)](./Manuel.pdf).
+We summarized the key features and functions for the agent below. However to get a better understanding ofhow our agent works, we recommend user to read the Manuel of the agent.
+[![Manual](https://img.shields.io/badge/📖-User%20Manual-blue)](./Manuel.pdf)
 ## Key Capabilities
 
 - **Declarative & Natural-Language Process Specification (`ProcessCalculationSpec` v2)**: locks standard model process quantum numbers, perturbative orders ($\mathcal{O}(\alpha^m\alpha_s^n)$ Born, 1PI/1PR virtual, and 1-/2-loop counterterms), rational kinematics, BFM quantum gauge parameter $\xi_Q$, Complex-Mass Scheme poles $\mu_V^2 = M_V^2 - i M_V \Gamma_V$, PRTS tadpole scheme, Kreimer $\gamma_5$ spinor ordering, $+i0$ causal prescription, and working/target precision.
