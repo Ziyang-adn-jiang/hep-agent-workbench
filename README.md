@@ -7,7 +7,7 @@ It couples a persistent, human-gated **LangGraph** state machine and Linux **Lan
 <img src="fig1_architecture.png" width="900">
 
 ---
-We summarized the key features and function for the agent in here. But to get a better understanding of how did our agent work, we recommendate user to read the Manuel of the agent
+We summarized the key features and functions for the agent below. However to get a better understanding ofhow our agent works, we recommend user to read the Manuel of the agent
 [![Manual](https://img.shields.io/badge/📖-User%20Manual-blue)](./Manuel.pdf).
 ## Key Capabilities
 
