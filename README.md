@@ -10,18 +10,18 @@ It couples a persistent, human-gated **LangGraph** state machine and Linux **Lan
 
 ## Key Capabilities
 
-- **Declarative & Natural-Language Process Specification (`ProcessCalculationSpec` v2)**: SHA-256 locks standard model process quantum numbers, perturbative orders ($\mathcal{O}(\alpha^m\alpha_s^n)$ Born, 1PI/1PR virtual, and 1-/2-loop counterterms), rational kinematics, BFM quantum gauge parameter $\xi_Q$, Complex-Mass Scheme poles $\mu_V^2 = M_V^2 - i M_V \Gamma_V$, PRTS tadpole scheme, Kreimer $\gamma_5$ spinor ordering, $+i0$ causal prescription, and working/target precision.
+- **Declarative & Natural-Language Process Specification (`ProcessCalculationSpec` v2)**: locks standard model process quantum numbers, perturbative orders ($\mathcal{O}(\alpha^m\alpha_s^n)$ Born, 1PI/1PR virtual, and 1-/2-loop counterterms), rational kinematics, BFM quantum gauge parameter $\xi_Q$, Complex-Mass Scheme poles $\mu_V^2 = M_V^2 - i M_V \Gamma_V$, PRTS tadpole scheme, Kreimer $\gamma_5$ spinor ordering, $+i0$ causal prescription, and working/target precision.
 - **Three Mandatory Physicist Review Gates**:
   - **Gate 1 (`AWAITING_PLAN_REVIEW`)**: Inspect locked physical conventions and 6-stage DAG before launching compute jobs.
   - **Gate 2 (`AWAITING_TASK_REVIEW`)**: Verify whether there is missing feynman diagram, and check one-loop ward identities which guarantee gauge invariance before releasing heavy two-loop IBP and master-integral stages.
-  - **Gate 3 (`AWAITING_SCIENTIFIC_REVIEW`)**: Test whether UV+IR pole cancellation is ture for final result, $\mu_R$ renormalization-scale invariance, Kreimer $\gamma_5$ trace ordering independent, and red-light negative controls (`NC-3A/3B/3C`). Synthetic `test_harness` approvals are rejected in `research` mode.
+  - **Gate 3 (`AWAITING_SCIENTIFIC_REVIEW`)**: Test UV+IR pole cancellation, $\mu_R$ renormalization-scale invariance, Kreimer $\gamma_5$ trace ordering independent.
 - **Six-Stage Multi-Loop Pipeline**:
-  1. Diagram discovery, coupling-order partition closure, Born reference, and dynamic two-loop infrared operator construction (`ir_operator_2loop.py`).
-  2. Extended one-loop evaluation ($\mathcal{O}(\varepsilon^{-2}\dots\varepsilon^2)$), multiplicative two-loop BFM+CMS counterterms, and $\xi_Q = 1 \leftrightarrow 2$ check.
-  3. Shifted-dimension ($D_0 \in \{4, 6, 8\}$) scalar projection and cross-family Symanzik $(U, F)$ + Pak canonical deduplication.
-  4. Tier-sharded `Kira 3` (`FireFly` + `Fermat`) IBP reduction with minimal sector-envelope closure verification.
-  5. Single-variable-$d$ `LiteRed 2` Tarasov dimensional recurrence to $D_0 = 4$ and high-precision `AMFlow 2.0` (`C++ desolver`) master-integral evaluation.
-  6. 320-digit Laurent series assembly, universal two-loop massive/massless QCD$\times$EW infrared subtraction, $\mu_R$ evolution check, and `Ordering I vs II` $\gamma_5$ check.
+  1. Model file generation, kinematics preparation, and process independent IR subtraction term construction (`ir_operator_2loop.py`).
+  2. Extended one-loop evaluation, one-loop ward identities check, and two-loop BFM+CMS counterterms computation.
+  3. Diagram and Amplitude generation, integral families identification.
+  4. IBP reduction rules derivation and Integral decomposition to master integral.
+  5. Master-integral evaluation.
+  6. The verification of physical condition (including two-loop UV-IR pole cancellation, two-loop ward identities testing,...) .
 - **Strict Read-Only Source & Kernel-Level Confinement**: External HEP installations and repository files remain read-only; all mutable checkpoints, detached job locks, caches, and offline `$AllowInternet = False` Wolfram userbases reside strictly inside `$HEP_AGENT_ROOT`.
 
 ---
