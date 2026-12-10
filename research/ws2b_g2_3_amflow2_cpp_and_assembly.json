@@ -1,0 +1,945 @@
+{
+  "schema_version": "ws2b_g2_3_amflow2_cpp_and_assembly_v1",
+  "gate": "G2-3",
+  "generated_at_utc": "2026-11-28T13:10:14.098726+00:00",
+  "job_ids": [
+    "ws2b-g2-3-boxa1134-batch-solve-v1",
+    "ws2b-g2-3-boxa1134-small-int-transport-v1",
+    "ws2b-g2-3-series-asm-c3-d468-v5"
+  ],
+  "amflow2_batch_solve": {
+    "family_id": "BOX$A1$134_mb",
+    "kira_topology": "boxA1134",
+    "mode": "batch_solve",
+    "reused_checkpoint": false,
+    "job_id": "ws2b-g2-3-boxa1134-batch-solve-v1",
+    "job_state": "SUCCEEDED",
+    "exit_code": 0,
+    "cores_allocated": 16,
+    "cpu_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "wall_elapsed_seconds": 810.674,
+    "peak_rss_mib": 12466.2,
+    "numeric_identity": "ba341108fc29c2f47173b8d865c7002607e0bf9b864c2ad9ab21b676a123e35b",
+    "config": {
+      "d0": 4,
+      "desolver": "CPP",
+      "ibp_reducer": "Kira",
+      "reduction_mode": "FireFly",
+      "complex_mode": true,
+      "refine_basis": false,
+      "basis_certified_independent": true,
+      "skip_reduction": true,
+      "blackbox_rank": 3,
+      "blackbox_dot": 0,
+      "use_cache": true,
+      "split_target": true,
+      "uniform_virtual_plus_i0": false,
+      "amf_mode": [
+        "Prescription",
+        "Mass",
+        "Propagator"
+      ],
+      "n_threads": 16,
+      "precision_goal": 70,
+      "eps_order": 6,
+      "prune_scratch_after_validation": true
+    },
+    "cpp_backend_evidence": {
+      "verified": true,
+      "link_count": 152,
+      "confirmed_cache_log_count": 16,
+      "mma_fallback_logs": []
+    },
+    "scratch_prune": {
+      "run_dir": "$HEP_AGENT_ROOT/runs/ws2b-g2-3_boxA1134_batch_solve_v1",
+      "reclaimed_bytes": 15807085,
+      "reclaimed_mib": 15.075,
+      "removed": [
+        "tmp",
+        "wolfram_userbase",
+        "cache"
+      ]
+    },
+    "wolfram_report": {
+      "schema_version": "hep_agent.ws2_amflow2_report.v1",
+      "passed": true,
+      "checks": [
+        {
+          "name": "refine_basis_locked_false",
+          "passed": true
+        },
+        {
+          "name": "all_targets_solved_finite",
+          "passed": true
+        },
+        {
+          "name": "values_wl_exported",
+          "passed": true
+        },
+        {
+          "name": "blind_ref_all_found",
+          "passed": true
+        },
+        {
+          "name": "blind_ref_min_digits_ge_45",
+          "passed": true
+        }
+      ],
+      "solve_elapsed_seconds": 659.454304,
+      "mode": "batch_solve",
+      "family_id": "BOX$A1$134_mb",
+      "d0": 4,
+      "master_count": 31,
+      "precision_goal": 70,
+      "eps_order": 6,
+      "max_laurent_pow": 2,
+      "numeric_identity": "ba341108fc29c2f47173b8d865c7002607e0bf9b864c2ad9ab21b676a123e35b",
+      "values_wl_path": "$HEP_AGENT_ROOT/runs/ws2b-g2-3_boxA1134_batch_solve_v1/amflow2_values.wl",
+      "blind_verification": {
+        "compared": true,
+        "reference_bc_path": "/opt/hep/AMFlow/NNLO/box/box2L/AAg+ZAg/s_6561_t_minus_956/masters/BOX$A1$134_mb/BC/bcs_BOX$A1$134_mb.m",
+        "compared_orders": [
+          -4,
+          -3,
+          -2,
+          -1,
+          0,
+          1,
+          2
+        ],
+        "compared_master_count": 31,
+        "missing_in_reference": [],
+        "min_digits_overall": 70.0,
+        "median_digits_overall": 70.0,
+        "per_order_min_digits": {
+          "-4": 70.0,
+          "-3": 70.0,
+          "-2": 70.0,
+          "-1": 70.0,
+          "0": 70.0,
+          "1": 70.0,
+          "2": 70.0
+        },
+        "worst_entries": [
+          {
+            "indices": [
+              0,
+              0,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "eps_pow": -4,
+            "digits": 70.0
+          },
+          {
+            "indices": [
+              0,
+              0,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "eps_pow": -3,
+            "digits": 70.0
+          },
+          {
+            "indices": [
+              0,
+              0,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "eps_pow": -2,
+            "digits": 70.0
+          },
+          {
+            "indices": [
+              0,
+              0,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "eps_pow": -1,
+            "digits": 70.0
+          },
+          {
+            "indices": [
+              0,
+              0,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "eps_pow": 0,
+            "digits": 70.0
+          },
+          {
+            "indices": [
+              0,
+              0,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "eps_pow": 1,
+            "digits": 70.0
+          },
+          {
+            "indices": [
+              0,
+              0,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "eps_pow": 2,
+            "digits": 70.0
+          },
+          {
+            "indices": [
+              0,
+              0,
+              2,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "eps_pow": -4,
+            "digits": 70.0
+          },
+          {
+            "indices": [
+              0,
+              0,
+              2,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "eps_pow": -3,
+            "digits": 70.0
+          },
+          {
+            "indices": [
+              0,
+              0,
+              2,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "eps_pow": -2,
+            "digits": 70.0
+          }
+        ]
+      },
+      "elapsed_seconds": 659.586968
+    },
+    "values_wl_path": "$HEP_AGENT_ROOT/runs/ws2b-g2-3_boxA1134_batch_solve_v1/amflow2_values.wl",
+    "resource_pre": {
+      "mem_total_gib": 3023.2848,
+      "mem_available_gib": 2781.2116,
+      "disk_total_gib": 7392.1902,
+      "disk_free_gib": 576.9535,
+      "min_mem_available_gib": 130.0,
+      "hard_mem_redline_gib": 105.0,
+      "min_disk_free_gib": 120.0,
+      "hard_disk_redline_gib": 105.0,
+      "mem_ok": true,
+      "disk_ok": true,
+      "can_dispatch": true,
+      "emergency_stop": false,
+      "reason": null
+    },
+    "resource_post": {
+      "mem_total_gib": 3023.2848,
+      "mem_available_gib": 2750.0159,
+      "disk_total_gib": 7392.1902,
+      "disk_free_gib": 576.9527,
+      "min_mem_available_gib": 130.0,
+      "hard_mem_redline_gib": 105.0,
+      "min_disk_free_gib": 120.0,
+      "hard_disk_redline_gib": 105.0,
+      "mem_ok": true,
+      "disk_ok": true,
+      "can_dispatch": true,
+      "emergency_stop": false,
+      "reason": null
+    },
+    "passed": true
+  },
+  "amflow2_small_int_transport_track3_fixed": {
+    "family_id": "BOX$A1$134_mb",
+    "kira_topology": "boxA1134",
+    "mode": "small_int_transport",
+    "reused_checkpoint": false,
+    "job_id": "ws2b-g2-3-boxa1134-small-int-transport-v1",
+    "job_state": "SUCCEEDED",
+    "exit_code": 0,
+    "cores_allocated": 16,
+    "cpu_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "wall_elapsed_seconds": 656.034,
+    "peak_rss_mib": 13320.3,
+    "numeric_identity": "ba341108fc29c2f47173b8d865c7002607e0bf9b864c2ad9ab21b676a123e35b",
+    "config": {
+      "d0": 4,
+      "desolver": "CPP",
+      "ibp_reducer": "Kira",
+      "reduction_mode": "FireFly",
+      "complex_mode": true,
+      "refine_basis": false,
+      "basis_certified_independent": false,
+      "skip_reduction": false,
+      "blackbox_rank": 3,
+      "blackbox_dot": 0,
+      "use_cache": true,
+      "split_target": true,
+      "uniform_virtual_plus_i0": false,
+      "amf_mode": [
+        "Prescription",
+        "Mass",
+        "Propagator"
+      ],
+      "n_threads": 16,
+      "precision_goal": 70,
+      "eps_order": 6,
+      "prune_scratch_after_validation": true
+    },
+    "cpp_backend_evidence": {
+      "verified": true,
+      "link_count": 200,
+      "confirmed_cache_log_count": 16,
+      "mma_fallback_logs": []
+    },
+    "scratch_prune": {
+      "run_dir": "$HEP_AGENT_ROOT/runs/ws2b-g2-3_boxA1134_small_int_transport_v1",
+      "reclaimed_bytes": 21850779,
+      "reclaimed_mib": 20.839,
+      "removed": [
+        "tmp",
+        "wolfram_userbase",
+        "cache",
+        "cache_bc",
+        "cache_de_leg_1_s",
+        "cache_de_leg_2_t"
+      ]
+    },
+    "wolfram_report": {
+      "schema_version": "hep_agent.ws2_amflow2_report.v1",
+      "passed": true,
+      "checks": [
+        {
+          "name": "refine_basis_locked_false",
+          "passed": true
+        },
+        {
+          "name": "base_point_boundary_solved",
+          "passed": true
+        },
+        {
+          "name": "all_targets_solved_finite",
+          "passed": true
+        },
+        {
+          "name": "values_wl_exported",
+          "passed": true
+        },
+        {
+          "name": "blind_ref_all_found",
+          "passed": true
+        },
+        {
+          "name": "blind_ref_min_digits_ge_45",
+          "passed": true
+        }
+      ],
+      "legs": [
+        {
+          "leg_index": 1,
+          "var": "s",
+          "start": "400",
+          "end": "6561",
+          "reused_cached_de": false,
+          "de_master_count": 31,
+          "de_build_seconds": 17.741789,
+          "cpp_transport_seconds": 11.442058,
+          "max_taylor_steps_per_eps": 8
+        },
+        {
+          "leg_index": 2,
+          "var": "t",
+          "start": "-100",
+          "end": "-956",
+          "reused_cached_de": false,
+          "de_master_count": 31,
+          "de_build_seconds": 20.043439,
+          "cpp_transport_seconds": 7.163653,
+          "max_taylor_steps_per_eps": 6
+        }
+      ],
+      "marginal_point_transport": {
+        "var": "t",
+        "start": "-956",
+        "end": "-2500",
+        "cpp_transport_seconds": 3.957214,
+        "max_taylor_steps_per_eps": 3
+      },
+      "base_point_solve_seconds": 578.288165,
+      "fit_eps_seconds": 1.993642,
+      "mode": "small_int_transport",
+      "family_id": "BOX$A1$134_mb",
+      "d0": 4,
+      "master_count": 31,
+      "precision_goal": 70,
+      "eps_order": 6,
+      "max_laurent_pow": 2,
+      "numeric_identity": "ba341108fc29c2f47173b8d865c7002607e0bf9b864c2ad9ab21b676a123e35b",
+      "values_wl_path": "$HEP_AGENT_ROOT/runs/ws2b-g2-3_boxA1134_small_int_transport_v1/amflow2_values.wl",
+      "blind_verification": {
+        "compared": true,
+        "reference_bc_path": "/opt/hep/AMFlow/NNLO/box/box2L/AAg+ZAg/s_6561_t_minus_956/masters/BOX$A1$134_mb/BC/bcs_BOX$A1$134_mb.m",
+        "compared_orders": [
+          -4,
+          -3,
+          -2,
+          -1,
+          0,
+          1,
+          2
+        ],
+        "compared_master_count": 31,
+        "missing_in_reference": [],
+        "min_digits_overall": 70.0,
+        "median_digits_overall": 70.0,
+        "per_order_min_digits": {
+          "-4": 70.0,
+          "-3": 70.0,
+          "-2": 70.0,
+          "-1": 70.0,
+          "0": 70.0,
+          "1": 70.0,
+          "2": 70.0
+        },
+        "worst_entries": [
+          {
+            "indices": [
+              0,
+              0,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "eps_pow": -4,
+            "digits": 70.0
+          },
+          {
+            "indices": [
+              0,
+              0,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "eps_pow": -3,
+            "digits": 70.0
+          },
+          {
+            "indices": [
+              0,
+              0,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "eps_pow": -2,
+            "digits": 70.0
+          },
+          {
+            "indices": [
+              0,
+              0,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "eps_pow": -1,
+            "digits": 70.0
+          },
+          {
+            "indices": [
+              0,
+              0,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "eps_pow": 0,
+            "digits": 70.0
+          },
+          {
+            "indices": [
+              0,
+              0,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "eps_pow": 1,
+            "digits": 70.0
+          },
+          {
+            "indices": [
+              0,
+              0,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "eps_pow": 2,
+            "digits": 70.0
+          },
+          {
+            "indices": [
+              0,
+              0,
+              2,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "eps_pow": -4,
+            "digits": 70.0
+          },
+          {
+            "indices": [
+              0,
+              0,
+              2,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "eps_pow": -3,
+            "digits": 70.0
+          },
+          {
+            "indices": [
+              0,
+              0,
+              2,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "eps_pow": -2,
+            "digits": 70.0
+          }
+        ]
+      },
+      "elapsed_seconds": 647.986589
+    },
+    "values_wl_path": "$HEP_AGENT_ROOT/runs/ws2b-g2-3_boxA1134_small_int_transport_v1/amflow2_values.wl",
+    "resource_pre": {
+      "mem_total_gib": 3023.2848,
+      "mem_available_gib": 2750.0204,
+      "disk_total_gib": 7392.1902,
+      "disk_free_gib": 576.9527,
+      "min_mem_available_gib": 130.0,
+      "hard_mem_redline_gib": 105.0,
+      "min_disk_free_gib": 120.0,
+      "hard_disk_redline_gib": 105.0,
+      "mem_ok": true,
+      "disk_ok": true,
+      "can_dispatch": true,
+      "emergency_stop": false,
+      "reason": null
+    },
+    "resource_post": {
+      "mem_total_gib": 3023.2848,
+      "mem_available_gib": 2729.2586,
+      "disk_total_gib": 7392.1902,
+      "disk_free_gib": 576.9517,
+      "min_mem_available_gib": 130.0,
+      "hard_mem_redline_gib": 105.0,
+      "min_disk_free_gib": 120.0,
+      "hard_disk_redline_gib": 105.0,
+      "mem_ok": true,
+      "disk_ok": true,
+      "can_dispatch": true,
+      "emergency_stop": false,
+      "reason": null
+    },
+    "passed": true,
+    "base_point_boundary_solved_check": true
+  },
+  "series_assembly_c3_d4_d6_d8_with_tarasov": {
+    "schema_version": "hep_agent.ws2_series_assembly.v1",
+    "together_used": false,
+    "passed": true,
+    "checks": [
+      {
+        "name": "theorem1_measure_bridge_identity",
+        "passed": true
+      },
+      {
+        "name": "theorem2_mu_channel_scaling_identity",
+        "passed": true
+      },
+      {
+        "name": "all_channels_assembled_and_contracted",
+        "passed": true
+      },
+      {
+        "name": "reference_laurent_verification_passed",
+        "passed": true
+      }
+    ],
+    "rule_load_seconds": 24.170285,
+    "reference_verification": {
+      "passed": true,
+      "mu_r_tested": "17/5",
+      "min_matched_digits": 70.0,
+      "channels": {
+        "4": {
+          "d0": 4,
+          "mu_bridge_power": 0,
+          "compared_orders": [
+            -4,
+            -3,
+            -2,
+            -1,
+            0
+          ],
+          "min_matched_digits": 70.0,
+          "passed": true
+        },
+        "6": {
+          "d0": 6,
+          "mu_bridge_power": 2,
+          "compared_orders": [
+            -4,
+            -3,
+            -2,
+            -1,
+            0
+          ],
+          "min_matched_digits": 70.0,
+          "passed": true
+        },
+        "8": {
+          "d0": 8,
+          "mu_bridge_power": 4,
+          "compared_orders": [
+            -4,
+            -3,
+            -2,
+            -1,
+            0
+          ],
+          "min_matched_digits": 70.0,
+          "passed": true
+        }
+      },
+      "orders": [
+        {
+          "eps_order": -4,
+          "matched_digits": 70.0,
+          "fresh_re": "1.0765986228242747316595328944544866817823141453364210922e-99",
+          "arch_re": "1.491462617016662627202269074516154399066020542191781505e-81"
+        },
+        {
+          "eps_order": -3,
+          "matched_digits": 70.0,
+          "fresh_re": "1.08016901406506810908077874040274270833140219497783691307779e-95",
+          "arch_re": "1.903552274121761176788022285020351450527061581833765864685e-78"
+        },
+        {
+          "eps_order": -2,
+          "matched_digits": 70.0,
+          "fresh_re": "-8.7468473979986795974107624383647219423536155338695799813206e-96",
+          "arch_re": "2.2990619082792865364193097903567053148585629693286780878527e-77"
+        },
+        {
+          "eps_order": -1,
+          "matched_digits": 70.0,
+          "fresh_re": "0.0011990032673984086534140574608900157663167354752393736628",
+          "arch_re": "0.0011990032673984086534140574608900157663167354752393736628"
+        },
+        {
+          "eps_order": 0,
+          "matched_digits": 70.0,
+          "fresh_re": "-0.0050521075986438224783756436286464547095232680954269052632",
+          "arch_re": "-0.0050521075986438224783756436286464547095232680954269052632"
+        }
+      ]
+    },
+    "working_precision": 320,
+    "loop_order": 2,
+    "mu_r": "17/5",
+    "channels": {
+      "4": {
+        "d0": 4,
+        "mu_bridge_power": 0,
+        "contribution_file_count": 8,
+        "active_master_count": 75,
+        "elapsed_seconds": 43.801466,
+        "coeff_file": "$HEP_AGENT_ROOT/runs/ws2b_g2_3_series_asm_c3_d468_v5/assembled_coeffs_dim4.wl",
+        "coeff_file_bytes": 275742
+      },
+      "6": {
+        "d0": 6,
+        "mu_bridge_power": 2,
+        "contribution_file_count": 8,
+        "active_master_count": 75,
+        "elapsed_seconds": 54.814207,
+        "coeff_file": "$HEP_AGENT_ROOT/runs/ws2b_g2_3_series_asm_c3_d468_v5/assembled_coeffs_dim6.wl",
+        "coeff_file_bytes": 208261
+      },
+      "8": {
+        "d0": 8,
+        "mu_bridge_power": 4,
+        "contribution_file_count": 8,
+        "active_master_count": 75,
+        "elapsed_seconds": 38.919481,
+        "coeff_file": "$HEP_AGENT_ROOT/runs/ws2b_g2_3_series_asm_c3_d468_v5/assembled_coeffs_dim8.wl",
+        "coeff_file_bytes": 213005
+      }
+    },
+    "assembled_laurent_series": [
+      {
+        "eps_order": -4,
+        "re": "1.0765986228242747316595328944544866817823141453364210922e-99",
+        "im": "-3.484229791346237712180878718076323291842936951756852577e-100"
+      },
+      {
+        "eps_order": -3,
+        "re": "1.08016901406506810908077874040274270833140219497783691307779e-95",
+        "im": "-1.2646023680790433627568659899880192735818568818861998707538e-96"
+      },
+      {
+        "eps_order": -2,
+        "re": "-8.7468473979986795974107624383647219423536155338695799813206e-96",
+        "im": "-2.7628643215224488225000206252951163263343758056261929714591e-96"
+      },
+      {
+        "eps_order": -1,
+        "re": "0.0011990032673984086534140574608900157663167354752393736628",
+        "im": "-0.0008638224088359411039644139138869156240474493247058483706"
+      },
+      {
+        "eps_order": 0,
+        "re": "-0.0050521075986438224783756436286464547095232680954269052632",
+        "im": "0.0071042893043332540640740427281467925080354481044843560938"
+      }
+    ],
+    "elapsed_seconds": 749.617386,
+    "job_id": "ws2b-g2-3-series-asm-c3-d468-v5",
+    "job_state": "SUCCEEDED",
+    "python_theorem1_and_2_check": {
+      "passed": true,
+      "loop_order": 2,
+      "mu_r_tested": "17/5",
+      "theorem1_series_max_rel_error": "3.71876275367e-109",
+      "theorem2_bridge_exponents_by_d0": {
+        "4": 0,
+        "6": 2,
+        "8": 4
+      },
+      "theorem2_bridge_identity_max_rel_error": "1.30447100259e-341"
+    },
+    "no_together_audit": {
+      "passed": true,
+      "together_code_hits": 0,
+      "script": "$HEP_AGENT_ROOT/fixtures/two_loop_engine/series_assemble_generic.wls"
+    },
+    "resource_pre": {
+      "mem_total_gib": 3023.2848,
+      "mem_available_gib": 1843.4927,
+      "disk_total_gib": 7392.1902,
+      "disk_free_gib": 576.9492,
+      "min_mem_available_gib": 130.0,
+      "hard_mem_redline_gib": 105.0,
+      "min_disk_free_gib": 120.0,
+      "hard_disk_redline_gib": 105.0,
+      "mem_ok": true,
+      "disk_ok": true,
+      "can_dispatch": true,
+      "emergency_stop": false,
+      "reason": null
+    },
+    "resource_post": {
+      "mem_total_gib": 3023.2848,
+      "mem_available_gib": 1714.5933,
+      "disk_total_gib": 7392.1902,
+      "disk_free_gib": 576.9485,
+      "min_mem_available_gib": 130.0,
+      "hard_mem_redline_gib": 105.0,
+      "min_disk_free_gib": 120.0,
+      "hard_disk_redline_gib": 105.0,
+      "mem_ok": true,
+      "disk_ok": true,
+      "can_dispatch": true,
+      "emergency_stop": false,
+      "reason": null
+    }
+  },
+  "static_no_together_audit": {
+    "passed": true,
+    "together_code_hits": 0,
+    "script": "$HEP_AGENT_ROOT/fixtures/two_loop_engine/series_assemble_generic.wls"
+  },
+  "python_theorem1_theorem2_320digit_check": {
+    "passed": true,
+    "loop_order": 2,
+    "mu_r_tested": "17/5",
+    "theorem1_series_max_rel_error": "3.71876275367e-109",
+    "theorem2_bridge_exponents_by_d0": {
+      "4": 0,
+      "6": 2,
+      "8": 4
+    },
+    "theorem2_bridge_identity_max_rel_error": "1.30447100259e-341"
+  },
+  "resource_pre": {
+    "mem_total_gib": 3023.2848,
+    "mem_available_gib": 1843.5626,
+    "disk_total_gib": 7392.1902,
+    "disk_free_gib": 576.9492,
+    "min_mem_available_gib": 130.0,
+    "hard_mem_redline_gib": 105.0,
+    "min_disk_free_gib": 120.0,
+    "hard_disk_redline_gib": 105.0,
+    "mem_ok": true,
+    "disk_ok": true,
+    "can_dispatch": true,
+    "emergency_stop": false,
+    "reason": null
+  },
+  "resource_post": {
+    "mem_total_gib": 3023.2848,
+    "mem_available_gib": 1714.5955,
+    "disk_total_gib": 7392.1902,
+    "disk_free_gib": 576.9485,
+    "min_mem_available_gib": 130.0,
+    "hard_mem_redline_gib": 105.0,
+    "min_disk_free_gib": 120.0,
+    "hard_disk_redline_gib": 105.0,
+    "mem_ok": true,
+    "disk_ok": true,
+    "can_dispatch": true,
+    "emergency_stop": false,
+    "reason": null
+  },
+  "passed": true
+}

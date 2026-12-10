@@ -1,0 +1,11 @@
+{
+  "wolfram": "/usr/local/bin/WolframKernel",
+  "abiss_original": "/opt/hep/abiss/Abiss.m",
+  "feynarts_original": "/opt/hep/FeynArts-3.12",
+  "kira": "/opt/hep/kira3/bin/kira",
+  "fermat": "/opt/hep/fermat/fer64",
+  "amflow": "/opt/hep/amflow2/AMFlow.m",
+  "desolver": "/opt/hep/amflow2/diffeq_solver/desolver",
+  "seasyde": "/opt/hep/seasyde/SeaSyde.m",
+  "default_cpu_ids": [0, 1, 2, 3]
+}

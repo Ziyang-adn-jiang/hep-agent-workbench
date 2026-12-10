@@ -1,0 +1,103 @@
+{
+  "schema_version": "ws2b_g2_4_resume_and_guard_v1",
+  "gate": "G2-4",
+  "generated_at_utc": "2026-11-28T13:10:16.224832+00:00",
+  "job_id": "ws2b-g2-4-resume-and-guard-v5",
+  "job_state": "SUCCEEDED",
+  "job_elapsed_seconds": 1.426,
+  "lookup_hit": true,
+  "lookup_sample_count": 50,
+  "lookup_median_ms": 0.2438,
+  "lookup_max_ms": 0.3219,
+  "evaluate_family_resume_skip": {
+    "reused_checkpoint": true,
+    "resume_skip_milliseconds": 0.2644,
+    "source_job_id": "ws2b-g2-3-boxa1134-batch-solve-v1"
+  },
+  "bundle_partial_resume_plan": {
+    "skipped_unique_mi_count": 46,
+    "pending_unique_mi_count": 62,
+    "family_batches_summary": [
+      {
+        "family_id": "BOX$C2$1227_mb_mz",
+        "assigned_unique_mi_count": 61,
+        "cached_skipped_mi_count": 0,
+        "pending_mi_count": 61
+      },
+      {
+        "family_id": "BOX$A1$134_mb",
+        "assigned_unique_mi_count": 31,
+        "cached_skipped_mi_count": 31,
+        "pending_mi_count": 0
+      },
+      {
+        "family_id": "BOX$D1$196_mb",
+        "assigned_unique_mi_count": 16,
+        "cached_skipped_mi_count": 15,
+        "pending_mi_count": 1
+      }
+    ]
+  },
+  "checked_ws2b_run_dirs": [
+    "$HEP_AGENT_ROOT/runs/ws2b-g2-2_boxA1134_v1",
+    "$HEP_AGENT_ROOT/runs/ws2b-g2-2_boxC21227_v1",
+    "$HEP_AGENT_ROOT/runs/ws2b-g2-2_boxC39273_v1",
+    "$HEP_AGENT_ROOT/runs/ws2b-g2-3_boxA1134_batch_solve_v1",
+    "$HEP_AGENT_ROOT/runs/ws2b-g2-3_boxA1134_small_int_transport_v1",
+    "$HEP_AGENT_ROOT/runs/ws2b_g2_1_pak_dedup",
+    "$HEP_AGENT_ROOT/runs/ws2b_g2_3_series_asm_c3_d468_v1",
+    "$HEP_AGENT_ROOT/runs/ws2b_g2_3_series_asm_c3_d468_v2",
+    "$HEP_AGENT_ROOT/runs/ws2b_g2_3_series_asm_c3_d468_v3",
+    "$HEP_AGENT_ROOT/runs/ws2b_g2_3_series_asm_c3_d468_v4",
+    "$HEP_AGENT_ROOT/runs/ws2b_g2_3_series_asm_c3_d468_v5",
+    "$HEP_AGENT_ROOT/runs/ws2b_g2_nc_negative_controls",
+    "$HEP_AGENT_ROOT/runs/ws2b_gate_suite"
+  ],
+  "leftover_scratch_dirs": [],
+  "resource_guard_snapshot": {
+    "mem_total_gib": 3023.2848,
+    "mem_available_gib": 1714.4611,
+    "disk_total_gib": 7392.1902,
+    "disk_free_gib": 576.9485,
+    "min_mem_available_gib": 130.0,
+    "hard_mem_redline_gib": 105.0,
+    "min_disk_free_gib": 120.0,
+    "hard_disk_redline_gib": 105.0,
+    "mem_ok": true,
+    "disk_ok": true,
+    "can_dispatch": true,
+    "emergency_stop": false,
+    "reason": null
+  },
+  "resource_pre": {
+    "mem_total_gib": 3023.2848,
+    "mem_available_gib": 1714.5912,
+    "disk_total_gib": 7392.1902,
+    "disk_free_gib": 576.9485,
+    "min_mem_available_gib": 130.0,
+    "hard_mem_redline_gib": 105.0,
+    "min_disk_free_gib": 120.0,
+    "hard_disk_redline_gib": 105.0,
+    "mem_ok": true,
+    "disk_ok": true,
+    "can_dispatch": true,
+    "emergency_stop": false,
+    "reason": null
+  },
+  "resource_post": {
+    "mem_total_gib": 3023.2848,
+    "mem_available_gib": 1714.4661,
+    "disk_total_gib": 7392.1902,
+    "disk_free_gib": 576.9485,
+    "min_mem_available_gib": 130.0,
+    "hard_mem_redline_gib": 105.0,
+    "min_disk_free_gib": 120.0,
+    "hard_disk_redline_gib": 105.0,
+    "mem_ok": true,
+    "disk_ok": true,
+    "can_dispatch": true,
+    "emergency_stop": false,
+    "reason": null
+  },
+  "passed": true
+}

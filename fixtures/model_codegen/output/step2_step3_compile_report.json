@@ -1,0 +1,282 @@
+{
+  "schema_version": "bgf_cms_2loop.step2_3.compile_report.v1",
+  "passed": true,
+  "error": null,
+  "step2_calibration": {
+    "passed": true,
+    "official_total_couplings": 711,
+    "official_nonzero_ct1_total": 340,
+    "official_nonzero_ct1_matched_exact": 340,
+    "official_nonzero_ct1_matched_with_l971_diag": 340,
+    "mismatch_count": 0,
+    "mismatches": [],
+    "upstream_l971_typo_audit": null,
+    "tree_zero_bg_mixing_checks": {
+      "C[-F[1, {j1}], F[1, {j2}], V[10]]": {
+        "vanishes_under_bgf_1loop": true
+      },
+      "C[S[20], S[10], V[10]]": {
+        "vanishes_under_bgf_1loop": true
+      },
+      "C[S[10], V[10], V[20]]": {
+        "vanishes_under_bgf_1loop": true
+      },
+      "C[S[10], V[10], V[10]]": {
+        "vanishes_under_bgf_1loop": true
+      },
+      "C[S[10], S[10], V[10], V[20]]": {
+        "vanishes_under_bgf_1loop": true
+      },
+      "C[S[10], S[10], V[10], V[10]]": {
+        "vanishes_under_bgf_1loop": true
+      },
+      "C[S[20], S[20], V[10], V[20]]": {
+        "vanishes_under_bgf_1loop": true
+      },
+      "C[S[20], S[20], V[10], V[10]]": {
+        "vanishes_under_bgf_1loop": true
+      },
+      "C[S[20], V[10]]": {
+        "vanishes_under_bgf_1loop": true
+      }
+    }
+  },
+  "step3_codegen": {
+    "model_output_path": "$HEP_AGENT_ROOT/runtime/model_codegen/step2_3/v9/SMbgfQCD_CMS_2Loop.mod",
+    "r1_auto_output_path": "$HEP_AGENT_ROOT/runtime/model_codegen/step2_3/v9/step2_r1_auto.m",
+    "classes_count": 26,
+    "total_couplings": 733,
+    "official_renormalized_count": 340,
+    "quantum_2loop_extension_count": 137,
+    "gauge_fixing_tree_only_count": 234,
+    "added_new_channels_count": 22,
+    "ct1_nonzero_count": 496,
+    "ct2_nonzero_count": 499,
+    "higgs_scalar_ct2_nonzero_count": 416,
+    "gauge_3v4v_ct2_nonzero_count": 44,
+    "fermion_ct2_nonzero_count": 49
+  },
+  "self_checks": {
+    "gate2_1_ast_cms_clean": {
+      "passed": true,
+      "expressions_scanned": 115,
+      "illegal_count": 0,
+      "hits": []
+    },
+    "bi_graded_coupling_order_algebra": {
+      "passed": true,
+      "sample_mixed_order_3over2_1": "dZe2Mix*EL + dZe1*EL*dZfL1QCD[4, 3, 3] + EL*dZfL2Mix[4, 3, 3]"
+    },
+    "gate0_2_feynarts_abiss_ct012": {
+      "passed": true,
+      "init_ok": true,
+      "warning_count": 0,
+      "warnings": [],
+      "ct_orders_loaded": [
+        0,
+        1,
+        2
+      ],
+      "probes": {
+        "ee_bb": {
+          "ct0": {
+            "ok": true,
+            "diagrams": 4,
+            "nonzero": 4
+          },
+          "ct1": {
+            "ok": true,
+            "diagrams": 34,
+            "nonzero": 34
+          },
+          "ct2": {
+            "ok": true,
+            "diagrams": 238,
+            "nonzero": 238
+          }
+        },
+        "ee_tt": {
+          "ct0": {
+            "ok": true,
+            "diagrams": 4,
+            "nonzero": 4
+          },
+          "ct1": {
+            "ok": true,
+            "diagrams": 34,
+            "nonzero": 34
+          },
+          "ct2": {
+            "ok": true,
+            "diagrams": 238,
+            "nonzero": 238
+          }
+        },
+        "ee_mumu": {
+          "ct0": {
+            "ok": true,
+            "diagrams": 4,
+            "nonzero": 4
+          },
+          "ct1": {
+            "ok": true,
+            "diagrams": 34,
+            "nonzero": 34
+          },
+          "ct2": {
+            "ok": true,
+            "diagrams": 198,
+            "nonzero": 198
+          }
+        },
+        "ee_ZH": {
+          "ct0": {
+            "ok": true,
+            "diagrams": 4,
+            "nonzero": 4
+          },
+          "ct1": {
+            "ok": true,
+            "diagrams": 39,
+            "nonzero": 39
+          },
+          "ct2": {
+            "ok": true,
+            "diagrams": 266,
+            "nonzero": 266
+          }
+        },
+        "ee_WW": {
+          "ct0": {
+            "ok": true,
+            "diagrams": 4,
+            "nonzero": 4
+          },
+          "ct1": {
+            "ok": true,
+            "diagrams": 42,
+            "nonzero": 42
+          },
+          "ct2": {
+            "ok": true,
+            "diagrams": 294,
+            "nonzero": 294
+          }
+        },
+        "H_tadpole": {
+          "ct1": {
+            "ok": true,
+            "diagrams": 1,
+            "nonzero": 1
+          },
+          "ct2": {
+            "ok": true,
+            "diagrams": 3,
+            "nonzero": 3
+          }
+        },
+        "Z_1loop_ct1": {
+          "ct1_1loop": {
+            "ok": true,
+            "diagrams": 171,
+            "nonzero": 158
+          }
+        }
+      }
+    },
+    "gate2_2_propagator_sign_calibration": {
+      "passed": true,
+      "channels": {
+        "gauge_Z": {
+          "order1_exact_zero": true,
+          "order2_exact_zero": true,
+          "order1_residual": "0",
+          "order2_residual": "0",
+          "passed": true
+        },
+        "gauge_W": {
+          "order1_exact_zero": true,
+          "order2_exact_zero": true,
+          "order1_residual": "0",
+          "order2_residual": "0",
+          "passed": true
+        },
+        "scalar_H": {
+          "order1_exact_zero": true,
+          "order2_exact_zero": true,
+          "order1_residual": "0",
+          "order2_residual": "0",
+          "passed": true
+        },
+        "fermion_b": {
+          "order1_exact_zero": true,
+          "order2_exact_zero": true,
+          "order1_residual": "{{0, 0}, {0, 0}}",
+          "order2_residual": "{{0, 0}, {0, 0}}",
+          "passed": true
+        },
+        "fermion_t": {
+          "order1_exact_zero": true,
+          "order2_exact_zero": true,
+          "order1_residual": "{{0, 0}, {0, 0}}",
+          "order2_residual": "{{0, 0}, {0, 0}}",
+          "passed": true
+        }
+      }
+    },
+    "internal_gate3_2loop_bgf_ward": {
+      "passed": true,
+      "checks": {
+        "A_bbbar_tree_nonzero": true,
+        "A_bbbar_L_1L_exact_zero": true,
+        "A_bbbar_L_2L_exact_zero": true,
+        "A_bbbar_R_2L_exact_zero": true,
+        "Z_bbbar_tree_nonzero": true,
+        "Z_bbbar_L_1L_exact_zero": true,
+        "Z_bbbar_L_2L_exact_zero": true,
+        "Z_bbbar_R_2L_exact_zero": true,
+        "A_WW_tree_nonzero": true,
+        "A_WW_1L_exact_zero": true,
+        "A_WW_2L_exact_zero": true,
+        "Z_H_Z_tree_nonzero": true,
+        "Z_H_Z_1L_exact_zero": true,
+        "Z_H_Z_2L_exact_zero": true,
+        "Z_chi_2L_exact_zero": true,
+        "Z_WW_tree_nonzero": true,
+        "Z_WW_1L_exact_zero": true,
+        "Z_WW_2L_exact_zero": true
+      }
+    }
+  },
+  "bgf_1loop_os_rules_wl": [
+    "dT1 -> dTH1",
+    "dCKMC1[i_, j_] -> Conjugate[dCKM1[i, j]]",
+    "dZe1 -> -(1/2)*dZAA1",
+    "dZZA1 -> 0",
+    "dZAZ1 -> (2*CW*(dMWsq1/MW^2 - dMZsq1/MZ^2))/SW",
+    "dZZZ1 -> dZAA1 - ((CW^2 - SW^2)*(dMWsq1/MW^2 - dMZsq1/MZ^2))/SW^2",
+    "dZW1 -> dZAA1 - (CW^2*(dMWsq1/MW^2 - dMZsq1/MZ^2))/SW^2",
+    "dZH1 -> dZAA1 - (CW^2*(dMWsq1/MW^2 - dMZsq1/MZ^2))/SW^2 + dMWsq1/MW^2",
+    "dSW1 -> (CW^2*(dMZsq1/MZ^2 - dMWsq1/MW^2))/(2*SW)",
+    "dCW1 -> -(CW*(dMZsq1/MZ^2 - dMWsq1/MW^2))/2"
+  ],
+  "elapsed_seconds": 66.07772,
+  "python_static_audit": {
+    "source": "SMbgfQCD_CMS_2Loop.mod",
+    "bytes": 555608,
+    "delimiters_balanced": true,
+    "illegal_cms_count": 0,
+    "illegal_cms_hits": [],
+    "missing_markers": [],
+    "missing_rc_symbols": [],
+    "minus_one_eighth_dz1_sq_count": 421,
+    "errors": [],
+    "passed": true
+  },
+  "checksums": {
+    "SMbgfQCD_CMS_2Loop.mod": "7838ebe2d03f53b30d6efc7fb6c0548a6eaffec871f251bdd5077104420439ec",
+    "step2_r1_auto.m": "e09bfe774c739524c6d9071acb07508c60458c1761e03d7f42a574f3a943c941",
+    "step2_3_upgrade_cms_2loop.wls": "03db804ddfd2252e81b2f2806999e47a18506a4ddddfb8bb452224e911d6778c"
+  },
+  "job_id": "model-codegen-step23-v9"
+}

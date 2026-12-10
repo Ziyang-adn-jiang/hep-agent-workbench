@@ -1,0 +1,141 @@
+{
+  "schema_version": "ws2b_g2_nc_negative_controls_v1",
+  "gate": "G2-NC",
+  "generated_at_utc": "2026-11-28T11:24:59.161914+00:00",
+  "job_id": "ws2b-g2-nc-adversarial-v2",
+  "job_state": "SUCCEEDED",
+  "job_elapsed_seconds": 0.478,
+  "controls": {
+    "NC-2A_swapped_mi_order": {
+      "triggered_red_light": true,
+      "hash_original": "cbd096c45773c00ca8245673805ba2536e4aa64d14f6de07aa19376ffaed1af3",
+      "hash_swapped": "cab53d7d32c5256ba8d62436471539146e5112f6d0d2dbed081f4325d92012bb",
+      "exception_message": "NumericIdentity ordered master basis mismatch (NC-2A): ordered_masters sequence differs"
+    },
+    "NC-2B_d6_masquerading_as_d4": {
+      "triggered_red_light": true,
+      "hash_d4": "cbd096c45773c00ca8245673805ba2536e4aa64d14f6de07aa19376ffaed1af3",
+      "hash_d6": "86d8250c5a1e0dc97f8fccd3b6bdf691da552888061969046addb6a4d340d8a2",
+      "exception_message": "NumericIdentity dimension mismatch (NC-2B): expected D0=4, voucher has D0=6"
+    },
+    "NC-2C_different_mass_isomorphic_topology": {
+      "triggered_red_light": true,
+      "active_diff_mass_pair_count": 18,
+      "refused_pair_count": 18,
+      "family_nid_mz": "7329b14d19f69b77377f49d3d81593a207eb0fb50774eb93bd86c77a24bff4c7",
+      "family_nid_mh": "b89e054f141a683777963c2250f5f864d26856425dac1a259ebaebd8c7e24e8b",
+      "sample_pairs": [
+        {
+          "indices": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "mz_canon_id": "MI_9e8a95d72a9d0120",
+          "mh_canon_id": "MI_dd455c98841634a7",
+          "refused_pak_merge": true
+        },
+        {
+          "indices": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0
+          ],
+          "mz_canon_id": "MI_016a1c72d9e1f05a",
+          "mh_canon_id": "MI_99454ec0e39ea0dc",
+          "refused_pak_merge": true
+        },
+        {
+          "indices": [
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "mz_canon_id": "MI_63c3932cb5c58dee",
+          "mh_canon_id": "MI_9c08960a2a35ab91",
+          "refused_pak_merge": true
+        },
+        {
+          "indices": [
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0
+          ],
+          "mz_canon_id": "MI_9b35be4b98bdfd56",
+          "mh_canon_id": "MI_243f7f928cb06c67",
+          "refused_pak_merge": true
+        }
+      ]
+    },
+    "NC-2D_isp_non_collapse_guard": {
+      "triggered_red_light": true,
+      "sector_247_sec_id": "SEC_cf91112eb6dd2793",
+      "same_uf_sector_247_isp_a_id": "MI_25c208a78244391b",
+      "same_uf_sector_247_isp_b_id": "MI_1daecc18005eae05",
+      "same_uf_sector_247_isp_c_id": "MI_1837ad28d478d61f",
+      "same_uf_sector_247_dot_corner_id": "MI_cf91112eb6dd2793"
+    },
+    "NC-RefineBasis_hard_lock": {
+      "triggered_red_light": true
+    },
+    "NC-UncertifiedSkipReduction_hard_lock": {
+      "triggered_red_light": true
+    }
+  },
+  "overall_all_controls_triggered_red_light": true,
+  "resource_pre": {
+    "mem_total_gib": 3023.2848,
+    "mem_available_gib": 2683.664,
+    "disk_total_gib": 7392.1902,
+    "disk_free_gib": 576.9507,
+    "min_mem_available_gib": 130.0,
+    "hard_mem_redline_gib": 105.0,
+    "min_disk_free_gib": 120.0,
+    "hard_disk_redline_gib": 105.0,
+    "mem_ok": true,
+    "disk_ok": true,
+    "can_dispatch": true,
+    "emergency_stop": false,
+    "reason": null
+  },
+  "resource_post": {
+    "mem_total_gib": 3023.2848,
+    "mem_available_gib": 2683.6312,
+    "disk_total_gib": 7392.1902,
+    "disk_free_gib": 576.9507,
+    "min_mem_available_gib": 130.0,
+    "hard_mem_redline_gib": 105.0,
+    "min_disk_free_gib": 120.0,
+    "hard_disk_redline_gib": 105.0,
+    "mem_ok": true,
+    "disk_ok": true,
+    "can_dispatch": true,
+    "emergency_stop": false,
+    "reason": null
+  },
+  "passed": true
+}

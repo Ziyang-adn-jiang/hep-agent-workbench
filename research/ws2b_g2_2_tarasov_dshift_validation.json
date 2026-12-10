@@ -1,0 +1,1800 @@
+{
+  "schema_version": "ws2b_g2_2_tarasov_dshift_v1",
+  "gate": "G2-2",
+  "generated_at_utc": "2026-11-28T11:10:00.347272+00:00",
+  "working_precision_enforced": 360,
+  "job_ids": [
+    "ws2b-g2-2-boxa1134-kira-s1d0-v1",
+    "ws2b-g2-2-boxa1134-kshift-v1",
+    "ws2b-g2-2-boxa1134-apply-v1",
+    "ws2b-g2-2-boxc21227-kshift-v1",
+    "ws2b-g2-2-boxc21227-apply-v1",
+    "ws2b-g2-2-boxc39273-kshift-v1",
+    "ws2b-g2-2-boxc39273-apply-v1"
+  ],
+  "families": {
+    "A1_134": {
+      "probe": {
+        "family_id": "BOX$A1$134_mb",
+        "kira_topology": "boxA1134",
+        "loop_order": 2,
+        "base_d0": 4,
+        "target_d0s": [
+          6,
+          8
+        ],
+        "master_count": 31,
+        "working_precision": 360,
+        "k_shift_by_target_d0": {
+          "6": 3,
+          "8": 3
+        },
+        "max_k_shift": 3,
+        "recommended_base_eps_order": 9,
+        "recommended_base_precision_goal": 85,
+        "inverse_residuals_by_step_d0": {
+          "6": "0.",
+          "8": "0."
+        },
+        "kira_rules_path": "$HEP_AGENT_ROOT/runs/ws2b-g2-2_boxA1134_v1/kira/results/boxA1134/kira_target.m",
+        "u_terms_path": "$HEP_AGENT_ROOT/runs/ws2b-g2-2_boxA1134_v1/tarasov_u_terms.json",
+        "matrices_cache_wl_path": "$HEP_AGENT_ROOT/runs/ws2b-g2-2_boxA1134_v1/kshift_probe/tarasov_matrices.wl",
+        "kira_job_id": "ws2b-g2-2-boxa1134-kira-s1d0-v1",
+        "kshift_job_id": "ws2b-g2-2-boxa1134-kshift-v1",
+        "kira_elapsed_seconds": 12.627,
+        "inversion_elapsed_seconds": 2.068,
+        "pruned_scratch_mib": 1.053,
+        "passed": true
+      },
+      "apply": {
+        "apply_job_id": "ws2b-g2-2-boxa1134-apply-v1",
+        "apply_job_state": "SUCCEEDED",
+        "apply_job_elapsed_seconds": 0.153341,
+        "shifted_files_by_d0": {
+          "6": "$HEP_AGENT_ROOT/runs/ws2b-g2-2_boxA1134_v1/apply_shift/shifted_values_d6.wl",
+          "8": "$HEP_AGENT_ROOT/runs/ws2b-g2-2_boxA1134_v1/apply_shift/shifted_values_d8.wl"
+        },
+        "blind_comparisons": {
+          "D4": {
+            "compared": true,
+            "d0": "D4",
+            "reference_path": "/opt/hep/AMFlow/NNLO/box/box2L/AAg+ZAg/s_6561_t_minus_956/masters/BOX$A1$134_mb/BC/bcs_BOX$A1$134_mb.m",
+            "compared_orders": [
+              -4,
+              -3,
+              -2,
+              -1,
+              0,
+              1,
+              2
+            ],
+            "compared_master_count": 31,
+            "missing_in_reference": [],
+            "min_digits_overall": 70.0,
+            "median_digits_overall": 70.0,
+            "per_order_min_digits": {
+              "-4": 70.0,
+              "-3": 70.0,
+              "-2": 70.0,
+              "-1": 70.0,
+              "0": 70.0,
+              "1": 70.0,
+              "2": 70.0
+            },
+            "worst_entries": [
+              {
+                "master_indices": [
+                  0,
+                  0,
+                  1,
+                  1,
+                  0,
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "eps_pow": -4,
+                "digits": 70.0
+              },
+              {
+                "master_indices": [
+                  0,
+                  0,
+                  1,
+                  1,
+                  0,
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "eps_pow": -3,
+                "digits": 70.0
+              },
+              {
+                "master_indices": [
+                  0,
+                  0,
+                  1,
+                  1,
+                  0,
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "eps_pow": -2,
+                "digits": 70.0
+              },
+              {
+                "master_indices": [
+                  0,
+                  0,
+                  1,
+                  1,
+                  0,
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "eps_pow": -1,
+                "digits": 70.0
+              },
+              {
+                "master_indices": [
+                  0,
+                  0,
+                  1,
+                  1,
+                  0,
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "eps_pow": 0,
+                "digits": 70.0
+              },
+              {
+                "master_indices": [
+                  0,
+                  0,
+                  1,
+                  1,
+                  0,
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "eps_pow": 1,
+                "digits": 70.0
+              },
+              {
+                "master_indices": [
+                  0,
+                  0,
+                  1,
+                  1,
+                  0,
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "eps_pow": 2,
+                "digits": 70.0
+              },
+              {
+                "master_indices": [
+                  0,
+                  0,
+                  2,
+                  1,
+                  0,
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "eps_pow": -4,
+                "digits": 70.0
+              },
+              {
+                "master_indices": [
+                  0,
+                  0,
+                  2,
+                  1,
+                  0,
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "eps_pow": -3,
+                "digits": 70.0
+              },
+              {
+                "master_indices": [
+                  0,
+                  0,
+                  2,
+                  1,
+                  0,
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "eps_pow": -2,
+                "digits": 70.0
+              }
+            ]
+          },
+          "D6": {
+            "compared": true,
+            "d0": "D6",
+            "reference_path": "/opt/hep/AMFlow/NNLO/box/box2L/AAg+ZAg/s_6561_t_minus_956/masters_dim6/BOX$A1$134_mb/BC/bcs_BOX$A1$134_mb.m",
+            "compared_orders": [
+              -4,
+              -3,
+              -2,
+              -1,
+              0,
+              1,
+              2
+            ],
+            "compared_master_count": 31,
+            "missing_in_reference": [],
+            "min_digits_overall": 70.0,
+            "median_digits_overall": 70.0,
+            "per_order_min_digits": {
+              "-4": 70.0,
+              "-3": 70.0,
+              "-2": 70.0,
+              "-1": 70.0,
+              "0": 70.0,
+              "1": 70.0,
+              "2": 70.0
+            },
+            "worst_entries": [
+              {
+                "master_indices": [
+                  0,
+                  0,
+                  1,
+                  1,
+                  0,
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "eps_pow": -4,
+                "digits": 70.0
+              },
+              {
+                "master_indices": [
+                  0,
+                  0,
+                  1,
+                  1,
+                  0,
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "eps_pow": -3,
+                "digits": 70.0
+              },
+              {
+                "master_indices": [
+                  0,
+                  0,
+                  1,
+                  1,
+                  0,
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "eps_pow": -2,
+                "digits": 70.0
+              },
+              {
+                "master_indices": [
+                  0,
+                  0,
+                  1,
+                  1,
+                  0,
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "eps_pow": -1,
+                "digits": 70.0
+              },
+              {
+                "master_indices": [
+                  0,
+                  0,
+                  1,
+                  1,
+                  0,
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "eps_pow": 0,
+                "digits": 70.0
+              },
+              {
+                "master_indices": [
+                  0,
+                  0,
+                  1,
+                  1,
+                  0,
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "eps_pow": 1,
+                "digits": 70.0
+              },
+              {
+                "master_indices": [
+                  0,
+                  0,
+                  1,
+                  1,
+                  0,
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "eps_pow": 2,
+                "digits": 70.0
+              },
+              {
+                "master_indices": [
+                  0,
+                  0,
+                  2,
+                  1,
+                  0,
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "eps_pow": -4,
+                "digits": 70.0
+              },
+              {
+                "master_indices": [
+                  0,
+                  0,
+                  2,
+                  1,
+                  0,
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "eps_pow": -3,
+                "digits": 70.0
+              },
+              {
+                "master_indices": [
+                  0,
+                  0,
+                  2,
+                  1,
+                  0,
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "eps_pow": -2,
+                "digits": 70.0
+              }
+            ]
+          },
+          "D8": {
+            "compared": true,
+            "d0": "D8",
+            "reference_path": "/opt/hep/AMFlow/NNLO/box/box2L/AAg+ZAg/s_6561_t_minus_956/masters_dim8/BOX$A1$134_mb/BC/bcs_BOX$A1$134_mb.m",
+            "compared_orders": [
+              -4,
+              -3,
+              -2,
+              -1,
+              0,
+              1,
+              2
+            ],
+            "compared_master_count": 31,
+            "missing_in_reference": [],
+            "min_digits_overall": 70.0,
+            "median_digits_overall": 70.0,
+            "per_order_min_digits": {
+              "-4": 70.0,
+              "-3": 70.0,
+              "-2": 70.0,
+              "-1": 70.0,
+              "0": 70.0,
+              "1": 70.0,
+              "2": 70.0
+            },
+            "worst_entries": [
+              {
+                "master_indices": [
+                  0,
+                  0,
+                  1,
+                  1,
+                  0,
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "eps_pow": -4,
+                "digits": 70.0
+              },
+              {
+                "master_indices": [
+                  0,
+                  0,
+                  1,
+                  1,
+                  0,
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "eps_pow": -3,
+                "digits": 70.0
+              },
+              {
+                "master_indices": [
+                  0,
+                  0,
+                  1,
+                  1,
+                  0,
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "eps_pow": -2,
+                "digits": 70.0
+              },
+              {
+                "master_indices": [
+                  0,
+                  0,
+                  1,
+                  1,
+                  0,
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "eps_pow": -1,
+                "digits": 70.0
+              },
+              {
+                "master_indices": [
+                  0,
+                  0,
+                  1,
+                  1,
+                  0,
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "eps_pow": 0,
+                "digits": 70.0
+              },
+              {
+                "master_indices": [
+                  0,
+                  0,
+                  1,
+                  1,
+                  0,
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "eps_pow": 1,
+                "digits": 70.0
+              },
+              {
+                "master_indices": [
+                  0,
+                  0,
+                  1,
+                  1,
+                  0,
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "eps_pow": 2,
+                "digits": 70.0
+              },
+              {
+                "master_indices": [
+                  0,
+                  0,
+                  2,
+                  1,
+                  0,
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "eps_pow": -4,
+                "digits": 70.0
+              },
+              {
+                "master_indices": [
+                  0,
+                  0,
+                  2,
+                  1,
+                  0,
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "eps_pow": -3,
+                "digits": 70.0
+              },
+              {
+                "master_indices": [
+                  0,
+                  0,
+                  2,
+                  1,
+                  0,
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "eps_pow": -2,
+                "digits": 70.0
+              }
+            ]
+          }
+        },
+        "passed": true
+      },
+      "passed": true
+    },
+    "C2_1227": {
+      "probe": {
+        "family_id": "BOX$C2$1227_mb_mz",
+        "kira_topology": "boxC21227",
+        "loop_order": 2,
+        "base_d0": 4,
+        "target_d0s": [
+          6,
+          8
+        ],
+        "master_count": 72,
+        "working_precision": 360,
+        "k_shift_by_target_d0": {
+          "6": 3,
+          "8": 3
+        },
+        "max_k_shift": 3,
+        "recommended_base_eps_order": 9,
+        "recommended_base_precision_goal": 85,
+        "inverse_residuals_by_step_d0": {
+          "6": "0.",
+          "8": "0."
+        },
+        "kira_rules_path": "$HEP_AGENT_ROOT/runs/ws2a_tarasov_C2_1227_v3/kira/results/boxC21227/kira_target.m",
+        "u_terms_path": "$HEP_AGENT_ROOT/runs/ws2b-g2-2_boxC21227_v1/tarasov_u_terms.json",
+        "matrices_cache_wl_path": "$HEP_AGENT_ROOT/runs/ws2b-g2-2_boxC21227_v1/kshift_probe/tarasov_matrices.wl",
+        "kira_job_id": null,
+        "kshift_job_id": "ws2b-g2-2-boxc21227-kshift-v1",
+        "kira_elapsed_seconds": 0.0,
+        "inversion_elapsed_seconds": 65.28,
+        "pruned_scratch_mib": 0.0,
+        "passed": true
+      },
+      "apply": {
+        "apply_job_id": "ws2b-g2-2-boxc21227-apply-v1",
+        "apply_job_state": "SUCCEEDED",
+        "apply_job_elapsed_seconds": 1.047112,
+        "shifted_files_by_d0": {
+          "6": "$HEP_AGENT_ROOT/runs/ws2b-g2-2_boxC21227_v1/apply_shift/shifted_values_d6.wl",
+          "8": "$HEP_AGENT_ROOT/runs/ws2b-g2-2_boxC21227_v1/apply_shift/shifted_values_d8.wl"
+        },
+        "blind_comparisons": {
+          "D4": {
+            "compared": true,
+            "d0": "D4",
+            "reference_path": "/opt/hep/AMFlow/NNLO/box/box2L/AAg+ZAg/s_6561_t_minus_956/masters/BOX$C2$1227_mb_mz/BC/bcs_BOX$C2$1227_mb_mz.m",
+            "compared_orders": [
+              -4,
+              -3,
+              -2,
+              -1,
+              0,
+              1,
+              2
+            ],
+            "compared_master_count": 72,
+            "missing_in_reference": [],
+            "min_digits_overall": 70.0,
+            "median_digits_overall": 70.0,
+            "per_order_min_digits": {
+              "-4": 70.0,
+              "-3": 70.0,
+              "-2": 70.0,
+              "-1": 70.0,
+              "0": 70.0,
+              "1": 70.0,
+              "2": 70.0
+            },
+            "worst_entries": [
+              {
+                "master_indices": [
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  1
+                ],
+                "eps_pow": -4,
+                "digits": 70.0
+              },
+              {
+                "master_indices": [
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  1
+                ],
+                "eps_pow": -3,
+                "digits": 70.0
+              },
+              {
+                "master_indices": [
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  1
+                ],
+                "eps_pow": -2,
+                "digits": 70.0
+              },
+              {
+                "master_indices": [
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  1
+                ],
+                "eps_pow": -1,
+                "digits": 70.0
+              },
+              {
+                "master_indices": [
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  1
+                ],
+                "eps_pow": 0,
+                "digits": 70.0
+              },
+              {
+                "master_indices": [
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  1
+                ],
+                "eps_pow": 1,
+                "digits": 70.0
+              },
+              {
+                "master_indices": [
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  1
+                ],
+                "eps_pow": 2,
+                "digits": 70.0
+              },
+              {
+                "master_indices": [
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  1,
+                  1,
+                  0,
+                  0
+                ],
+                "eps_pow": -4,
+                "digits": 70.0
+              },
+              {
+                "master_indices": [
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  1,
+                  1,
+                  0,
+                  0
+                ],
+                "eps_pow": -3,
+                "digits": 70.0
+              },
+              {
+                "master_indices": [
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  1,
+                  1,
+                  0,
+                  0
+                ],
+                "eps_pow": -2,
+                "digits": 70.0
+              }
+            ]
+          },
+          "D6": {
+            "compared": true,
+            "d0": "D6",
+            "reference_path": "/opt/hep/AMFlow/NNLO/box/box2L/AAg+ZAg/s_6561_t_minus_956/masters_dim6/BOX$C2$1227_mb_mz/BC/bcs_BOX$C2$1227_mb_mz.m",
+            "compared_orders": [
+              -4,
+              -3,
+              -2,
+              -1,
+              0,
+              1,
+              2
+            ],
+            "compared_master_count": 72,
+            "missing_in_reference": [],
+            "min_digits_overall": 70.0,
+            "median_digits_overall": 70.0,
+            "per_order_min_digits": {
+              "-4": 70.0,
+              "-3": 70.0,
+              "-2": 70.0,
+              "-1": 70.0,
+              "0": 70.0,
+              "1": 70.0,
+              "2": 70.0
+            },
+            "worst_entries": [
+              {
+                "master_indices": [
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  1
+                ],
+                "eps_pow": -4,
+                "digits": 70.0
+              },
+              {
+                "master_indices": [
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  1
+                ],
+                "eps_pow": -3,
+                "digits": 70.0
+              },
+              {
+                "master_indices": [
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  1
+                ],
+                "eps_pow": -2,
+                "digits": 70.0
+              },
+              {
+                "master_indices": [
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  1
+                ],
+                "eps_pow": -1,
+                "digits": 70.0
+              },
+              {
+                "master_indices": [
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  1
+                ],
+                "eps_pow": 0,
+                "digits": 70.0
+              },
+              {
+                "master_indices": [
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  1
+                ],
+                "eps_pow": 1,
+                "digits": 70.0
+              },
+              {
+                "master_indices": [
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  1
+                ],
+                "eps_pow": 2,
+                "digits": 70.0
+              },
+              {
+                "master_indices": [
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  1,
+                  1,
+                  0,
+                  0
+                ],
+                "eps_pow": -4,
+                "digits": 70.0
+              },
+              {
+                "master_indices": [
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  1,
+                  1,
+                  0,
+                  0
+                ],
+                "eps_pow": -3,
+                "digits": 70.0
+              },
+              {
+                "master_indices": [
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  1,
+                  1,
+                  0,
+                  0
+                ],
+                "eps_pow": -2,
+                "digits": 70.0
+              }
+            ]
+          },
+          "D8": {
+            "compared": true,
+            "d0": "D8",
+            "reference_path": "/opt/hep/AMFlow/NNLO/box/box2L/AAg+ZAg/s_6561_t_minus_956/masters_dim8/BOX$C2$1227_mb_mz/BC/bcs_BOX$C2$1227_mb_mz.m",
+            "compared_orders": [
+              -4,
+              -3,
+              -2,
+              -1,
+              0,
+              1,
+              2
+            ],
+            "compared_master_count": 72,
+            "missing_in_reference": [],
+            "min_digits_overall": 70.0,
+            "median_digits_overall": 70.0,
+            "per_order_min_digits": {
+              "-4": 70.0,
+              "-3": 70.0,
+              "-2": 70.0,
+              "-1": 70.0,
+              "0": 70.0,
+              "1": 70.0,
+              "2": 70.0
+            },
+            "worst_entries": [
+              {
+                "master_indices": [
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  1
+                ],
+                "eps_pow": -4,
+                "digits": 70.0
+              },
+              {
+                "master_indices": [
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  1
+                ],
+                "eps_pow": -3,
+                "digits": 70.0
+              },
+              {
+                "master_indices": [
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  1
+                ],
+                "eps_pow": -2,
+                "digits": 70.0
+              },
+              {
+                "master_indices": [
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  1
+                ],
+                "eps_pow": -1,
+                "digits": 70.0
+              },
+              {
+                "master_indices": [
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  1
+                ],
+                "eps_pow": 0,
+                "digits": 70.0
+              },
+              {
+                "master_indices": [
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  1
+                ],
+                "eps_pow": 1,
+                "digits": 70.0
+              },
+              {
+                "master_indices": [
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  1
+                ],
+                "eps_pow": 2,
+                "digits": 70.0
+              },
+              {
+                "master_indices": [
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  1,
+                  1,
+                  0,
+                  0
+                ],
+                "eps_pow": -4,
+                "digits": 70.0
+              },
+              {
+                "master_indices": [
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  1,
+                  1,
+                  0,
+                  0
+                ],
+                "eps_pow": -3,
+                "digits": 70.0
+              },
+              {
+                "master_indices": [
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  1,
+                  1,
+                  0,
+                  0
+                ],
+                "eps_pow": -2,
+                "digits": 70.0
+              }
+            ]
+          }
+        },
+        "passed": true
+      },
+      "passed": true
+    },
+    "C3_9273": {
+      "probe": {
+        "family_id": "BOX$C3$9273_mb_mw_mt",
+        "kira_topology": "boxC39273",
+        "loop_order": 2,
+        "base_d0": 4,
+        "target_d0s": [
+          6,
+          8
+        ],
+        "master_count": 75,
+        "working_precision": 360,
+        "k_shift_by_target_d0": {
+          "6": 3,
+          "8": 3
+        },
+        "max_k_shift": 3,
+        "recommended_base_eps_order": 9,
+        "recommended_base_precision_goal": 85,
+        "inverse_residuals_by_step_d0": {
+          "6": "0.",
+          "8": "0."
+        },
+        "kira_rules_path": "$HEP_AGENT_ROOT/runs/ws2a_tarasov_C3_9273_v3/kira/results/boxC39273/kira_target.m",
+        "u_terms_path": "$HEP_AGENT_ROOT/runs/ws2b-g2-2_boxC39273_v1/tarasov_u_terms.json",
+        "matrices_cache_wl_path": "$HEP_AGENT_ROOT/runs/ws2b-g2-2_boxC39273_v1/kshift_probe/tarasov_matrices.wl",
+        "kira_job_id": null,
+        "kshift_job_id": "ws2b-g2-2-boxc39273-kshift-v1",
+        "kira_elapsed_seconds": 0.0,
+        "inversion_elapsed_seconds": 159.304,
+        "pruned_scratch_mib": 0.0,
+        "passed": true
+      },
+      "apply": {
+        "apply_job_id": "ws2b-g2-2-boxc39273-apply-v1",
+        "apply_job_state": "SUCCEEDED",
+        "apply_job_elapsed_seconds": 1.270345,
+        "shifted_files_by_d0": {
+          "6": "$HEP_AGENT_ROOT/runs/ws2b-g2-2_boxC39273_v1/apply_shift/shifted_values_d6.wl",
+          "8": "$HEP_AGENT_ROOT/runs/ws2b-g2-2_boxC39273_v1/apply_shift/shifted_values_d8.wl"
+        },
+        "blind_comparisons": {
+          "D4": {
+            "compared": true,
+            "d0": "D4",
+            "reference_path": "/opt/hep/AMFlow/NNLO/box/box2L/WWg/s_6561_t_minus_956/masters/BOX$C3$9273_mb_mw_mt/BC/bcs_BOX$C3$9273_mb_mw_mt.m",
+            "compared_orders": [
+              -4,
+              -3,
+              -2,
+              -1,
+              0,
+              1,
+              2
+            ],
+            "compared_master_count": 75,
+            "missing_in_reference": [],
+            "min_digits_overall": 70.0,
+            "median_digits_overall": 70.0,
+            "per_order_min_digits": {
+              "-4": 70.0,
+              "-3": 70.0,
+              "-2": 70.0,
+              "-1": 70.0,
+              "0": 70.0,
+              "1": 70.0,
+              "2": 70.0
+            },
+            "worst_entries": [
+              {
+                "master_indices": [
+                  0,
+                  0,
+                  1,
+                  0,
+                  1,
+                  0,
+                  0,
+                  1,
+                  0
+                ],
+                "eps_pow": -4,
+                "digits": 70.0
+              },
+              {
+                "master_indices": [
+                  0,
+                  0,
+                  1,
+                  0,
+                  1,
+                  0,
+                  0,
+                  1,
+                  0
+                ],
+                "eps_pow": -3,
+                "digits": 70.0
+              },
+              {
+                "master_indices": [
+                  0,
+                  0,
+                  1,
+                  0,
+                  1,
+                  0,
+                  0,
+                  1,
+                  0
+                ],
+                "eps_pow": -2,
+                "digits": 70.0
+              },
+              {
+                "master_indices": [
+                  0,
+                  0,
+                  1,
+                  0,
+                  1,
+                  0,
+                  0,
+                  1,
+                  0
+                ],
+                "eps_pow": -1,
+                "digits": 70.0
+              },
+              {
+                "master_indices": [
+                  0,
+                  0,
+                  1,
+                  0,
+                  1,
+                  0,
+                  0,
+                  1,
+                  0
+                ],
+                "eps_pow": 0,
+                "digits": 70.0
+              },
+              {
+                "master_indices": [
+                  0,
+                  0,
+                  1,
+                  0,
+                  1,
+                  0,
+                  0,
+                  1,
+                  0
+                ],
+                "eps_pow": 1,
+                "digits": 70.0
+              },
+              {
+                "master_indices": [
+                  0,
+                  0,
+                  1,
+                  0,
+                  1,
+                  0,
+                  0,
+                  1,
+                  0
+                ],
+                "eps_pow": 2,
+                "digits": 70.0
+              },
+              {
+                "master_indices": [
+                  0,
+                  0,
+                  2,
+                  0,
+                  1,
+                  0,
+                  0,
+                  1,
+                  0
+                ],
+                "eps_pow": -4,
+                "digits": 70.0
+              },
+              {
+                "master_indices": [
+                  0,
+                  0,
+                  2,
+                  0,
+                  1,
+                  0,
+                  0,
+                  1,
+                  0
+                ],
+                "eps_pow": -3,
+                "digits": 70.0
+              },
+              {
+                "master_indices": [
+                  0,
+                  0,
+                  2,
+                  0,
+                  1,
+                  0,
+                  0,
+                  1,
+                  0
+                ],
+                "eps_pow": -2,
+                "digits": 70.0
+              }
+            ]
+          },
+          "D6": {
+            "compared": true,
+            "d0": "D6",
+            "reference_path": "/opt/hep/AMFlow/NNLO/box/box2L/WWg/s_6561_t_minus_956/masters_dim6/BOX$C3$9273_mb_mw_mt/BC/bcs_BOX$C3$9273_mb_mw_mt.m",
+            "compared_orders": [
+              -4,
+              -3,
+              -2,
+              -1,
+              0,
+              1,
+              2
+            ],
+            "compared_master_count": 75,
+            "missing_in_reference": [],
+            "min_digits_overall": 70.0,
+            "median_digits_overall": 70.0,
+            "per_order_min_digits": {
+              "-4": 70.0,
+              "-3": 70.0,
+              "-2": 70.0,
+              "-1": 70.0,
+              "0": 70.0,
+              "1": 70.0,
+              "2": 70.0
+            },
+            "worst_entries": [
+              {
+                "master_indices": [
+                  0,
+                  0,
+                  1,
+                  0,
+                  1,
+                  0,
+                  0,
+                  1,
+                  0
+                ],
+                "eps_pow": -4,
+                "digits": 70.0
+              },
+              {
+                "master_indices": [
+                  0,
+                  0,
+                  1,
+                  0,
+                  1,
+                  0,
+                  0,
+                  1,
+                  0
+                ],
+                "eps_pow": -3,
+                "digits": 70.0
+              },
+              {
+                "master_indices": [
+                  0,
+                  0,
+                  1,
+                  0,
+                  1,
+                  0,
+                  0,
+                  1,
+                  0
+                ],
+                "eps_pow": -2,
+                "digits": 70.0
+              },
+              {
+                "master_indices": [
+                  0,
+                  0,
+                  1,
+                  0,
+                  1,
+                  0,
+                  0,
+                  1,
+                  0
+                ],
+                "eps_pow": -1,
+                "digits": 70.0
+              },
+              {
+                "master_indices": [
+                  0,
+                  0,
+                  1,
+                  0,
+                  1,
+                  0,
+                  0,
+                  1,
+                  0
+                ],
+                "eps_pow": 0,
+                "digits": 70.0
+              },
+              {
+                "master_indices": [
+                  0,
+                  0,
+                  1,
+                  0,
+                  1,
+                  0,
+                  0,
+                  1,
+                  0
+                ],
+                "eps_pow": 1,
+                "digits": 70.0
+              },
+              {
+                "master_indices": [
+                  0,
+                  0,
+                  1,
+                  0,
+                  1,
+                  0,
+                  0,
+                  1,
+                  0
+                ],
+                "eps_pow": 2,
+                "digits": 70.0
+              },
+              {
+                "master_indices": [
+                  0,
+                  0,
+                  2,
+                  0,
+                  1,
+                  0,
+                  0,
+                  1,
+                  0
+                ],
+                "eps_pow": -4,
+                "digits": 70.0
+              },
+              {
+                "master_indices": [
+                  0,
+                  0,
+                  2,
+                  0,
+                  1,
+                  0,
+                  0,
+                  1,
+                  0
+                ],
+                "eps_pow": -3,
+                "digits": 70.0
+              },
+              {
+                "master_indices": [
+                  0,
+                  0,
+                  2,
+                  0,
+                  1,
+                  0,
+                  0,
+                  1,
+                  0
+                ],
+                "eps_pow": -2,
+                "digits": 70.0
+              }
+            ]
+          },
+          "D8": {
+            "compared": true,
+            "d0": "D8",
+            "reference_path": "/opt/hep/AMFlow/NNLO/box/box2L/WWg/s_6561_t_minus_956/masters_dim8/BOX$C3$9273_mb_mw_mt/BC/bcs_BOX$C3$9273_mb_mw_mt.m",
+            "compared_orders": [
+              -4,
+              -3,
+              -2,
+              -1,
+              0,
+              1,
+              2
+            ],
+            "compared_master_count": 75,
+            "missing_in_reference": [],
+            "min_digits_overall": 70.0,
+            "median_digits_overall": 70.0,
+            "per_order_min_digits": {
+              "-4": 70.0,
+              "-3": 70.0,
+              "-2": 70.0,
+              "-1": 70.0,
+              "0": 70.0,
+              "1": 70.0,
+              "2": 70.0
+            },
+            "worst_entries": [
+              {
+                "master_indices": [
+                  0,
+                  0,
+                  1,
+                  0,
+                  1,
+                  0,
+                  0,
+                  1,
+                  0
+                ],
+                "eps_pow": -4,
+                "digits": 70.0
+              },
+              {
+                "master_indices": [
+                  0,
+                  0,
+                  1,
+                  0,
+                  1,
+                  0,
+                  0,
+                  1,
+                  0
+                ],
+                "eps_pow": -3,
+                "digits": 70.0
+              },
+              {
+                "master_indices": [
+                  0,
+                  0,
+                  1,
+                  0,
+                  1,
+                  0,
+                  0,
+                  1,
+                  0
+                ],
+                "eps_pow": -2,
+                "digits": 70.0
+              },
+              {
+                "master_indices": [
+                  0,
+                  0,
+                  1,
+                  0,
+                  1,
+                  0,
+                  0,
+                  1,
+                  0
+                ],
+                "eps_pow": -1,
+                "digits": 70.0
+              },
+              {
+                "master_indices": [
+                  0,
+                  0,
+                  1,
+                  0,
+                  1,
+                  0,
+                  0,
+                  1,
+                  0
+                ],
+                "eps_pow": 0,
+                "digits": 70.0
+              },
+              {
+                "master_indices": [
+                  0,
+                  0,
+                  1,
+                  0,
+                  1,
+                  0,
+                  0,
+                  1,
+                  0
+                ],
+                "eps_pow": 1,
+                "digits": 70.0
+              },
+              {
+                "master_indices": [
+                  0,
+                  0,
+                  1,
+                  0,
+                  1,
+                  0,
+                  0,
+                  1,
+                  0
+                ],
+                "eps_pow": 2,
+                "digits": 70.0
+              },
+              {
+                "master_indices": [
+                  0,
+                  0,
+                  2,
+                  0,
+                  1,
+                  0,
+                  0,
+                  1,
+                  0
+                ],
+                "eps_pow": -4,
+                "digits": 70.0
+              },
+              {
+                "master_indices": [
+                  0,
+                  0,
+                  2,
+                  0,
+                  1,
+                  0,
+                  0,
+                  1,
+                  0
+                ],
+                "eps_pow": -3,
+                "digits": 70.0
+              },
+              {
+                "master_indices": [
+                  0,
+                  0,
+                  2,
+                  0,
+                  1,
+                  0,
+                  0,
+                  1,
+                  0
+                ],
+                "eps_pow": -2,
+                "digits": 70.0
+              }
+            ]
+          }
+        },
+        "passed": true
+      },
+      "passed": true
+    }
+  },
+  "resource_pre": {
+    "mem_total_gib": 3023.2848,
+    "mem_available_gib": 2717.3768,
+    "disk_total_gib": 7392.1902,
+    "disk_free_gib": 576.9515,
+    "min_mem_available_gib": 130.0,
+    "hard_mem_redline_gib": 105.0,
+    "min_disk_free_gib": 120.0,
+    "hard_disk_redline_gib": 105.0,
+    "mem_ok": true,
+    "disk_ok": true,
+    "can_dispatch": true,
+    "emergency_stop": false,
+    "reason": null
+  },
+  "resource_post": {
+    "mem_total_gib": 3023.2848,
+    "mem_available_gib": 2717.3691,
+    "disk_total_gib": 7392.1902,
+    "disk_free_gib": 576.9515,
+    "min_mem_available_gib": 130.0,
+    "hard_mem_redline_gib": 105.0,
+    "min_disk_free_gib": 120.0,
+    "hard_disk_redline_gib": 105.0,
+    "mem_ok": true,
+    "disk_ok": true,
+    "can_dispatch": true,
+    "emergency_stop": false,
+    "reason": null
+  },
+  "passed": true
+}

@@ -1,0 +1,501 @@
+{
+  "schema_version": "bgf_cms_2loop.step4.multiprocess.v1",
+  "passed": true,
+  "model_name": "SMbgfQCD_CMS_2Loop",
+  "generic_model_name": "Lorentzbgf_2Loop",
+  "model_sha256_before": "7838ebe2d03f53b30d6efc7fb6c0548a6eaffec871f251bdd5077104420439ec",
+  "model_sha256_after": "7838ebe2d03f53b30d6efc7fb6c0548a6eaffec871f251bdd5077104420439ec",
+  "requested_processes": [
+    "ee_bbbar",
+    "ee_ttbar",
+    "ee_mumu",
+    "ee_zh",
+    "ee_ww"
+  ],
+  "checks": [
+    {
+      "name": "model_classes_loaded",
+      "passed": true
+    },
+    {
+      "name": "process_ee_bbbar_passed",
+      "passed": true
+    },
+    {
+      "name": "process_ee_ttbar_passed",
+      "passed": true
+    },
+    {
+      "name": "process_ee_mumu_passed",
+      "passed": true
+    },
+    {
+      "name": "process_ee_zh_passed",
+      "passed": true
+    },
+    {
+      "name": "process_ee_ww_passed",
+      "passed": true
+    }
+  ],
+  "classes_introspection": {
+    "class_count": 26,
+    "background_photon": "V[10]",
+    "background_Z": "V[20]",
+    "background_W": "V[30]",
+    "background_W_charge_sign": -1,
+    "background_H": "S[10]",
+    "gauge_xi_symbols": [
+      "GaugeXi[Q]"
+    ],
+    "classes": {
+      "F[1]": {
+        "class_wl": "F[1]",
+        "has_colour": false,
+        "has_generation": true,
+        "self_conjugate": false,
+        "mass_wl": "0",
+        "quantum_numbers_wl": "LeptonNumber",
+        "propagator_label": "ComposedChar[\"\\\\nu\", Index[Generation]]"
+      },
+      "F[2]": {
+        "class_wl": "F[2]",
+        "has_colour": false,
+        "has_generation": true,
+        "self_conjugate": false,
+        "mass_wl": "MLE",
+        "quantum_numbers_wl": "{-Charge, LeptonNumber}",
+        "propagator_label": "ComposedChar[\"e\", Index[Generation]]"
+      },
+      "F[3]": {
+        "class_wl": "F[3]",
+        "has_colour": true,
+        "has_generation": true,
+        "self_conjugate": false,
+        "mass_wl": "MQU",
+        "quantum_numbers_wl": "{(2*Charge)/3, (2*ColorCharge)/Sqrt[3]}",
+        "propagator_label": "ComposedChar[\"u\", Index[Generation]]"
+      },
+      "F[4]": {
+        "class_wl": "F[4]",
+        "has_colour": true,
+        "has_generation": true,
+        "self_conjugate": false,
+        "mass_wl": "MQD",
+        "quantum_numbers_wl": "{-1/3*Charge, (2*ColorCharge)/Sqrt[3]}",
+        "propagator_label": "ComposedChar[\"d\", Index[Generation]]"
+      },
+      "V[1]": {
+        "class_wl": "V[1]",
+        "has_colour": false,
+        "has_generation": false,
+        "self_conjugate": true,
+        "mass_wl": "0",
+        "quantum_numbers_wl": "{}",
+        "propagator_label": "\"\\\\gamma\""
+      },
+      "V[10]": {
+        "class_wl": "V[10]",
+        "has_colour": false,
+        "has_generation": false,
+        "self_conjugate": true,
+        "mass_wl": "0",
+        "quantum_numbers_wl": "{}",
+        "propagator_label": "ComposedChar[\"\\\\gamma\", Null, Null, \"\\\\hat\"]"
+      },
+      "V[2]": {
+        "class_wl": "V[2]",
+        "has_colour": false,
+        "has_generation": false,
+        "self_conjugate": true,
+        "mass_wl": "mz",
+        "quantum_numbers_wl": "{}",
+        "propagator_label": "\"Z\""
+      },
+      "V[20]": {
+        "class_wl": "V[20]",
+        "has_colour": false,
+        "has_generation": false,
+        "self_conjugate": true,
+        "mass_wl": "mz",
+        "quantum_numbers_wl": "{}",
+        "propagator_label": "ComposedChar[\"Z\", Null, Null, \"\\\\hat\"]"
+      },
+      "V[3]": {
+        "class_wl": "V[3]",
+        "has_colour": false,
+        "has_generation": false,
+        "self_conjugate": false,
+        "mass_wl": "mw",
+        "quantum_numbers_wl": "-Charge",
+        "propagator_label": "\"W\""
+      },
+      "V[30]": {
+        "class_wl": "V[30]",
+        "has_colour": false,
+        "has_generation": false,
+        "self_conjugate": false,
+        "mass_wl": "mw",
+        "quantum_numbers_wl": "-Charge",
+        "propagator_label": "ComposedChar[\"W\", Null, Null, \"\\\\hat\"]"
+      },
+      "Mix[S, V][2]": {
+        "class_wl": "Mix[S, V][2]",
+        "has_colour": false,
+        "has_generation": false,
+        "self_conjugate": true,
+        "mass_wl": "mz",
+        "quantum_numbers_wl": "{}",
+        "propagator_label": "{ComposedChar[\"G\", Null, \"0\"], \"Z\"}"
+      },
+      "Mix[S, V][20]": {
+        "class_wl": "Mix[S, V][20]",
+        "has_colour": false,
+        "has_generation": false,
+        "self_conjugate": true,
+        "mass_wl": "mz",
+        "quantum_numbers_wl": "{}",
+        "propagator_label": "{ComposedChar[\"G\", Null, \"0\", \"\\\\hat\"], ComposedChar[\"Z\", Null, Null, \"\\\\hat\"]}"
+      },
+      "Mix[S, V][3]": {
+        "class_wl": "Mix[S, V][3]",
+        "has_colour": false,
+        "has_generation": false,
+        "self_conjugate": false,
+        "mass_wl": "mw",
+        "quantum_numbers_wl": "-Charge",
+        "propagator_label": "{\"G\", \"W\"}"
+      },
+      "Mix[S, V][30]": {
+        "class_wl": "Mix[S, V][30]",
+        "has_colour": false,
+        "has_generation": false,
+        "self_conjugate": false,
+        "mass_wl": "mw",
+        "quantum_numbers_wl": "-Charge",
+        "propagator_label": "{ComposedChar[\"G\", Null, Null, \"\\\\hat\"], ComposedChar[\"W\", Null, Null, \"\\\\hat\"]}"
+      },
+      "S[1]": {
+        "class_wl": "S[1]",
+        "has_colour": false,
+        "has_generation": false,
+        "self_conjugate": true,
+        "mass_wl": "mh",
+        "quantum_numbers_wl": "{}",
+        "propagator_label": "\"H\""
+      },
+      "S[10]": {
+        "class_wl": "S[10]",
+        "has_colour": false,
+        "has_generation": false,
+        "self_conjugate": true,
+        "mass_wl": "mh",
+        "quantum_numbers_wl": "{}",
+        "propagator_label": "ComposedChar[\"H\", Null, Null, \"\\\\hat\"]"
+      },
+      "S[2]": {
+        "class_wl": "S[2]",
+        "has_colour": false,
+        "has_generation": false,
+        "self_conjugate": true,
+        "mass_wl": "mz",
+        "quantum_numbers_wl": "{}",
+        "propagator_label": "ComposedChar[\"G\", Null, \"0\"]"
+      },
+      "S[20]": {
+        "class_wl": "S[20]",
+        "has_colour": false,
+        "has_generation": false,
+        "self_conjugate": true,
+        "mass_wl": "mz",
+        "quantum_numbers_wl": "{}",
+        "propagator_label": "ComposedChar[\"G\", Null, \"0\", \"\\\\hat\"]"
+      },
+      "S[3]": {
+        "class_wl": "S[3]",
+        "has_colour": false,
+        "has_generation": false,
+        "self_conjugate": false,
+        "mass_wl": "mw",
+        "quantum_numbers_wl": "-Charge",
+        "propagator_label": "\"G\""
+      },
+      "S[30]": {
+        "class_wl": "S[30]",
+        "has_colour": false,
+        "has_generation": false,
+        "self_conjugate": false,
+        "mass_wl": "mw",
+        "quantum_numbers_wl": "-Charge",
+        "propagator_label": "ComposedChar[\"G\", Null, Null, \"\\\\hat\"]"
+      },
+      "U[1]": {
+        "class_wl": "U[1]",
+        "has_colour": false,
+        "has_generation": false,
+        "self_conjugate": false,
+        "mass_wl": "0",
+        "quantum_numbers_wl": "GhostNumber",
+        "propagator_label": "ComposedChar[\"u\", \"\\\\gamma\"]"
+      },
+      "U[2]": {
+        "class_wl": "U[2]",
+        "has_colour": false,
+        "has_generation": false,
+        "self_conjugate": false,
+        "mass_wl": "mz",
+        "quantum_numbers_wl": "GhostNumber",
+        "propagator_label": "ComposedChar[\"u\", \"Z\"]"
+      },
+      "U[3]": {
+        "class_wl": "U[3]",
+        "has_colour": false,
+        "has_generation": false,
+        "self_conjugate": false,
+        "mass_wl": "mw",
+        "quantum_numbers_wl": "{-Charge, GhostNumber}",
+        "propagator_label": "ComposedChar[\"u\", \"-\"]"
+      },
+      "U[4]": {
+        "class_wl": "U[4]",
+        "has_colour": false,
+        "has_generation": false,
+        "self_conjugate": false,
+        "mass_wl": "mw",
+        "quantum_numbers_wl": "{Charge, GhostNumber}",
+        "propagator_label": "ComposedChar[\"u\", \"+\"]"
+      },
+      "V[5]": {
+        "class_wl": "V[5]",
+        "has_colour": false,
+        "has_generation": false,
+        "self_conjugate": true,
+        "mass_wl": "0",
+        "quantum_numbers_wl": "{Sqrt[3]*ColorCharge}",
+        "propagator_label": "\"g\""
+      },
+      "U[5]": {
+        "class_wl": "U[5]",
+        "has_colour": false,
+        "has_generation": false,
+        "self_conjugate": false,
+        "mass_wl": "0",
+        "quantum_numbers_wl": "{Sqrt[3]*ColorCharge, GhostNumber}",
+        "propagator_label": "ComposedChar[\"u\", \"g\"]"
+      }
+    }
+  },
+  "processes": {
+    "ee_bbbar": {
+      "process_id": "ee_bbbar",
+      "reaction": "e- e+ -> b bbar",
+      "feynarts_process_wl": "{F[2, {1}], -F[2, {1}]} -> {F[4, {3, o1}], -F[4, {3, o2}]}",
+      "born_count": 2,
+      "loop1_1pi_count": 177,
+      "loop1_qcd_gluon_count": 14,
+      "ct_order_counts": {
+        "0": 2,
+        "1": 18,
+        "2": 2816
+      },
+      "ct2_breakdown": {
+        "tree_ct2": 130,
+        "loop1_x_ct1": 2686
+      },
+      "symbolic_xi_present_in_bare_1loop": true,
+      "xi_q_evaluations": {
+        "1": {
+          "loop1_count": 177,
+          "free_of_unresolved_gauge_xi": true
+        },
+        "2": {
+          "loop1_count": 177,
+          "free_of_unresolved_gauge_xi": true
+        }
+      },
+      "zero_mass_policy_applied": true,
+      "process_card_path": "$HEP_AGENT_ROOT/runtime/model_codegen/step4/multiprocess/process_card_ee_bbbar.json",
+      "checks": {
+        "born_count_matches": true,
+        "loop1_nonempty": true,
+        "ct1_nonempty": true,
+        "ct2_nonempty": true,
+        "ct2_tree_and_mix_present": true,
+        "symbolic_xi_present": true,
+        "all_xi_q_resolved": true,
+        "qcd_gluon_presence_consistent": true,
+        "zero_mass_policy_applied": true
+      },
+      "passed": true
+    },
+    "ee_ttbar": {
+      "process_id": "ee_ttbar",
+      "reaction": "e- e+ -> t tbar",
+      "feynarts_process_wl": "{F[2, {1}], -F[2, {1}]} -> {F[3, {3, o1}], -F[3, {3, o2}]}",
+      "born_count": 2,
+      "loop1_1pi_count": 177,
+      "loop1_qcd_gluon_count": 14,
+      "ct_order_counts": {
+        "0": 2,
+        "1": 18,
+        "2": 2816
+      },
+      "ct2_breakdown": {
+        "tree_ct2": 130,
+        "loop1_x_ct1": 2686
+      },
+      "symbolic_xi_present_in_bare_1loop": true,
+      "xi_q_evaluations": {
+        "1": {
+          "loop1_count": 177,
+          "free_of_unresolved_gauge_xi": true
+        },
+        "2": {
+          "loop1_count": 177,
+          "free_of_unresolved_gauge_xi": true
+        }
+      },
+      "zero_mass_policy_applied": true,
+      "process_card_path": "$HEP_AGENT_ROOT/runtime/model_codegen/step4/multiprocess/process_card_ee_ttbar.json",
+      "checks": {
+        "born_count_matches": true,
+        "loop1_nonempty": true,
+        "ct1_nonempty": true,
+        "ct2_nonempty": true,
+        "ct2_tree_and_mix_present": true,
+        "symbolic_xi_present": true,
+        "all_xi_q_resolved": true,
+        "qcd_gluon_presence_consistent": true,
+        "zero_mass_policy_applied": true
+      },
+      "passed": true
+    },
+    "ee_mumu": {
+      "process_id": "ee_mumu",
+      "reaction": "e- e+ -> mu- mu+",
+      "feynarts_process_wl": "{F[2, {1}], -F[2, {1}]} -> {F[2, {2}], -F[2, {2}]}",
+      "born_count": 2,
+      "loop1_1pi_count": 161,
+      "loop1_qcd_gluon_count": 0,
+      "ct_order_counts": {
+        "0": 2,
+        "1": 18,
+        "2": 2566
+      },
+      "ct2_breakdown": {
+        "tree_ct2": 110,
+        "loop1_x_ct1": 2456
+      },
+      "symbolic_xi_present_in_bare_1loop": true,
+      "xi_q_evaluations": {
+        "1": {
+          "loop1_count": 161,
+          "free_of_unresolved_gauge_xi": true
+        },
+        "2": {
+          "loop1_count": 161,
+          "free_of_unresolved_gauge_xi": true
+        }
+      },
+      "zero_mass_policy_applied": true,
+      "process_card_path": "$HEP_AGENT_ROOT/runtime/model_codegen/step4/multiprocess/process_card_ee_mumu.json",
+      "checks": {
+        "born_count_matches": true,
+        "loop1_nonempty": true,
+        "ct1_nonempty": true,
+        "ct2_nonempty": true,
+        "ct2_tree_and_mix_present": true,
+        "symbolic_xi_present": true,
+        "all_xi_q_resolved": true,
+        "qcd_gluon_presence_consistent": true,
+        "zero_mass_policy_applied": true
+      },
+      "passed": true
+    },
+    "ee_zh": {
+      "process_id": "ee_zh",
+      "reaction": "e- e+ -> Z H",
+      "feynarts_process_wl": "{F[2, {1}], -F[2, {1}]} -> {V[20], S[10]}",
+      "born_count": 1,
+      "loop1_1pi_count": 163,
+      "loop1_qcd_gluon_count": 0,
+      "ct_order_counts": {
+        "0": 1,
+        "1": 12,
+        "2": 2885
+      },
+      "ct2_breakdown": {
+        "tree_ct2": 90,
+        "loop1_x_ct1": 2795
+      },
+      "symbolic_xi_present_in_bare_1loop": true,
+      "xi_q_evaluations": {
+        "1": {
+          "loop1_count": 163,
+          "free_of_unresolved_gauge_xi": true
+        },
+        "2": {
+          "loop1_count": 163,
+          "free_of_unresolved_gauge_xi": true
+        }
+      },
+      "zero_mass_policy_applied": true,
+      "process_card_path": "$HEP_AGENT_ROOT/runtime/model_codegen/step4/multiprocess/process_card_ee_zh.json",
+      "checks": {
+        "born_count_matches": true,
+        "loop1_nonempty": true,
+        "ct1_nonempty": true,
+        "ct2_nonempty": true,
+        "ct2_tree_and_mix_present": true,
+        "symbolic_xi_present": true,
+        "all_xi_q_resolved": true,
+        "qcd_gluon_presence_consistent": true,
+        "zero_mass_policy_applied": true
+      },
+      "passed": true
+    },
+    "ee_ww": {
+      "process_id": "ee_ww",
+      "reaction": "e- e+ -> W+ W-",
+      "feynarts_process_wl": "{F[2, {1}], -F[2, {1}]} -> {-V[30], V[30]}",
+      "born_count": 3,
+      "loop1_1pi_count": 255,
+      "loop1_qcd_gluon_count": 0,
+      "ct_order_counts": {
+        "0": 3,
+        "1": 27,
+        "2": 4565
+      },
+      "ct2_breakdown": {
+        "tree_ct2": 176,
+        "loop1_x_ct1": 4389
+      },
+      "symbolic_xi_present_in_bare_1loop": true,
+      "xi_q_evaluations": {
+        "1": {
+          "loop1_count": 255,
+          "free_of_unresolved_gauge_xi": true
+        },
+        "2": {
+          "loop1_count": 255,
+          "free_of_unresolved_gauge_xi": true
+        }
+      },
+      "zero_mass_policy_applied": true,
+      "process_card_path": "$HEP_AGENT_ROOT/runtime/model_codegen/step4/multiprocess/process_card_ee_ww.json",
+      "checks": {
+        "born_count_matches": true,
+        "loop1_nonempty": true,
+        "ct1_nonempty": true,
+        "ct2_nonempty": true,
+        "ct2_tree_and_mix_present": true,
+        "symbolic_xi_present": true,
+        "all_xi_q_resolved": true,
+        "qcd_gluon_presence_consistent": true,
+        "zero_mass_policy_applied": true
+      },
+      "passed": true
+    }
+  },
+  "elapsed_seconds": 358.918946
+}

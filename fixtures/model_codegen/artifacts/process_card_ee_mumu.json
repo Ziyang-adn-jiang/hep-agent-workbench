@@ -1,0 +1,39 @@
+{
+	"process_id":"ee_mumu",
+	"reaction":"e- e+ -> mu- mu+",
+	"model":"SMbgfQCD_CMS_2Loop",
+	"generic_model":"Lorentzbgf_2Loop",
+	"feynarts_process_wl":"{F[2, {1}], -F[2, {1}]} -> {F[2, {2}], -F[2, {2}]}",
+	"final_mass_symbols":[
+		"mm",
+		"mm"
+	],
+	"zero_mass_policy":{
+		"process_id":"ee_mumu",
+		"protected_external_masses":[
+			"mm"
+		],
+		"zeroed_mass_symbols":[
+			"mu",
+			"md",
+			"mc",
+			"ms",
+			"me"
+		],
+		"abiss_zero_mass_wl":"{Global`mu -> 0, Global`md -> 0, Global`mc -> 0, Global`ms -> 0, Global`me -> 0}"
+	},
+	"benchmark_point":{
+		"s_GeV2":"6561",
+		"t_GeV2":"-2187",
+		"mu_GeV":"1"
+	},
+	"diagram_counts":{
+		"born":2,
+		"loop1_bare_1pi":161,
+		"loop1_qcd_gluon":0,
+		"ct1_total":18,
+		"ct2_total":2566,
+		"ct2_tree_order2":110,
+		"ct2_1loop_x_ct1":2456
+	}
+}

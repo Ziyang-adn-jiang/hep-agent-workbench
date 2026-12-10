@@ -1,0 +1,373 @@
+{
+  "schema_version": "bgf_cms_2loop.validation_ledger.v1",
+  "generated_at": "2026-11-22T23:25:00+08:00",
+  "auditor": "physics-verifier",
+  "overall_passed": true,
+  "model_artifacts": {
+    "model_path": "fixtures/model_codegen/output/SMbgfQCD_CMS_2Loop.mod",
+    "model_sha256": "7838ebe2d03f53b30d6efc7fb6c0548a6eaffec871f251bdd5077104420439ec",
+    "generic_model_path": "fixtures/model_codegen/artifacts/Lorentzbgf_2Loop.gen",
+    "ct_rules_xi1_path": "fixtures/model_codegen/artifacts/cms_2loop_ct_rules_xi1.m",
+    "ct_rules_xi1_sha256": "165451acde5cbd8a44ef4ea230f9e53395666c92980b1f09f782d9d7ee5cc069",
+    "ct_rules_xi2_path": "fixtures/model_codegen/artifacts/cms_2loop_ct_rules_xi2.m",
+    "ct_rules_xi2_sha256": "e0063d2b1c73d9bbe4d7e5ce2886236065e74324c3f864ec9a9bf58c383fec8a",
+    "step4_counterterms_report_sha256": "3ab8e09353b5611ae61cae105c2f6810e366d70a045297237a5a6a8ba076b225",
+    "step4_multiprocess_report_sha256": "ba3b185a",
+    "step4a_job_id": "model-codegen-step4-ct-v15",
+    "step4b_job_id": "model-codegen-step4-mp-v7"
+  },
+  "physics_conventions": {
+    "dimension": "d = 4 - 2*eps",
+    "renormalization_scale_mu_R_gev": "1",
+    "loop_measure_feynarts": "mu^(4 - d) / (2*Pi)^d * int d^d q",
+    "amflow_bridge": "I_ABISS^(L, 4) = (I * Pi^((4 - 2*eps)/2))^L * I_AMF^(L, 4)",
+    "fnpy_normalization": "S_eps = (4*Pi*Exp[-EulerGamma])^eps divided per loop; a_e = EL^2/(16*Pi^2), a_s = GS^2/(16*Pi^2)",
+    "complex_mass_scheme": "PRTS + analytic continuation (zero Re/Im/non-CKM Conjugate), complex pole masses mu_W^2 and mu_Z^2",
+    "alpha_scheme": "alpha_0_massive_6f",
+    "i0_prescription": "AMFlow Prescription -> {1, ...} (+i0 Feynman causal prescription)",
+    "tolerance_pole_and_gauge": "1e-70",
+    "tolerance_gate5_matched_digits": 70.0
+  },
+  "gates": {
+    "gate0_clean_room_and_loading": {
+      "passed": true,
+      "job_id": "verify-gate0-v5",
+      "report_path_wg1": "$HEP_AGENT_ROOT/runtime/verify_gates/g0123_v5/report_gate0.json",
+      "clean_room_forbidden_hits": 0,
+      "clean_room_files_scanned_live_gate0": 15,
+      "clean_room_files_scanned_final_post_v15": 25,
+      "warning_count": 0,
+      "ct_orders_verified": [0, 1, 2],
+      "tadpole_and_2pt_channels_checked": 7,
+      "ct2_nonzero_amplitudes_across_5_processes": 1234,
+      "elapsed_seconds": 19.736494
+    },
+    "gate1_official_ct1_calibration": {
+      "passed": true,
+      "job_id": "verify-gate1-v5",
+      "report_path_wg1": "$HEP_AGENT_ROOT/runtime/verify_gates/g0123_v5/report_gate1.json",
+      "total_entries": 709,
+      "matched_entries": 709,
+      "mismatched_entries": 0,
+      "missing_official_couplings": 0,
+      "official_nonzero_total": 340,
+      "official_nonzero_matched": 340,
+      "az_mixing_verified": true,
+      "tadpoles_verified": true,
+      "step2_r1_auto_exact_zero": true
+    },
+    "gate2_cms_ast_and_propagator_calibration": {
+      "passed": true,
+      "job_id": "verify-gate2-v5",
+      "report_path_wg1": "$HEP_AGENT_ROOT/runtime/verify_gates/g0123_v5/report_gate2.json",
+      "illegal_re_im_conjugate_count": 0,
+      "propagator_calibration_all_exact_zero": true,
+      "propagator_sectors": {
+        "gauge_bosons": {
+          "channels": ["gauge_Z", "gauge_W"],
+          "order1_residual": "0",
+          "order2_residual": "0",
+          "order1_exact_zero": true,
+          "order2_exact_zero": true,
+          "passed": true
+        },
+        "fermions": {
+          "channels": ["fermion_b", "fermion_t"],
+          "order1_residual": "{{0, 0}, {0, 0}}",
+          "order2_residual": "{{0, 0}, {0, 0}}",
+          "order1_exact_zero": true,
+          "order2_exact_zero": true,
+          "passed": true
+        },
+        "scalars": {
+          "channels": ["scalar_H"],
+          "order1_residual": "0",
+          "order2_residual": "0",
+          "order1_exact_zero": true,
+          "order2_exact_zero": true,
+          "passed": true
+        }
+      }
+    },
+    "gate3_symbolic_2loop_bgf_ward": {
+      "passed": true,
+      "job_id": "verify-gate3-v8",
+      "report_path_wg1": "$HEP_AGENT_ROOT/runtime/verify_gates/g0123_v8/verify-gate3-v8/result.json",
+      "channels": {
+        "A_ffbar": {
+          "order0_exact_zero": true,
+          "order1_exact_zero": true,
+          "order2_exact_zero": true,
+          "order1_residual": "{0, 0, 0, 0, 0, 0}",
+          "order2_residual": "{0, 0, 0, 0, 0, 0}",
+          "passed": true
+        },
+        "Z_ffbar": {
+          "order0_exact_zero": true,
+          "order1_exact_zero": true,
+          "order2_exact_zero": true,
+          "order1_residual": "{0, 0, 0, 0, 0, 0}",
+          "order2_residual": "{0, 0, 0, 0, 0, 0}",
+          "passed": true
+        },
+        "A_WW": {
+          "order0_exact_zero": true,
+          "order1_exact_zero": true,
+          "order2_exact_zero": true,
+          "order1_residual": "{0, 0, 0, 0, 0}",
+          "order2_residual": "{0, 0, 0, 0, 0}",
+          "passed": true
+        },
+        "Z_H_Z": {
+          "order0_exact_zero": true,
+          "order1_exact_zero": true,
+          "order2_exact_zero": true,
+          "order1_residual": "{0, 0}",
+          "order2_residual": "{0, 0}",
+          "passed": true
+        }
+      }
+    },
+    "gate4_70digit_poles_gauge_and_2loop": {
+      "passed": true,
+      "model_sha256_before": "7838ebe2d03f53b30d6efc7fb6c0548a6eaffec871f251bdd5077104420439ec",
+      "model_sha256_after": "7838ebe2d03f53b30d6efc7fb6c0548a6eaffec871f251bdd5077104420439ec",
+      "zero_mod_edits_verified": true,
+      "tadpole_1loop_cancellation": {
+        "xi_1": {
+          "bare_eps_m1": "807748.3343442258",
+          "residual_eps_m1": "0",
+          "residual_eps_0": "0",
+          "max_residual": "0",
+          "passed": true
+        },
+        "xi_2": {
+          "bare_eps_m1": "793857.4468297003",
+          "residual_eps_m1": "0",
+          "residual_eps_0": "0",
+          "max_residual": "0",
+          "passed": true
+        }
+      },
+      "one_loop_multiprocess": {
+        "ee_bbbar": {
+          "job_id": "verify-g4-1l-eebb-v15b",
+          "report_path_wg1": "$HEP_AGENT_ROOT/runtime/verify_gates/g4_1l_eebb_v15b/report.json",
+          "passed": true,
+          "kinematics": {"s_gev2": "6561", "t_gev2": "-956"},
+          "born_count": 4,
+          "loop1_count": 404,
+          "ct1_count": 18,
+          "uv_eps_minus1_residual": "0",
+          "uv_residual_ew_xi1_eps_m1": "0",
+          "uv_residual_ew_xi2_eps_m1": "0",
+          "uv_residual_qcd_xi1_eps_m1": "0",
+          "xi_q_1_vs_2_residual": "0",
+          "bare_gauge_shift_xi2_minus_xi1_max": "67109.49046707668",
+          "elapsed_seconds": 979.082875
+        },
+        "ee_ttbar": {
+          "job_id": "verify-g4-1l-eett-v15b",
+          "report_path_wg1": "$HEP_AGENT_ROOT/runtime/verify_gates/g4_1l_eett_v15b/report.json",
+          "passed": true,
+          "kinematics": {"s_gev2": "250000", "t_gev2": "-65000"},
+          "born_count": 4,
+          "loop1_count": 404,
+          "ct1_count": 18,
+          "uv_eps_minus1_residual": "2.4120431398229783e-75",
+          "uv_residual_ew_xi1_eps_m1": "0",
+          "uv_residual_ew_xi2_eps_m1": "0",
+          "uv_residual_qcd_xi1_eps_m1": "2.4120431398229783e-75",
+          "xi_q_1_vs_2_residual": "4.282541113004163e-75",
+          "bare_gauge_shift_xi2_minus_xi1_max": "213805.8159192403",
+          "elapsed_seconds": 975.159231
+        },
+        "ee_ZH": {
+          "job_id": "verify-g4-1l-eezh-v15b",
+          "report_path_wg1": "$HEP_AGENT_ROOT/runtime/verify_gates/g4_1l_eezh_v15b/report.json",
+          "passed": true,
+          "kinematics": {"s_gev2": "62500", "t_gev2": "-15000"},
+          "born_count": 4,
+          "loop1_count": 443,
+          "ct1_count": 17,
+          "uv_eps_minus1_residual": "0",
+          "uv_residual_ew_xi1_eps_m1": "0",
+          "uv_residual_ew_xi2_eps_m1": "0",
+          "xi_q_1_vs_2_residual": "0",
+          "bare_gauge_shift_xi2_minus_xi1_max": "64.32428643284359",
+          "elapsed_seconds": 423.12
+        },
+        "ee_WW": {
+          "job_id": "verify-g4-1l-eeww-v15b",
+          "report_path_wg1": "$HEP_AGENT_ROOT/runtime/verify_gates/g4_1l_eeww_v15b/report.json",
+          "passed": true,
+          "kinematics": {"s_gev2": "62500", "t_gev2": "-16000"},
+          "born_count": 4,
+          "loop1_count": 553,
+          "ct1_count": 16,
+          "uv_eps_minus1_residual": "0",
+          "uv_residual_ew_xi1_eps_m1": "0",
+          "uv_residual_ew_xi2_eps_m1": "0",
+          "xi_q_1_vs_2_residual": "0",
+          "bare_gauge_shift_xi2_minus_xi1_max": "16046.97500180633",
+          "elapsed_seconds": 1280.197588
+        },
+        "ee_mumu": {
+          "job_id": "verify-g4-1l-eemumu-v15b",
+          "report_path_wg1": "$HEP_AGENT_ROOT/runtime/verify_gates/g4_1l_eemumu_v15b/report.json",
+          "selection_verified": true,
+          "passed": true,
+          "kinematics": {"s_gev2": "6561", "t_gev2": "-2187"},
+          "born_count": 4,
+          "loop1_count": 370,
+          "ct1_count": 18,
+          "uv_eps_minus1_residual": "0",
+          "uv_residual_ew_xi1_eps_m1": "0",
+          "uv_residual_ew_xi2_eps_m1": "0",
+          "xi_q_1_vs_2_residual": "0",
+          "bare_gauge_shift_xi2_minus_xi1_max": "18760.80619027088",
+          "elapsed_seconds": 943.583368
+        }
+      },
+      "two_loop_4a_zero_ir_pure_uv": {
+        "passed": true,
+        "job_id": "verify-gate4a-2loop-v14-final",
+        "report_path_wg1": "$HEP_AGENT_ROOT/runtime/verify_gates/gate4a_2loop_v14_final/report_gate4a.json",
+        "ct_rules_xi1_sha256": "165451acde5cbd8a44ef4ea230f9e53395666c92980b1f09f782d9d7ee5cc069",
+        "ir_subtraction_applied": false,
+        "elapsed_seconds": 277.776808,
+        "propagator_block": {
+          "passed": true,
+          "s_gev2": "6561",
+          "eps_minus2_residual": "1.6801884903494564e-72",
+          "eps_minus1_residual": "7.841068495699155e-72",
+          "channels": {
+            "AA": {"bare_eps_m2": "0", "bare_eps_m1": "0.385683105718975", "ren_eps_m2": "0", "ren_eps_m1": "2.5280448914438343e-74", "ren_eps_0": "79.31032031839889", "passed": true},
+            "AZ": {"bare_eps_m2": "0", "bare_eps_m1": "0.5051357170147578", "ren_eps_m2": "0", "ren_eps_m1": "7.841068495699155e-72", "ren_eps_0": "100.4287024515021", "passed": true},
+            "ZZ": {"bare_eps_m2": "41.45487049811754", "bare_eps_m1": "742.8576529196176", "ren_eps_m2": "1.1107448375793763e-73", "ren_eps_m1": "7.14141685435696e-72", "ren_eps_0": "61.89173229236244", "passed": true},
+            "WW": {"bare_eps_m2": "32.21592219833062", "bare_eps_m1": "540.0713100513867", "ren_eps_m2": "1.6801884903494564e-72", "ren_eps_m1": "4.481564542057107e-72", "ren_eps_0": "8.24032958833824", "passed": true}
+          }
+        },
+        "offshell_b_selfenergy_scalar_2loop": {
+          "passed": true,
+          "p_off_sq_gev2": "-100",
+          "zero_ir_subtraction": true,
+          "bare_max_pole": "0.2015940097133544",
+          "eps_minus2_residual": "1.4142839178593225e-73",
+          "eps_minus1_residual": "1.4143251874505919e-72"
+        },
+        "offshell_vertex_block": {
+          "passed": true,
+          "s_gev2": "6561",
+          "p_off_sq_gev2": "-100",
+          "vertex_sector": "qed_qcd",
+          "eps_minus2_residual": "0",
+          "eps_minus1_residual": "1.2659263841041417e-74",
+          "channels": {
+            "A_bbbar": {"bare_max_pole": "0.0001198371238815448", "ren_eps_m2": "0", "ren_eps_m1": "0", "ren_eps_0": "0.003782341533935323", "passed": true},
+            "Z_bbbar": {"bare_max_pole": "0.0003414593639164776", "ren_eps_m2": "0", "ren_eps_m1": "1.2659263841041417e-74", "ren_eps_0": "0.01138806056597167", "passed": true}
+          }
+        }
+      },
+      "two_loop_4b_onshell_vertex_fnpy": {
+        "passed": true,
+        "job_id": "verify-gate4b-2loop-v14-final",
+        "report_path_wg1": "$HEP_AGENT_ROOT/runtime/verify_gates/gate4b_2loop_v14_final/report_gate4b.json",
+        "ct_rules_xi1_sha256": "165451acde5cbd8a44ef4ea230f9e53395666c92980b1f09f782d9d7ee5cc069",
+        "s_gev2": "6561",
+        "mQ_gev": "209/50",
+        "qQ": "-1/3",
+        "vertex_sector": "qed_qcd",
+        "elapsed_seconds": 85.833342,
+        "poles": {
+          "eps_minus4": "0",
+          "eps_minus3": "0",
+          "eps_minus2": "0",
+          "eps_minus1": "0"
+        },
+        "channels": {
+          "A_bbbar": {
+            "poles": {"eps_-4": "0", "eps_-3": "0", "eps_-2": "0", "eps_-1": "0"},
+            "max_pole_magnitude": "0",
+            "finite_part": "172.9807038430869",
+            "one_loop_ew_ir_residual_max": "0",
+            "one_loop_qcd_ir_residual_max": "0",
+            "passed": true
+          },
+          "Z_bbbar": {
+            "poles": {"eps_-4": "0", "eps_-3": "0", "eps_-2": "0", "eps_-1": "0"},
+            "max_pole_magnitude": "0",
+            "finite_part": "520.7840153112305",
+            "one_loop_ew_ir_residual_max": "0",
+            "one_loop_qcd_ir_residual_max": "0",
+            "passed": true
+          }
+        }
+      }
+    },
+    "gate5_posthoc_blind_crosscheck": {
+      "passed": true,
+      "job_id": "verify-gate5-final",
+      "report_path_wg1": "$HEP_AGENT_ROOT/runtime/verify_gates/gate5_final/report_gate5.json",
+      "gates_0_to_4_passed_before_gate5": true,
+      "historical_model_path_readonly": "/opt/hep/ABISS/ABISS_beta-main/FeynArts-3.12/Models/SMbgfQCD_Anglerfish_Modified.mod",
+      "historical_model_sha256": "ce95070f6aa9d297f3a072957003839a38040b99ffc30e06d8196817dc2c97b8",
+      "historical_parent_model_sha256": "b3e99eb0ce7c1648cea114a6e7d9e694f93084f7ddec426a01feaf545c3ada4f",
+      "checked_pole_slots": 52,
+      "min_matched_digits": 85.0,
+      "new_total_couplings": 731,
+      "old_total_couplings": 719,
+      "new_total_ct2_count": 499,
+      "old_total_ct2_count": 62,
+      "new_higgs_scalar_ct2_count": 416,
+      "old_higgs_scalar_ct2_count": 32,
+      "new_3v4v_ct2_count": 44,
+      "old_3v4v_ct2_count": 0,
+      "overlapping_channels": {
+        "ee_Ahat": {"checked_pole_slots": 4, "min_matched_digits": 85.0},
+        "ee_Zhat": {"checked_pole_slots": 4, "min_matched_digits": 85.0},
+        "bb_Ahat": {"checked_pole_slots": 10, "min_matched_digits": 85.0},
+        "bb_Zhat": {"checked_pole_slots": 10, "min_matched_digits": 85.0},
+        "tt_Ahat": {"checked_pole_slots": 10, "min_matched_digits": 85.0},
+        "tt_Zhat": {"checked_pole_slots": 10, "min_matched_digits": 85.0},
+        "bb_gluon": {"checked_pole_slots": 4, "min_matched_digits": 85.0}
+      },
+      "quantum_field_convention_note": "Background-field physical vertices V[10], V[20] match to 85.00 digits across all 52 CT1+CT2 pole slots; internal quantum fields V[1], V[2] in SMbgfQCD_CMS_2Loop.mod strictly preserve official FeynArts SMbgf.mod (Gate 1: 709/709 exact match), whereas the historical model omitted dZAA/2 on V[1] (an internal quantum-field renormalization convention that cancels out of all S-matrix elements).",
+      "elapsed_seconds": 2.836764
+    }
+  },
+  "negative_controls": {
+    "nc1_re_dcw2": {
+      "passed": true,
+      "mutation": "Wrap Re[...] around dCW1/dCW2 in SMbgfQCD_CMS_2Loop_NC1.mod",
+      "mutated_model_sha256": "7b2ef8ce28625c98fea5037565626d06374c8c30309e2517e1ea40a4776247c5",
+      "gate2_job_id": "verify-nc1-gate2-v5",
+      "gate2_rejected": true,
+      "gate2_illegal_ast_hits": 474,
+      "gate4_job_id": "verify-nc1-g4-1l-v15",
+      "gate4_rejected": true,
+      "gate4_uv_residual_ew_xi1_eps_m1": "6.557901140718404",
+      "gate4_uv_residual_ew_xi2_eps_m1": "6.557901140718404"
+    },
+    "nc2_swap_dzaz_dzza": {
+      "passed": true,
+      "mutation": "Swap dZAZ1/2 <-> dZZA1/2 in SMbgfQCD_CMS_2Loop_NC2.mod",
+      "gate3_job_id": "verify-nc2-gate3-v8",
+      "gate3_rejected": true,
+      "nonzero_ward_residual": true,
+      "failed_channels": ["A_ffbar", "Z_ffbar", "A_WW"]
+    },
+    "nc3_drop_minus_one_eighth_dz1_sq": {
+      "passed": true,
+      "mutation": "Drop -1/8 (dZ^(1))^2 second-order cross-term in SMbgfQCD_CMS_2Loop_NC3.mod",
+      "mutated_model_sha256": "4253143a87565f46062b2a67d5a0e1e2053e4868accff248b6d24d14058cdc9f",
+      "gate3_job_id": "verify-nc3-gate3-v8",
+      "gate3_rejected": true,
+      "gate3_failed_channels_order2": ["A_ffbar", "Z_ffbar", "A_WW", "Z_H_Z"],
+      "gate4_job_id": "verify-nc3-gate4a-v14-final",
+      "gate4_rejected": true,
+      "gate4_offshell_b_se_ren_eps_m2": "0.0004878375022212536",
+      "gate4_offshell_b_se_ren_eps_m1": "0.004675636246212751"
+    }
+  }
+}

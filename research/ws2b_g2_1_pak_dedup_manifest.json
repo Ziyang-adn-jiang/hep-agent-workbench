@@ -1,0 +1,2653 @@
+{
+  "schema_version": "ws2b_g2_1_pak_dedup_v1",
+  "gate": "G2-1",
+  "generated_at_utc": "2026-11-28T11:10:00.082197+00:00",
+  "job_id": "ws2b-g2-1-pak-dedup-v2",
+  "job_state": "SUCCEEDED",
+  "job_elapsed_seconds": 17.456,
+  "canonical_bundle_paths": {
+    "canonical_families_json": "$HEP_AGENT_ROOT/runs/ws2b_g2_1_pak_dedup/bundle/canonical_families.json",
+    "canonical_targets_json": "$HEP_AGENT_ROOT/runs/ws2b_g2_1_pak_dedup/bundle/canonical_targets.json",
+    "preferred_masters_dir": "$HEP_AGENT_ROOT/runs/ws2b_g2_1_pak_dedup/preferred_masters"
+  },
+  "family_count": 84,
+  "point_pool_count": 2,
+  "global_funnel": {
+    "family_count": 84,
+    "raw_all_dims_total": 6199,
+    "base_d0_total": 2333,
+    "base_d0_dot_only_total": 2333,
+    "base_d0_has_isp_total": 0,
+    "segregated_pools_exact_pak_total": 746,
+    "segregated_pools_unified_dots_total": 676,
+    "segregated_pools_crossed_unified_total": 612,
+    "segregated_pools_minimal_top_sectors_exact": 61,
+    "segregated_pools_minimal_top_sectors_crossed": 55,
+    "single_target_point_topology_union_funnel": {
+      "0_raw_all_dims": 6199,
+      "0_raw_by_dim": {
+        "D4": 2333,
+        "D6": 2332,
+        "D8": 1534
+      },
+      "1_base_dim_only": {
+        "count": 2333,
+        "reduction_vs_raw_pct": 62.36
+      },
+      "2_exact_pak_uf": {
+        "count": 523,
+        "duplicates_removed": 1810,
+        "reduction_vs_base_pct": 77.58,
+        "reduction_vs_raw_pct": 91.56
+      },
+      "3_unified_dot_basis": {
+        "count": 476,
+        "extra_ibp_dot_redundancy_removed": 47,
+        "reduction_vs_raw_pct": 92.32
+      },
+      "4_crossing_symmetry": {
+        "count_without_unified_dots": 457,
+        "count_with_unified_dots": 412,
+        "reduction_vs_raw_pct": 93.35
+      }
+    },
+    "single_target_point_minimal_top_sectors_exact": 40,
+    "single_target_point_minimal_top_sectors_crossed": 34,
+    "unique_family_folder_count": 56
+  },
+  "safeguard_self_tests": {
+    "isp_non_collapse_passed": true,
+    "different_mass_non_collapse_passed": true
+  },
+  "preferred_masters_export_file_count": 84,
+  "all_100pct_sector_coverage_verified": true,
+  "all_edge_permutations_verified": true,
+  "sample_explicit_transformations": [
+    {
+      "pool": "re_mz_sq_point::3c03ddf46a08af4d",
+      "member_integral": "CanonInt[\"2L_Tran_g_A__BOX$A1$293_mb\", {1,0,0,0,0,0,0,0,1}]",
+      "family_id": "2L_Tran_g_A__BOX$A1$293_mb",
+      "indices": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "canonical_mi_id": "MI_e9c049b40d08174a",
+      "representative_integral": "CanonInt[\"2L_Tran_g_A__BOX$A1$293_mb\", {1,0,0,0,0,0,0,0,1}]",
+      "representative_family_id": "2L_Tran_g_A__BOX$A1$293_mb",
+      "kind": "dot_only",
+      "uf_permutation_verified": true,
+      "edge_slot_bijection": [
+        {
+          "canonical_edge": 0,
+          "rep_slot_1based": 1,
+          "member_slot_1based": 1
+        },
+        {
+          "canonical_edge": 1,
+          "rep_slot_1based": 9,
+          "member_slot_1based": 9
+        }
+      ],
+      "affine_loop_momentum_map": {
+        "G_loop": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "H_ext": [
+          [
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        "jacobian_abs": 1,
+        "verified_all_active_propagators": true
+      }
+    },
+    {
+      "pool": "re_mz_sq_point::3c03ddf46a08af4d",
+      "member_integral": "CanonInt[\"2L_Tran_g_A__BOX$C1$99_mb\", {1,1,0,0,0,0,0,0,0}]",
+      "family_id": "2L_Tran_g_A__BOX$C1$99_mb",
+      "indices": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "canonical_mi_id": "MI_e9c049b40d08174a",
+      "representative_integral": "CanonInt[\"2L_Tran_g_A__BOX$A1$293_mb\", {1,0,0,0,0,0,0,0,1}]",
+      "representative_family_id": "2L_Tran_g_A__BOX$A1$293_mb",
+      "kind": "dot_only",
+      "uf_permutation_verified": true,
+      "edge_slot_bijection": [
+        {
+          "canonical_edge": 0,
+          "rep_slot_1based": 1,
+          "member_slot_1based": 1
+        },
+        {
+          "canonical_edge": 1,
+          "rep_slot_1based": 9,
+          "member_slot_1based": 2
+        }
+      ],
+      "affine_loop_momentum_map": {
+        "G_loop": [
+          [
+            -1,
+            0
+          ],
+          [
+            0,
+            -1
+          ]
+        ],
+        "H_ext": [
+          [
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "1"
+          ]
+        ],
+        "jacobian_abs": 1,
+        "verified_all_active_propagators": true
+      }
+    },
+    {
+      "pool": "re_mz_sq_point::3c03ddf46a08af4d",
+      "member_integral": "CanonInt[\"2L_Tran_g_A__BOX$F1$139_mb\", {1,1,0,0,0,0,0,0,0}]",
+      "family_id": "2L_Tran_g_A__BOX$F1$139_mb",
+      "indices": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "canonical_mi_id": "MI_e9c049b40d08174a",
+      "representative_integral": "CanonInt[\"2L_Tran_g_A__BOX$A1$293_mb\", {1,0,0,0,0,0,0,0,1}]",
+      "representative_family_id": "2L_Tran_g_A__BOX$A1$293_mb",
+      "kind": "dot_only",
+      "uf_permutation_verified": true,
+      "edge_slot_bijection": [
+        {
+          "canonical_edge": 0,
+          "rep_slot_1based": 1,
+          "member_slot_1based": 1
+        },
+        {
+          "canonical_edge": 1,
+          "rep_slot_1based": 9,
+          "member_slot_1based": 2
+        }
+      ],
+      "affine_loop_momentum_map": {
+        "G_loop": [
+          [
+            -1,
+            0
+          ],
+          [
+            0,
+            -1
+          ]
+        ],
+        "H_ext": [
+          [
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "1"
+          ]
+        ],
+        "jacobian_abs": 1,
+        "verified_all_active_propagators": true
+      }
+    },
+    {
+      "pool": "re_mz_sq_point::3c03ddf46a08af4d",
+      "member_integral": "CanonInt[\"2L_Tran_g_Z__BOX$A2$11188_mb_mz\", {1,0,0,0,0,0,0,0,1}]",
+      "family_id": "2L_Tran_g_Z__BOX$A2$11188_mb_mz",
+      "indices": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "canonical_mi_id": "MI_e9c049b40d08174a",
+      "representative_integral": "CanonInt[\"2L_Tran_g_A__BOX$A1$293_mb\", {1,0,0,0,0,0,0,0,1}]",
+      "representative_family_id": "2L_Tran_g_A__BOX$A1$293_mb",
+      "kind": "dot_only",
+      "uf_permutation_verified": true,
+      "edge_slot_bijection": [
+        {
+          "canonical_edge": 0,
+          "rep_slot_1based": 1,
+          "member_slot_1based": 1
+        },
+        {
+          "canonical_edge": 1,
+          "rep_slot_1based": 9,
+          "member_slot_1based": 9
+        }
+      ],
+      "affine_loop_momentum_map": {
+        "G_loop": [
+          [
+            -1,
+            0
+          ],
+          [
+            0,
+            -1
+          ]
+        ],
+        "H_ext": [
+          [
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "2"
+          ]
+        ],
+        "jacobian_abs": 1,
+        "verified_all_active_propagators": true
+      }
+    },
+    {
+      "pool": "re_mz_sq_point::3c03ddf46a08af4d",
+      "member_integral": "CanonInt[\"2L_Tran_g_Z__BOX$A2$6820_mb_mz\", {1,0,0,0,0,0,0,0,1}]",
+      "family_id": "2L_Tran_g_Z__BOX$A2$6820_mb_mz",
+      "indices": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "canonical_mi_id": "MI_e9c049b40d08174a",
+      "representative_integral": "CanonInt[\"2L_Tran_g_A__BOX$A1$293_mb\", {1,0,0,0,0,0,0,0,1}]",
+      "representative_family_id": "2L_Tran_g_A__BOX$A1$293_mb",
+      "kind": "dot_only",
+      "uf_permutation_verified": true,
+      "edge_slot_bijection": [
+        {
+          "canonical_edge": 0,
+          "rep_slot_1based": 1,
+          "member_slot_1based": 1
+        },
+        {
+          "canonical_edge": 1,
+          "rep_slot_1based": 9,
+          "member_slot_1based": 9
+        }
+      ],
+      "affine_loop_momentum_map": {
+        "G_loop": [
+          [
+            -1,
+            0
+          ],
+          [
+            0,
+            -1
+          ]
+        ],
+        "H_ext": [
+          [
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "2"
+          ]
+        ],
+        "jacobian_abs": 1,
+        "verified_all_active_propagators": true
+      }
+    },
+    {
+      "pool": "re_mz_sq_point::3c03ddf46a08af4d",
+      "member_integral": "CanonInt[\"2L_Tran_g_Z__BOX$A3$35873_mh_mb_mz\", {0,0,1,0,0,0,0,1,0}]",
+      "family_id": "2L_Tran_g_Z__BOX$A3$35873_mh_mb_mz",
+      "indices": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "canonical_mi_id": "MI_e9c049b40d08174a",
+      "representative_integral": "CanonInt[\"2L_Tran_g_A__BOX$A1$293_mb\", {1,0,0,0,0,0,0,0,1}]",
+      "representative_family_id": "2L_Tran_g_A__BOX$A1$293_mb",
+      "kind": "dot_only",
+      "uf_permutation_verified": true,
+      "edge_slot_bijection": [
+        {
+          "canonical_edge": 0,
+          "rep_slot_1based": 1,
+          "member_slot_1based": 3
+        },
+        {
+          "canonical_edge": 1,
+          "rep_slot_1based": 9,
+          "member_slot_1based": 8
+        }
+      ],
+      "affine_loop_momentum_map": {
+        "G_loop": [
+          [
+            0,
+            -1
+          ],
+          [
+            -1,
+            -1
+          ]
+        ],
+        "H_ext": [
+          [
+            "0",
+            "0",
+            "2"
+          ],
+          [
+            "0",
+            "0",
+            "2"
+          ]
+        ],
+        "jacobian_abs": 1,
+        "verified_all_active_propagators": true
+      }
+    },
+    {
+      "pool": "re_mz_sq_point::3c03ddf46a08af4d",
+      "member_integral": "CanonInt[\"2L_Tran_g_Z__BOX$A3$35881_mh_mb_mz\", {0,1,0,0,0,0,0,1,0}]",
+      "family_id": "2L_Tran_g_Z__BOX$A3$35881_mh_mb_mz",
+      "indices": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "canonical_mi_id": "MI_e9c049b40d08174a",
+      "representative_integral": "CanonInt[\"2L_Tran_g_A__BOX$A1$293_mb\", {1,0,0,0,0,0,0,0,1}]",
+      "representative_family_id": "2L_Tran_g_A__BOX$A1$293_mb",
+      "kind": "dot_only",
+      "uf_permutation_verified": true,
+      "edge_slot_bijection": [
+        {
+          "canonical_edge": 0,
+          "rep_slot_1based": 1,
+          "member_slot_1based": 2
+        },
+        {
+          "canonical_edge": 1,
+          "rep_slot_1based": 9,
+          "member_slot_1based": 8
+        }
+      ],
+      "affine_loop_momentum_map": {
+        "G_loop": [
+          [
+            0,
+            -1
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        "H_ext": [
+          [
+            "0",
+            "0",
+            "2"
+          ],
+          [
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        "jacobian_abs": 1,
+        "verified_all_active_propagators": true
+      }
+    },
+    {
+      "pool": "re_mz_sq_point::3c03ddf46a08af4d",
+      "member_integral": "CanonInt[\"2L_Tran_g_Z__BOX$A3$35881_mz_mb_mh\", {0,1,0,0,0,0,0,1,0}]",
+      "family_id": "2L_Tran_g_Z__BOX$A3$35881_mz_mb_mh",
+      "indices": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "canonical_mi_id": "MI_e9c049b40d08174a",
+      "representative_integral": "CanonInt[\"2L_Tran_g_A__BOX$A1$293_mb\", {1,0,0,0,0,0,0,0,1}]",
+      "representative_family_id": "2L_Tran_g_A__BOX$A1$293_mb",
+      "kind": "dot_only",
+      "uf_permutation_verified": true,
+      "edge_slot_bijection": [
+        {
+          "canonical_edge": 0,
+          "rep_slot_1based": 1,
+          "member_slot_1based": 2
+        },
+        {
+          "canonical_edge": 1,
+          "rep_slot_1based": 9,
+          "member_slot_1based": 8
+        }
+      ],
+      "affine_loop_momentum_map": {
+        "G_loop": [
+          [
+            0,
+            -1
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        "H_ext": [
+          [
+            "0",
+            "0",
+            "2"
+          ],
+          [
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        "jacobian_abs": 1,
+        "verified_all_active_propagators": true
+      }
+    }
+  ],
+  "per_pool_summary": {
+    "re_mz_sq_point::3c03ddf46a08af4d": {
+      "family_count": 26,
+      "reduction_funnel": {
+        "0_raw_all_dims": 1861,
+        "0_raw_by_dim": {
+          "D4": 621,
+          "D6": 620,
+          "D8": 620
+        },
+        "1_base_dim_only": {
+          "count": 621,
+          "reduction_vs_raw_pct": 66.63
+        },
+        "2_exact_pak_uf": {
+          "count": 224,
+          "duplicates_removed": 397,
+          "reduction_vs_base_pct": 63.93,
+          "reduction_vs_raw_pct": 87.96
+        },
+        "3_unified_dot_basis": {
+          "count": 200,
+          "extra_ibp_dot_redundancy_removed": 24,
+          "reduction_vs_raw_pct": 89.25
+        },
+        "4_crossing_symmetry": {
+          "count_without_unified_dots": 224,
+          "count_with_unified_dots": 200,
+          "reduction_vs_raw_pct": 89.25
+        }
+      },
+      "verification_counters": {
+        "total_member_mappings": 621,
+        "uf_permutation_verified_count": 621,
+        "all_uf_permutations_verified": true,
+        "affine_loop_momentum_maps_found": 547
+      },
+      "dag_exact_top_sector_count": 21,
+      "dag_crossed_top_sector_count": 21,
+      "dag_exact_coverage_100pct": true,
+      "dag_crossed_coverage_100pct": true,
+      "top_sectors_crossed": [
+        {
+          "sector_id": "SECC_6f19567053af78e7",
+          "representative_integral": "CanonInt[\"2L_Tran_g_A__BOX$F1$139_mb\", {1,1,0,1,1,0,0,1,1}]",
+          "family_id": "2L_Tran_g_A__BOX$F1$139_mb",
+          "family_group": "2L_Tran_g_A",
+          "n_props": 6,
+          "active_masses": [
+            "mb",
+            "mb",
+            "mb",
+            "0",
+            "mb",
+            "0"
+          ],
+          "own_unique_mi_count": 2,
+          "covered_subsector_count": 10,
+          "covered_total_sectors": 11,
+          "covered_unique_mi_count": 17,
+          "subsector_ids": [
+            "SECC_00c2d7e8174652ee",
+            "SECC_156f0fa61aadfd75",
+            "SECC_229921fbaa759f87",
+            "SECC_329179cbb574168c",
+            "SECC_42017efb2dbab203",
+            "SECC_6f440f78c360c3fc",
+            "SECC_c41875cad05e2388",
+            "SECC_c817bc3a5ed58c22",
+            "SECC_d5aa38184c339676",
+            "SECC_e9c049b40d08174a"
+          ],
+          "appearing_families": [
+            "2L_Tran_g_A__BOX$F1$139_mb"
+          ]
+        },
+        {
+          "sector_id": "SECC_29ef0fcb868f556d",
+          "representative_integral": "CanonInt[\"2L_Tran_g_W__BOX$F3$17225_mt_mb_mw\", {1,1,0,1,1,0,0,1,1}]",
+          "family_id": "2L_Tran_g_W__BOX$F3$17225_mt_mb_mw",
+          "family_group": "2L_Tran_g_W",
+          "n_props": 6,
+          "active_masses": [
+            "mt",
+            "mb",
+            "mt",
+            "mw",
+            "mt",
+            "0"
+          ],
+          "own_unique_mi_count": 2,
+          "covered_subsector_count": 27,
+          "covered_total_sectors": 28,
+          "covered_unique_mi_count": 71,
+          "subsector_ids": [
+            "SECC_22f797561bd70fd5",
+            "SECC_2e4ce47cd5851e66",
+            "SECC_3282957473779647",
+            "SECC_333d4117411bfb1d",
+            "SECC_60f3c61afd5b9484",
+            "SECC_667a5432b91032f8",
+            "SECC_69e041dcff95cfdd",
+            "SECC_76d6e3f1ded9e3d8",
+            "SECC_79de85a200f37f1a",
+            "SECC_8b60de823a47f52a",
+            "SECC_8c97a6fd0d2cd579",
+            "SECC_923e16b6eb47999c",
+            "SECC_994bb2068d8eea2f",
+            "SECC_9a6dce3abc4127dc",
+            "SECC_a0cfd6d580a70468",
+            "SECC_a31f6cbe4509b067",
+            "SECC_a36922d76cd8bd93",
+            "SECC_ad73615741573271",
+            "SECC_b039cfe12df4c40b",
+            "SECC_b53a20b9f74b6193",
+            "SECC_b6d4e992ebde41d0",
+            "SECC_b7c6a505fb31e87d",
+            "SECC_c003a6c003af1006",
+            "SECC_cb2a6fd4e4abf92a",
+            "SECC_d05af03b0748090b",
+            "SECC_f6516b88d877b725",
+            "SECC_fb17132db8ad14ee"
+          ],
+          "appearing_families": [
+            "2L_Tran_g_W__BOX$F3$17225_mt_mb_mw"
+          ]
+        },
+        {
+          "sector_id": "SECC_b064435d0a9c7ac1",
+          "representative_integral": "CanonInt[\"2L_Tran_g_Z__BOX$F2$2380_mb_mz\", {1,1,0,1,1,0,0,1,1}]",
+          "family_id": "2L_Tran_g_Z__BOX$F2$2380_mb_mz",
+          "family_group": "2L_Tran_g_Z",
+          "n_props": 6,
+          "active_masses": [
+            "mb",
+            "mb",
+            "mb",
+            "mz",
+            "mb",
+            "0"
+          ],
+          "own_unique_mi_count": 2,
+          "covered_subsector_count": 23,
+          "covered_total_sectors": 24,
+          "covered_unique_mi_count": 61,
+          "subsector_ids": [
+            "SECC_00c2d7e8174652ee",
+            "SECC_016a1c72d9e1f05a",
+            "SECC_156f0fa61aadfd75",
+            "SECC_329179cbb574168c",
+            "SECC_37913dc3d9065525",
+            "SECC_37986f3669b2425d",
+            "SECC_42017efb2dbab203",
+            "SECC_44a5f9a02078b712",
+            "SECC_63c3932cb5c58dee",
+            "SECC_644f4d96d878b773",
+            "SECC_6f440f78c360c3fc",
+            "SECC_7d83e11138d1c084",
+            "SECC_882d4aa3bf5734bb",
+            "SECC_8baad910dd1a79b9",
+            "SECC_92767b572e866831",
+            "SECC_9b35be4b98bdfd56",
+            "SECC_9e8a95d72a9d0120",
+            "SECC_a19b4c05bf52ff55",
+            "SECC_b28ac6dbd852fc2d",
+            "SECC_bda211defaada83b",
+            "SECC_c0e8c0a4bc4039fd",
+            "SECC_d24a4869f233c2e0",
+            "SECC_e9c049b40d08174a"
+          ],
+          "appearing_families": [
+            "2L_Tran_g_Z__BOX$F2$2380_mb_mz"
+          ]
+        },
+        {
+          "sector_id": "SECC_769aad1ebbcf5c42",
+          "representative_integral": "CanonInt[\"2L_Tran_g_W__BOX$A3$230417_mt_mw_mb\", {1,0,1,0,0,1,0,1,1}]",
+          "family_id": "2L_Tran_g_W__BOX$A3$230417_mt_mw_mb",
+          "family_group": "2L_Tran_g_W",
+          "n_props": 5,
+          "active_masses": [
+            "mt",
+            "mt",
+            "mt",
+            "mw",
+            "mb"
+          ],
+          "own_unique_mi_count": 1,
+          "covered_subsector_count": 14,
+          "covered_total_sectors": 15,
+          "covered_unique_mi_count": 19,
+          "subsector_ids": [
+            "SECC_1b161d7353c73d24",
+            "SECC_22f797561bd70fd5",
+            "SECC_333d4117411bfb1d",
+            "SECC_60f3c61afd5b9484",
+            "SECC_667a5432b91032f8",
+            "SECC_8b60de823a47f52a",
+            "SECC_923e16b6eb47999c",
+            "SECC_a0cfd6d580a70468",
+            "SECC_a31f6cbe4509b067",
+            "SECC_b53a20b9f74b6193",
+            "SECC_c003a6c003af1006",
+            "SECC_c3f2f4ca91f199ea",
+            "SECC_d05af03b0748090b",
+            "SECC_f6516b88d877b725"
+          ],
+          "appearing_families": [
+            "2L_Tran_g_W__BOX$A3$230417_mt_mw_mb"
+          ]
+        },
+        {
+          "sector_id": "SECC_74df3bba5a6c6e51",
+          "representative_integral": "CanonInt[\"2L_Tran_g_W__BOX$A3$50233_mw_mb_mt\", {1,1,1,0,0,1,0,0,1}]",
+          "family_id": "2L_Tran_g_W__BOX$A3$50233_mw_mb_mt",
+          "family_group": "2L_Tran_g_W",
+          "n_props": 5,
+          "active_masses": [
+            "mw",
+            "mb",
+            "mt",
+            "mw",
+            "0"
+          ],
+          "own_unique_mi_count": 4,
+          "covered_subsector_count": 11,
+          "covered_total_sectors": 12,
+          "covered_unique_mi_count": 26,
+          "subsector_ids": [
+            "SECC_4953a3913107554a",
+            "SECC_76d6e3f1ded9e3d8",
+            "SECC_7978c5c42426f0fb",
+            "SECC_79de85a200f37f1a",
+            "SECC_a0cfd6d580a70468",
+            "SECC_b039cfe12df4c40b",
+            "SECC_b53a20b9f74b6193",
+            "SECC_d05af03b0748090b",
+            "SECC_f369c64f89917dd4",
+            "SECC_f6516b88d877b725",
+            "SECC_fbc8f366b47f726b"
+          ],
+          "appearing_families": [
+            "2L_Tran_g_W__BOX$A3$50233_mw_mb_mt",
+            "2L_Tran_g_W__BOX$C3$9273_mb_mw_mt"
+          ]
+        },
+        {
+          "sector_id": "SECC_fa34c1a50013fc43",
+          "representative_integral": "CanonInt[\"2L_Tran_g_W__BOX$A3$50233_mw_mb_mt\", {1,1,1,0,0,1,0,1,0}]",
+          "family_id": "2L_Tran_g_W__BOX$A3$50233_mw_mb_mt",
+          "family_group": "2L_Tran_g_W",
+          "n_props": 5,
+          "active_masses": [
+            "mw",
+            "mb",
+            "mt",
+            "mw",
+            "mt"
+          ],
+          "own_unique_mi_count": 1,
+          "covered_subsector_count": 16,
+          "covered_total_sectors": 17,
+          "covered_unique_mi_count": 24,
+          "subsector_ids": [
+            "SECC_22f797561bd70fd5",
+            "SECC_333d4117411bfb1d",
+            "SECC_4953a3913107554a",
+            "SECC_543a80ddfe5412f7",
+            "SECC_60f3c61afd5b9484",
+            "SECC_667a5432b91032f8",
+            "SECC_69e041dcff95cfdd",
+            "SECC_76d6e3f1ded9e3d8",
+            "SECC_7978c5c42426f0fb",
+            "SECC_923e16b6eb47999c",
+            "SECC_a0cfd6d580a70468",
+            "SECC_a8df21d1a4b2aca3",
+            "SECC_b53a20b9f74b6193",
+            "SECC_d05af03b0748090b",
+            "SECC_f6516b88d877b725",
+            "SECC_fbc8f366b47f726b"
+          ],
+          "appearing_families": [
+            "2L_Tran_g_W__BOX$A3$50233_mw_mb_mt"
+          ]
+        },
+        {
+          "sector_id": "SECC_92435a87d2499aaf",
+          "representative_integral": "CanonInt[\"2L_Tran_g_W__BOX$C2$1717_mb_mw\", {1,1,0,0,1,1,1,0,0}]",
+          "family_id": "2L_Tran_g_W__BOX$C2$1717_mb_mw",
+          "family_group": "2L_Tran_g_W",
+          "n_props": 5,
+          "active_masses": [
+            "mb",
+            "mw",
+            "0",
+            "mb",
+            "mw"
+          ],
+          "own_unique_mi_count": 1,
+          "covered_subsector_count": 5,
+          "covered_total_sectors": 6,
+          "covered_unique_mi_count": 6,
+          "subsector_ids": [
+            "SECC_3af7656596db2f57",
+            "SECC_4953a3913107554a",
+            "SECC_a0cfd6d580a70468",
+            "SECC_d196ef3479822b4d",
+            "SECC_de4cf2444f211957"
+          ],
+          "appearing_families": [
+            "2L_Tran_g_W__BOX$C2$1717_mb_mw"
+          ]
+        },
+        {
+          "sector_id": "SECC_d85356bde8d45267",
+          "representative_integral": "CanonInt[\"2L_Tran_g_W__BOX$C2$406_mb_mw\", {1,1,0,0,1,1,1,0,0}]",
+          "family_id": "2L_Tran_g_W__BOX$C2$406_mb_mw",
+          "family_group": "2L_Tran_g_W",
+          "n_props": 5,
+          "active_masses": [
+            "mb",
+            "0",
+            "mw",
+            "mb",
+            "0"
+          ],
+          "own_unique_mi_count": 1,
+          "covered_subsector_count": 5,
+          "covered_total_sectors": 6,
+          "covered_unique_mi_count": 6,
+          "subsector_ids": [
+            "SECC_3af7656596db2f57",
+            "SECC_7f834963fd14f3bb",
+            "SECC_a0cfd6d580a70468",
+            "SECC_bc0f772f3cf6a28f",
+            "SECC_cacf7c386a9d2673"
+          ],
+          "appearing_families": [
+            "2L_Tran_g_W__BOX$C2$406_mb_mw"
+          ]
+        },
+        {
+          "sector_id": "SECC_1513eb53e3812f1d",
+          "representative_integral": "CanonInt[\"2L_Tran_g_W__BOX$C2$5350_mt_mw\", {1,1,0,0,0,1,1,1,0}]",
+          "family_id": "2L_Tran_g_W__BOX$C2$5350_mt_mw",
+          "family_group": "2L_Tran_g_W",
+          "n_props": 5,
+          "active_masses": [
+            "mt",
+            "mt",
+            "mt",
+            "mt",
+            "mw"
+          ],
+          "own_unique_mi_count": 1,
+          "covered_subsector_count": 8,
+          "covered_total_sectors": 9,
+          "covered_unique_mi_count": 9,
+          "subsector_ids": [
+            "SECC_1b161d7353c73d24",
+            "SECC_2f881da0f0f47272",
+            "SECC_3282957473779647",
+            "SECC_333d4117411bfb1d",
+            "SECC_60f3c61afd5b9484",
+            "SECC_8b60de823a47f52a",
+            "SECC_b6d4e992ebde41d0",
+            "SECC_d05af03b0748090b"
+          ],
+          "appearing_families": [
+            "2L_Tran_g_W__BOX$C2$5350_mt_mw"
+          ]
+        },
+        {
+          "sector_id": "SECC_9c13117968c2acfd",
+          "representative_integral": "CanonInt[\"2L_Tran_g_W__BOX$C3$39972_mb_mt_mw\", {0,1,1,0,0,1,1,1,0}]",
+          "family_id": "2L_Tran_g_W__BOX$C3$39972_mb_mt_mw",
+          "family_group": "2L_Tran_g_W",
+          "n_props": 5,
+          "active_masses": [
+            "mb",
+            "mt",
+            "mw",
+            "mb",
+            "mt"
+          ],
+          "own_unique_mi_count": 3,
+          "covered_subsector_count": 16,
+          "covered_total_sectors": 17,
+          "covered_unique_mi_count": 27,
+          "subsector_ids": [
+            "SECC_16cfb525f2038f57",
+            "SECC_22f797561bd70fd5",
+            "SECC_333d4117411bfb1d",
+            "SECC_3af7656596db2f57",
+            "SECC_60aaed9ff4529848",
+            "SECC_60f3c61afd5b9484",
+            "SECC_667a5432b91032f8",
+            "SECC_69e041dcff95cfdd",
+            "SECC_721539aacd727877",
+            "SECC_76d6e3f1ded9e3d8",
+            "SECC_923e16b6eb47999c",
+            "SECC_a0cfd6d580a70468",
+            "SECC_aa854e7245426d12",
+            "SECC_b53a20b9f74b6193",
+            "SECC_d05af03b0748090b",
+            "SECC_f6516b88d877b725"
+          ],
+          "appearing_families": [
+            "2L_Tran_g_W__BOX$C3$39972_mb_mt_mw"
+          ]
+        },
+        {
+          "sector_id": "SECC_8fa283efb6c28f27",
+          "representative_integral": "CanonInt[\"2L_Tran_g_W__BOX$C3$9273_mb_mt_mw\", {1,1,1,0,0,1,1,0,0}]",
+          "family_id": "2L_Tran_g_W__BOX$C3$9273_mb_mt_mw",
+          "family_group": "2L_Tran_g_W",
+          "n_props": 5,
+          "active_masses": [
+            "mb",
+            "mt",
+            "mw",
+            "mb",
+            "mt"
+          ],
+          "own_unique_mi_count": 1,
+          "covered_subsector_count": 12,
+          "covered_total_sectors": 13,
+          "covered_unique_mi_count": 16,
+          "subsector_ids": [
+            "SECC_3af7656596db2f57",
+            "SECC_60aaed9ff4529848",
+            "SECC_76d6e3f1ded9e3d8",
+            "SECC_8c97a6fd0d2cd579",
+            "SECC_a0cfd6d580a70468",
+            "SECC_aa854e7245426d12",
+            "SECC_b53a20b9f74b6193",
+            "SECC_b6d4e992ebde41d0",
+            "SECC_c003a6c003af1006",
+            "SECC_d05af03b0748090b",
+            "SECC_f2f42262f979a07f",
+            "SECC_f6516b88d877b725"
+          ],
+          "appearing_families": [
+            "2L_Tran_g_W__BOX$C3$9273_mb_mt_mw"
+          ]
+        },
+        {
+          "sector_id": "SECC_aa3628db3a230f86",
+          "representative_integral": "CanonInt[\"2L_Tran_g_W__BOX$C3$9273_mb_mw_mt\", {1,1,1,0,0,1,1,0,0}]",
+          "family_id": "2L_Tran_g_W__BOX$C3$9273_mb_mw_mt",
+          "family_group": "2L_Tran_g_W",
+          "n_props": 5,
+          "active_masses": [
+            "mb",
+            "mw",
+            "mt",
+            "mb",
+            "mw"
+          ],
+          "own_unique_mi_count": 1,
+          "covered_subsector_count": 12,
+          "covered_total_sectors": 13,
+          "covered_unique_mi_count": 16,
+          "subsector_ids": [
+            "SECC_3af7656596db2f57",
+            "SECC_4953a3913107554a",
+            "SECC_60aaed9ff4529848",
+            "SECC_76d6e3f1ded9e3d8",
+            "SECC_7978c5c42426f0fb",
+            "SECC_a0cfd6d580a70468",
+            "SECC_aa854e7245426d12",
+            "SECC_b53a20b9f74b6193",
+            "SECC_d05af03b0748090b",
+            "SECC_de4cf2444f211957",
+            "SECC_f6516b88d877b725",
+            "SECC_fbc8f366b47f726b"
+          ],
+          "appearing_families": [
+            "2L_Tran_g_W__BOX$C3$9273_mb_mw_mt"
+          ]
+        },
+        {
+          "sector_id": "SECC_eb44c6b6f11287e1",
+          "representative_integral": "CanonInt[\"2L_Tran_g_Z__BOX$A2$11188_mb_mz\", {1,0,1,0,0,1,0,1,1}]",
+          "family_id": "2L_Tran_g_Z__BOX$A2$11188_mb_mz",
+          "family_group": "2L_Tran_g_Z",
+          "n_props": 5,
+          "active_masses": [
+            "mb",
+            "mb",
+            "mb",
+            "mz",
+            "mb"
+          ],
+          "own_unique_mi_count": 1,
+          "covered_subsector_count": 9,
+          "covered_total_sectors": 10,
+          "covered_unique_mi_count": 11,
+          "subsector_ids": [
+            "SECC_156f0fa61aadfd75",
+            "SECC_329179cbb574168c",
+            "SECC_37986f3669b2425d",
+            "SECC_6ec8db68db54adb6",
+            "SECC_6f440f78c360c3fc",
+            "SECC_882d4aa3bf5734bb",
+            "SECC_9e8a95d72a9d0120",
+            "SECC_d24a4869f233c2e0",
+            "SECC_e9c049b40d08174a"
+          ],
+          "appearing_families": [
+            "2L_Tran_g_Z__BOX$A2$11188_mb_mz"
+          ]
+        },
+        {
+          "sector_id": "SECC_643d928309c16ff9",
+          "representative_integral": "CanonInt[\"2L_Tran_g_Z__BOX$A3$35881_mh_mb_mz\", {1,1,1,0,0,1,0,0,1}]",
+          "family_id": "2L_Tran_g_Z__BOX$A3$35881_mh_mb_mz",
+          "family_group": "2L_Tran_g_Z",
+          "n_props": 5,
+          "active_masses": [
+            "mh",
+            "mb",
+            "mb",
+            "mz",
+            "0"
+          ],
+          "own_unique_mi_count": 4,
+          "covered_subsector_count": 11,
+          "covered_total_sectors": 12,
+          "covered_unique_mi_count": 29,
+          "subsector_ids": [
+            "SECC_08b619060f0ab10b",
+            "SECC_37913dc3d9065525",
+            "SECC_63c3932cb5c58dee",
+            "SECC_92767b572e866831",
+            "SECC_9c08960a2a35ab91",
+            "SECC_9e8a95d72a9d0120",
+            "SECC_d10d2e7515e169a0",
+            "SECC_d7069bbdbeb174fa",
+            "SECC_dd455c98841634a7",
+            "SECC_e9c049b40d08174a",
+            "SECC_fd95238dba5003e3"
+          ],
+          "appearing_families": [
+            "2L_Tran_g_Z__BOX$A3$35881_mh_mb_mz",
+            "2L_Tran_g_Z__BOX$C3$11305_mh_mb_mz"
+          ]
+        },
+        {
+          "sector_id": "SECC_38202f9e38fb58b9",
+          "representative_integral": "CanonInt[\"2L_Tran_g_Z__BOX$A3$35881_mh_mb_mz\", {1,1,1,0,0,1,0,1,0}]",
+          "family_id": "2L_Tran_g_Z__BOX$A3$35881_mh_mb_mz",
+          "family_group": "2L_Tran_g_Z",
+          "n_props": 5,
+          "active_masses": [
+            "mh",
+            "mb",
+            "mb",
+            "mz",
+            "mb"
+          ],
+          "own_unique_mi_count": 1,
+          "covered_subsector_count": 13,
+          "covered_total_sectors": 14,
+          "covered_unique_mi_count": 19,
+          "subsector_ids": [
+            "SECC_032b9bf8f642f3bd",
+            "SECC_156f0fa61aadfd75",
+            "SECC_37986f3669b2425d",
+            "SECC_444b4e03570d83fb",
+            "SECC_644f4d96d878b773",
+            "SECC_92767b572e866831",
+            "SECC_9e8a95d72a9d0120",
+            "SECC_c458121ee5e4eb6c",
+            "SECC_d10d2e7515e169a0",
+            "SECC_d7069bbdbeb174fa",
+            "SECC_dd455c98841634a7",
+            "SECC_e9c049b40d08174a",
+            "SECC_fd95238dba5003e3"
+          ],
+          "appearing_families": [
+            "2L_Tran_g_Z__BOX$A3$35881_mh_mb_mz"
+          ]
+        },
+        {
+          "sector_id": "SECC_c8a5fe6fd60ae966",
+          "representative_integral": "CanonInt[\"2L_Tran_g_Z__BOX$A3$35881_mz_mb_mh\", {1,1,1,0,0,1,0,0,1}]",
+          "family_id": "2L_Tran_g_Z__BOX$A3$35881_mz_mb_mh",
+          "family_group": "2L_Tran_g_Z",
+          "n_props": 5,
+          "active_masses": [
+            "mz",
+            "mb",
+            "mb",
+            "mh",
+            "0"
+          ],
+          "own_unique_mi_count": 5,
+          "covered_subsector_count": 11,
+          "covered_total_sectors": 12,
+          "covered_unique_mi_count": 30,
+          "subsector_ids": [
+            "SECC_08b619060f0ab10b",
+            "SECC_3d212c2404a26899",
+            "SECC_48c43daad0121f94",
+            "SECC_63c3932cb5c58dee",
+            "SECC_7919dcd9b8379c16",
+            "SECC_882d4aa3bf5734bb",
+            "SECC_9c08960a2a35ab91",
+            "SECC_9e8a95d72a9d0120",
+            "SECC_dd455c98841634a7",
+            "SECC_e9c049b40d08174a",
+            "SECC_fd95238dba5003e3"
+          ],
+          "appearing_families": [
+            "2L_Tran_g_Z__BOX$A3$35881_mz_mb_mh",
+            "2L_Tran_g_Z__BOX$C3$11305_mh_mb_mz"
+          ]
+        },
+        {
+          "sector_id": "SECC_b6b05e4701b5d918",
+          "representative_integral": "CanonInt[\"2L_Tran_g_Z__BOX$A3$35881_mz_mb_mh\", {1,1,1,0,0,1,0,1,0}]",
+          "family_id": "2L_Tran_g_Z__BOX$A3$35881_mz_mb_mh",
+          "family_group": "2L_Tran_g_Z",
+          "n_props": 5,
+          "active_masses": [
+            "mz",
+            "mb",
+            "mb",
+            "mh",
+            "mb"
+          ],
+          "own_unique_mi_count": 1,
+          "covered_subsector_count": 13,
+          "covered_total_sectors": 14,
+          "covered_unique_mi_count": 18,
+          "subsector_ids": [
+            "SECC_032b9bf8f642f3bd",
+            "SECC_156f0fa61aadfd75",
+            "SECC_37986f3669b2425d",
+            "SECC_3d212c2404a26899",
+            "SECC_7919dcd9b8379c16",
+            "SECC_882d4aa3bf5734bb",
+            "SECC_9e8a95d72a9d0120",
+            "SECC_c458121ee5e4eb6c",
+            "SECC_d24a4869f233c2e0",
+            "SECC_d9b98b05cb896dbd",
+            "SECC_dd455c98841634a7",
+            "SECC_e9c049b40d08174a",
+            "SECC_fd95238dba5003e3"
+          ],
+          "appearing_families": [
+            "2L_Tran_g_Z__BOX$A3$35881_mz_mb_mh"
+          ]
+        },
+        {
+          "sector_id": "SECC_8b0e2c8b68cb25c4",
+          "representative_integral": "CanonInt[\"2L_Tran_g_Z__BOX$C2$406_mb_mz\", {1,1,0,0,1,1,1,0,0}]",
+          "family_id": "2L_Tran_g_Z__BOX$C2$406_mb_mz",
+          "family_group": "2L_Tran_g_Z",
+          "n_props": 5,
+          "active_masses": [
+            "mb",
+            "0",
+            "mz",
+            "mb",
+            "0"
+          ],
+          "own_unique_mi_count": 1,
+          "covered_subsector_count": 5,
+          "covered_total_sectors": 6,
+          "covered_unique_mi_count": 6,
+          "subsector_ids": [
+            "SECC_016a1c72d9e1f05a",
+            "SECC_7f834963fd14f3bb",
+            "SECC_8094c388a2c487f0",
+            "SECC_9e8a95d72a9d0120",
+            "SECC_bc0f772f3cf6a28f"
+          ],
+          "appearing_families": [
+            "2L_Tran_g_Z__BOX$C2$406_mb_mz"
+          ]
+        },
+        {
+          "sector_id": "SECC_bed824a25ea0fb1e",
+          "representative_integral": "CanonInt[\"2L_Tran_g_Z__BOX$C2$5350_mb_mz\", {1,1,0,0,0,1,1,1,0}]",
+          "family_id": "2L_Tran_g_Z__BOX$C2$5350_mb_mz",
+          "family_group": "2L_Tran_g_Z",
+          "n_props": 5,
+          "active_masses": [
+            "mb",
+            "mb",
+            "mb",
+            "mb",
+            "mz"
+          ],
+          "own_unique_mi_count": 1,
+          "covered_subsector_count": 8,
+          "covered_total_sectors": 9,
+          "covered_unique_mi_count": 9,
+          "subsector_ids": [
+            "SECC_016a1c72d9e1f05a",
+            "SECC_37986f3669b2425d",
+            "SECC_6ec8db68db54adb6",
+            "SECC_6f440f78c360c3fc",
+            "SECC_9e8a95d72a9d0120",
+            "SECC_c0e8c0a4bc4039fd",
+            "SECC_e91dcdf4da9f8d16",
+            "SECC_e9c049b40d08174a"
+          ],
+          "appearing_families": [
+            "2L_Tran_g_Z__BOX$C2$5350_mb_mz"
+          ]
+        },
+        {
+          "sector_id": "SECC_4fe33a2c8ebc5b68",
+          "representative_integral": "CanonInt[\"2L_Tran_g_Z__BOX$C2$994_mb_mz\", {1,1,1,0,0,1,1,0,0}]",
+          "family_id": "2L_Tran_g_Z__BOX$C2$994_mb_mz",
+          "family_group": "2L_Tran_g_Z",
+          "n_props": 5,
+          "active_masses": [
+            "mb",
+            "mb",
+            "mz",
+            "mb",
+            "mb"
+          ],
+          "own_unique_mi_count": 1,
+          "covered_subsector_count": 8,
+          "covered_total_sectors": 9,
+          "covered_unique_mi_count": 11,
+          "subsector_ids": [
+            "SECC_016a1c72d9e1f05a",
+            "SECC_44a5f9a02078b712",
+            "SECC_6f440f78c360c3fc",
+            "SECC_882d4aa3bf5734bb",
+            "SECC_92767b572e866831",
+            "SECC_9e8a95d72a9d0120",
+            "SECC_e91dcdf4da9f8d16",
+            "SECC_e9c049b40d08174a"
+          ],
+          "appearing_families": [
+            "2L_Tran_g_Z__BOX$C2$994_mb_mz"
+          ]
+        },
+        {
+          "sector_id": "SECC_16a5704cfa7403a2",
+          "representative_integral": "CanonInt[\"2L_Tran_g_Z__BOX$C3$11305_mh_mb_mz\", {1,1,1,0,0,1,1,0,0}]",
+          "family_id": "2L_Tran_g_Z__BOX$C3$11305_mh_mb_mz",
+          "family_group": "2L_Tran_g_Z",
+          "n_props": 5,
+          "active_masses": [
+            "mh",
+            "mb",
+            "mb",
+            "mz",
+            "mb"
+          ],
+          "own_unique_mi_count": 1,
+          "covered_subsector_count": 16,
+          "covered_total_sectors": 17,
+          "covered_unique_mi_count": 21,
+          "subsector_ids": [
+            "SECC_016a1c72d9e1f05a",
+            "SECC_3d212c2404a26899",
+            "SECC_44a5f9a02078b712",
+            "SECC_6f440f78c360c3fc",
+            "SECC_7919dcd9b8379c16",
+            "SECC_882d4aa3bf5734bb",
+            "SECC_92767b572e866831",
+            "SECC_99454ec0e39ea0dc",
+            "SECC_9e8a95d72a9d0120",
+            "SECC_c7f0bcd447d64b68",
+            "SECC_d10d2e7515e169a0",
+            "SECC_d7069bbdbeb174fa",
+            "SECC_dd455c98841634a7",
+            "SECC_df0ed8ddd5b600d3",
+            "SECC_e9c049b40d08174a",
+            "SECC_fd95238dba5003e3"
+          ],
+          "appearing_families": [
+            "2L_Tran_g_Z__BOX$C3$11305_mh_mb_mz"
+          ]
+        }
+      ]
+    },
+    "s_6561_t_minus_956::804766a8bc3f0bbc": {
+      "family_count": 58,
+      "reduction_funnel": {
+        "0_raw_all_dims": 4338,
+        "0_raw_by_dim": {
+          "D4": 1712,
+          "D6": 1712,
+          "D8": 914
+        },
+        "1_base_dim_only": {
+          "count": 1712,
+          "reduction_vs_raw_pct": 60.53
+        },
+        "2_exact_pak_uf": {
+          "count": 522,
+          "duplicates_removed": 1190,
+          "reduction_vs_base_pct": 69.51,
+          "reduction_vs_raw_pct": 87.97
+        },
+        "3_unified_dot_basis": {
+          "count": 476,
+          "extra_ibp_dot_redundancy_removed": 46,
+          "reduction_vs_raw_pct": 89.03
+        },
+        "4_crossing_symmetry": {
+          "count_without_unified_dots": 456,
+          "count_with_unified_dots": 412,
+          "reduction_vs_raw_pct": 90.5
+        }
+      },
+      "verification_counters": {
+        "total_member_mappings": 1712,
+        "uf_permutation_verified_count": 1712,
+        "all_uf_permutations_verified": true,
+        "affine_loop_momentum_maps_found": 1437
+      },
+      "dag_exact_top_sector_count": 40,
+      "dag_crossed_top_sector_count": 34,
+      "dag_exact_coverage_100pct": true,
+      "dag_crossed_coverage_100pct": true,
+      "top_sectors_crossed": [
+        {
+          "sector_id": "SECC_0ffe6e76e5d77179",
+          "representative_integral": "CanonInt[\"AAg_ZAg__BOX$C1$37_mb\", {1,1,1,0,1,1,1,1,0}]",
+          "family_id": "AAg_ZAg__BOX$C1$37_mb",
+          "family_group": "AAg_ZAg",
+          "n_props": 7,
+          "active_masses": [
+            "mb",
+            "0",
+            "mb",
+            "0",
+            "mb",
+            "0",
+            "0"
+          ],
+          "own_unique_mi_count": 3,
+          "covered_subsector_count": 17,
+          "covered_total_sectors": 18,
+          "covered_unique_mi_count": 35,
+          "subsector_ids": [
+            "SECC_01f1767d9cb39064",
+            "SECC_229921fbaa759f87",
+            "SECC_42017efb2dbab203",
+            "SECC_4953927c21379044",
+            "SECC_6f440f78c360c3fc",
+            "SECC_7b631a2253bdbf3a",
+            "SECC_7f834963fd14f3bb",
+            "SECC_9e0ebbc10c0bcdf8",
+            "SECC_9e8ce94c7569ee92",
+            "SECC_a147033cffc95e1d",
+            "SECC_bc0f772f3cf6a28f",
+            "SECC_cc4cf6f2bcfe6f76",
+            "SECC_d39352af8da50be1",
+            "SECC_d5aa38184c339676",
+            "SECC_d70546770f225bac",
+            "SECC_e9c049b40d08174a",
+            "SECC_eefdd0f8c18898fc"
+          ],
+          "appearing_families": [
+            "AAg_ZAg__BOX$C1$37_mb",
+            "AAg_ZAg__BOX$D1$37_mb"
+          ]
+        },
+        {
+          "sector_id": "SECC_3af91e8f1dae17d7",
+          "representative_integral": "CanonInt[\"AAg_ZAg__BOX$C2$1227_mb_mz\", {1,1,1,1,0,1,1,0,1}]",
+          "family_id": "AAg_ZAg__BOX$C2$1227_mb_mz",
+          "family_group": "AAg_ZAg",
+          "n_props": 7,
+          "active_masses": [
+            "0",
+            "mb",
+            "mb",
+            "0",
+            "mz",
+            "mb",
+            "0"
+          ],
+          "own_unique_mi_count": 3,
+          "covered_subsector_count": 33,
+          "covered_total_sectors": 34,
+          "covered_unique_mi_count": 84,
+          "subsector_ids": [
+            "SECC_016a1c72d9e1f05a",
+            "SECC_01f1767d9cb39064",
+            "SECC_1db5deb23fa6d97c",
+            "SECC_229921fbaa759f87",
+            "SECC_37913dc3d9065525",
+            "SECC_42017efb2dbab203",
+            "SECC_42eb2d1e3746ff78",
+            "SECC_44a5f9a02078b712",
+            "SECC_4953927c21379044",
+            "SECC_4b84a829718ce731",
+            "SECC_4e4c080bc5bb7218",
+            "SECC_57c0c73dbbb64d4d",
+            "SECC_63c3932cb5c58dee",
+            "SECC_6504446281192fef",
+            "SECC_6b124d1e33a059e9",
+            "SECC_6f440f78c360c3fc",
+            "SECC_7509d9007a7dbfa5",
+            "SECC_7b91d600274d4a3f",
+            "SECC_882d4aa3bf5734bb",
+            "SECC_8a041f1e80fca538",
+            "SECC_92767b572e866831",
+            "SECC_9e8a95d72a9d0120",
+            "SECC_a147033cffc95e1d",
+            "SECC_c290710636a65703",
+            "SECC_c3b33db728d12b5f",
+            "SECC_c9e0476840401f71",
+            "SECC_cc4cf6f2bcfe6f76",
+            "SECC_cff54e051a027063",
+            "SECC_d5aa38184c339676",
+            "SECC_e75e86e07e999b63",
+            "SECC_e9c049b40d08174a",
+            "SECC_ea83f2a9367fd43d",
+            "SECC_eefdd0f8c18898fc"
+          ],
+          "appearing_families": [
+            "AAg_ZAg__BOX$C2$1227_mb_mz",
+            "AAg_ZAg__BOX$D2$1227_mb_mz"
+          ]
+        },
+        {
+          "sector_id": "SECC_98a966086f04d7de",
+          "representative_integral": "CanonInt[\"WWg__BOX$C3$9273_mb_mw_mt\", {1,1,1,0,1,1,1,1,0}]",
+          "family_id": "WWg__BOX$C3$9273_mb_mw_mt",
+          "family_group": "WWg",
+          "n_props": 7,
+          "active_masses": [
+            "mb",
+            "mw",
+            "mt",
+            "0",
+            "mb",
+            "mw",
+            "0"
+          ],
+          "own_unique_mi_count": 4,
+          "covered_subsector_count": 35,
+          "covered_total_sectors": 36,
+          "covered_unique_mi_count": 77,
+          "subsector_ids": [
+            "SECC_3607441445bb43dd",
+            "SECC_3af7656596db2f57",
+            "SECC_4953a3913107554a",
+            "SECC_5b465a5c02139d39",
+            "SECC_60aaed9ff4529848",
+            "SECC_64b31d1ecc20d0d5",
+            "SECC_6d881af6fcc7ebca",
+            "SECC_6fb542adb140c422",
+            "SECC_74df3bba5a6c6e51",
+            "SECC_76d6e3f1ded9e3d8",
+            "SECC_7978c5c42426f0fb",
+            "SECC_79de85a200f37f1a",
+            "SECC_79ed346920fcef8e",
+            "SECC_7e4a398bfa70c64a",
+            "SECC_80a5d208647cb906",
+            "SECC_89d038296b7b7452",
+            "SECC_92435a87d2499aaf",
+            "SECC_a0cfd6d580a70468",
+            "SECC_a345fe1af056fae1",
+            "SECC_aa3628db3a230f86",
+            "SECC_aa854e7245426d12",
+            "SECC_b039cfe12df4c40b",
+            "SECC_b53a20b9f74b6193",
+            "SECC_cad98e05a1e6627f",
+            "SECC_cb3716084b4d411f",
+            "SECC_d05af03b0748090b",
+            "SECC_d196ef3479822b4d",
+            "SECC_dda0068090bfe2ab",
+            "SECC_de4cf2444f211957",
+            "SECC_e103d4e8e24d5692",
+            "SECC_e644cd84d7f1eab4",
+            "SECC_f01c5a960d2bdd8d",
+            "SECC_f369c64f89917dd4",
+            "SECC_f6516b88d877b725",
+            "SECC_fbc8f366b47f726b"
+          ],
+          "appearing_families": [
+            "WWg__BOX$C3$9273_mb_mw_mt"
+          ]
+        },
+        {
+          "sector_id": "SECC_45c932c58d1aec3f",
+          "representative_integral": "CanonInt[\"ZZg__BOX$C2$1717_mb_mz\", {1,1,1,0,1,1,1,1,0}]",
+          "family_id": "ZZg__BOX$C2$1717_mb_mz",
+          "family_group": "ZZg",
+          "n_props": 7,
+          "active_masses": [
+            "mb",
+            "mz",
+            "mb",
+            "0",
+            "mb",
+            "mz",
+            "0"
+          ],
+          "own_unique_mi_count": 4,
+          "covered_subsector_count": 31,
+          "covered_total_sectors": 32,
+          "covered_unique_mi_count": 78,
+          "subsector_ids": [
+            "SECC_016a1c72d9e1f05a",
+            "SECC_1a285d4062f060c7",
+            "SECC_2412b6a7e537b686",
+            "SECC_2b2e1f2f590c9245",
+            "SECC_37913dc3d9065525",
+            "SECC_42eb2d1e3746ff78",
+            "SECC_44a5f9a02078b712",
+            "SECC_47acc3bfde1ae485",
+            "SECC_4953927c21379044",
+            "SECC_4b84a829718ce731",
+            "SECC_503cc5ac6a6713d2",
+            "SECC_63c3932cb5c58dee",
+            "SECC_6f440f78c360c3fc",
+            "SECC_882d4aa3bf5734bb",
+            "SECC_92767b572e866831",
+            "SECC_984bfbd628db61e0",
+            "SECC_9b82db0b4258bc6a",
+            "SECC_9e8a95d72a9d0120",
+            "SECC_a147033cffc95e1d",
+            "SECC_a314ca829f2a70b1",
+            "SECC_a40800f565974f29",
+            "SECC_b98ca63ddec3114a",
+            "SECC_c290710636a65703",
+            "SECC_c3b33db728d12b5f",
+            "SECC_c9e0476840401f71",
+            "SECC_cc4cf6f2bcfe6f76",
+            "SECC_e75e86e07e999b63",
+            "SECC_e9c049b40d08174a",
+            "SECC_e9dac57365f7183d",
+            "SECC_eefdd0f8c18898fc",
+            "SECC_fb0fe00fc05ca925"
+          ],
+          "appearing_families": [
+            "ZZg__BOX$C2$1717_mb_mz",
+            "ZZg__BOX$D2$1717_mb_mz"
+          ]
+        },
+        {
+          "sector_id": "SECC_e704acf5a91e8c53",
+          "representative_integral": "CanonInt[\"AAg_ZAg__BOX$A2$4399_mz_mb\", {1,1,1,1,0,1,0,1,0}]",
+          "family_id": "AAg_ZAg__BOX$A2$4399_mz_mb",
+          "family_group": "AAg_ZAg",
+          "n_props": 6,
+          "active_masses": [
+            "mz",
+            "mb",
+            "mb",
+            "0",
+            "0",
+            "mb"
+          ],
+          "own_unique_mi_count": 1,
+          "covered_subsector_count": 18,
+          "covered_total_sectors": 19,
+          "covered_unique_mi_count": 24,
+          "subsector_ids": [
+            "SECC_00c2d7e8174652ee",
+            "SECC_156f0fa61aadfd75",
+            "SECC_1c45a4d888d7f5d1",
+            "SECC_24220cc28dbf097e",
+            "SECC_37986f3669b2425d",
+            "SECC_42017efb2dbab203",
+            "SECC_53f7393a701e0e23",
+            "SECC_882d4aa3bf5734bb",
+            "SECC_8a041f1e80fca538",
+            "SECC_9e8a95d72a9d0120",
+            "SECC_b59ca04923fa1ef4",
+            "SECC_d18bd319613f880e",
+            "SECC_d24a4869f233c2e0",
+            "SECC_d48750bf960cda54",
+            "SECC_d96394a24e828d34",
+            "SECC_e9c049b40d08174a",
+            "SECC_ea83f2a9367fd43d",
+            "SECC_efde888a9bb2594b"
+          ],
+          "appearing_families": [
+            "AAg_ZAg__BOX$A2$4399_mz_mb",
+            "AAg_ZAg__BOX$D2$3411_mb_mz"
+          ]
+        },
+        {
+          "sector_id": "SECC_8ce4de8cbb460fcd",
+          "representative_integral": "CanonInt[\"WWg__BOX$A3$50233_mw_mb_mt\", {1,1,1,1,0,1,0,1,0}]",
+          "family_id": "WWg__BOX$A3$50233_mw_mb_mt",
+          "family_group": "WWg",
+          "n_props": 6,
+          "active_masses": [
+            "mw",
+            "mb",
+            "mt",
+            "0",
+            "mw",
+            "mt"
+          ],
+          "own_unique_mi_count": 1,
+          "covered_subsector_count": 31,
+          "covered_total_sectors": 32,
+          "covered_unique_mi_count": 46,
+          "subsector_ids": [
+            "SECC_1c5c2142a15ae8ea",
+            "SECC_22f797561bd70fd5",
+            "SECC_333d4117411bfb1d",
+            "SECC_3cc0c5578ac259cd",
+            "SECC_4953a3913107554a",
+            "SECC_4aafb5c9b36512c2",
+            "SECC_543a80ddfe5412f7",
+            "SECC_5b465a5c02139d39",
+            "SECC_5f7c6870a9aba05e",
+            "SECC_60f3c61afd5b9484",
+            "SECC_65ed421c408abc73",
+            "SECC_667a5432b91032f8",
+            "SECC_69e041dcff95cfdd",
+            "SECC_6c598db06019f7bb",
+            "SECC_76d6e3f1ded9e3d8",
+            "SECC_78a7e4c18672bf03",
+            "SECC_7978c5c42426f0fb",
+            "SECC_7a77b522940a6d22",
+            "SECC_80a5d208647cb906",
+            "SECC_923e16b6eb47999c",
+            "SECC_a0cfd6d580a70468",
+            "SECC_a8df21d1a4b2aca3",
+            "SECC_b53a20b9f74b6193",
+            "SECC_ccb15d9df949c66c",
+            "SECC_d05af03b0748090b",
+            "SECC_d196ef3479822b4d",
+            "SECC_dda0068090bfe2ab",
+            "SECC_e103d4e8e24d5692",
+            "SECC_f6516b88d877b725",
+            "SECC_fa34c1a50013fc43",
+            "SECC_fbc8f366b47f726b"
+          ],
+          "appearing_families": [
+            "WWg__BOX$A3$50233_mw_mb_mt"
+          ]
+        },
+        {
+          "sector_id": "SECC_33906fe1f75f1077",
+          "representative_integral": "CanonInt[\"ZZg__BOX$A2$4642_mz_mb\", {1,1,1,1,0,1,0,1,0}]",
+          "family_id": "ZZg__BOX$A2$4642_mz_mb",
+          "family_group": "ZZg",
+          "n_props": 6,
+          "active_masses": [
+            "mz",
+            "mb",
+            "mb",
+            "0",
+            "mz",
+            "mb"
+          ],
+          "own_unique_mi_count": 1,
+          "covered_subsector_count": 21,
+          "covered_total_sectors": 22,
+          "covered_unique_mi_count": 31,
+          "subsector_ids": [
+            "SECC_156f0fa61aadfd75",
+            "SECC_1c45a4d888d7f5d1",
+            "SECC_2412b6a7e537b686",
+            "SECC_24220cc28dbf097e",
+            "SECC_37986f3669b2425d",
+            "SECC_644f4d96d878b773",
+            "SECC_659244e7bf71a98b",
+            "SECC_6d8657899e9751bd",
+            "SECC_882d4aa3bf5734bb",
+            "SECC_92767b572e866831",
+            "SECC_984bfbd628db61e0",
+            "SECC_9e8a95d72a9d0120",
+            "SECC_a314ca829f2a70b1",
+            "SECC_a40800f565974f29",
+            "SECC_c290710636a65703",
+            "SECC_c99e52e79b609fa1",
+            "SECC_d18bd319613f880e",
+            "SECC_d24a4869f233c2e0",
+            "SECC_d96394a24e828d34",
+            "SECC_e9c049b40d08174a",
+            "SECC_ee38cda88d4b0592"
+          ],
+          "appearing_families": [
+            "ZZg__BOX$A2$4642_mz_mb",
+            "ZZg__BOX$D2$6094_mz_mb"
+          ]
+        },
+        {
+          "sector_id": "SECC_6f19567053af78e7",
+          "representative_integral": "CanonInt[\"bbgV_S__BOX$F1$139_mb\", {1,1,0,1,1,0,0,1,1}]",
+          "family_id": "bbgV_S__BOX$F1$139_mb",
+          "family_group": "bbgV_S",
+          "n_props": 6,
+          "active_masses": [
+            "mb",
+            "mb",
+            "mb",
+            "0",
+            "mb",
+            "0"
+          ],
+          "own_unique_mi_count": 2,
+          "covered_subsector_count": 10,
+          "covered_total_sectors": 11,
+          "covered_unique_mi_count": 17,
+          "subsector_ids": [
+            "SECC_00c2d7e8174652ee",
+            "SECC_156f0fa61aadfd75",
+            "SECC_229921fbaa759f87",
+            "SECC_329179cbb574168c",
+            "SECC_42017efb2dbab203",
+            "SECC_6f440f78c360c3fc",
+            "SECC_c41875cad05e2388",
+            "SECC_c817bc3a5ed58c22",
+            "SECC_d5aa38184c339676",
+            "SECC_e9c049b40d08174a"
+          ],
+          "appearing_families": [
+            "bbgV_S__BOX$F1$139_mb"
+          ]
+        },
+        {
+          "sector_id": "SECC_6d080c37aa8bd29b",
+          "representative_integral": "CanonInt[\"bbgV_S__BOX$F2$2380_mb_mh\", {1,1,0,1,1,0,0,1,1}]",
+          "family_id": "bbgV_S__BOX$F2$2380_mb_mh",
+          "family_group": "bbgV_S",
+          "n_props": 6,
+          "active_masses": [
+            "mb",
+            "mb",
+            "mb",
+            "mh",
+            "mb",
+            "0"
+          ],
+          "own_unique_mi_count": 2,
+          "covered_subsector_count": 23,
+          "covered_total_sectors": 24,
+          "covered_unique_mi_count": 61,
+          "subsector_ids": [
+            "SECC_00c2d7e8174652ee",
+            "SECC_032b9bf8f642f3bd",
+            "SECC_156f0fa61aadfd75",
+            "SECC_243f7f928cb06c67",
+            "SECC_257e1e834acceff7",
+            "SECC_329179cbb574168c",
+            "SECC_3d212c2404a26899",
+            "SECC_42017efb2dbab203",
+            "SECC_444b4e03570d83fb",
+            "SECC_48c43daad0121f94",
+            "SECC_6f440f78c360c3fc",
+            "SECC_747db94c892612f3",
+            "SECC_99454ec0e39ea0dc",
+            "SECC_9c08960a2a35ab91",
+            "SECC_b308347acf12ab37",
+            "SECC_bdeaec558fbfcdf8",
+            "SECC_d10d2e7515e169a0",
+            "SECC_d5808fa48b9c5821",
+            "SECC_d9b98b05cb896dbd",
+            "SECC_dd455c98841634a7",
+            "SECC_df0ed8ddd5b600d3",
+            "SECC_e9c049b40d08174a",
+            "SECC_ea7c610f0a8c74c3"
+          ],
+          "appearing_families": [
+            "bbgV_S__BOX$F2$2380_mb_mh"
+          ]
+        },
+        {
+          "sector_id": "SECC_b064435d0a9c7ac1",
+          "representative_integral": "CanonInt[\"bbgV_S__BOX$F2$2380_mb_mz\", {1,1,0,1,1,0,0,1,1}]",
+          "family_id": "bbgV_S__BOX$F2$2380_mb_mz",
+          "family_group": "bbgV_S",
+          "n_props": 6,
+          "active_masses": [
+            "mb",
+            "mb",
+            "mb",
+            "mz",
+            "mb",
+            "0"
+          ],
+          "own_unique_mi_count": 2,
+          "covered_subsector_count": 23,
+          "covered_total_sectors": 24,
+          "covered_unique_mi_count": 61,
+          "subsector_ids": [
+            "SECC_00c2d7e8174652ee",
+            "SECC_016a1c72d9e1f05a",
+            "SECC_156f0fa61aadfd75",
+            "SECC_329179cbb574168c",
+            "SECC_37913dc3d9065525",
+            "SECC_37986f3669b2425d",
+            "SECC_42017efb2dbab203",
+            "SECC_44a5f9a02078b712",
+            "SECC_63c3932cb5c58dee",
+            "SECC_644f4d96d878b773",
+            "SECC_6f440f78c360c3fc",
+            "SECC_7d83e11138d1c084",
+            "SECC_882d4aa3bf5734bb",
+            "SECC_8baad910dd1a79b9",
+            "SECC_92767b572e866831",
+            "SECC_9b35be4b98bdfd56",
+            "SECC_9e8a95d72a9d0120",
+            "SECC_a19b4c05bf52ff55",
+            "SECC_b28ac6dbd852fc2d",
+            "SECC_bda211defaada83b",
+            "SECC_c0e8c0a4bc4039fd",
+            "SECC_d24a4869f233c2e0",
+            "SECC_e9c049b40d08174a"
+          ],
+          "appearing_families": [
+            "bbgV_S__BOX$F2$2380_mb_mz"
+          ]
+        },
+        {
+          "sector_id": "SECC_29ef0fcb868f556d",
+          "representative_integral": "CanonInt[\"bbgV_S__BOX$F3$17225_mt_mb_mw\", {1,1,0,1,1,0,0,1,1}]",
+          "family_id": "bbgV_S__BOX$F3$17225_mt_mb_mw",
+          "family_group": "bbgV_S",
+          "n_props": 6,
+          "active_masses": [
+            "mt",
+            "mb",
+            "mt",
+            "mw",
+            "mt",
+            "0"
+          ],
+          "own_unique_mi_count": 2,
+          "covered_subsector_count": 27,
+          "covered_total_sectors": 28,
+          "covered_unique_mi_count": 72,
+          "subsector_ids": [
+            "SECC_22f797561bd70fd5",
+            "SECC_2e4ce47cd5851e66",
+            "SECC_3282957473779647",
+            "SECC_333d4117411bfb1d",
+            "SECC_60f3c61afd5b9484",
+            "SECC_667a5432b91032f8",
+            "SECC_69e041dcff95cfdd",
+            "SECC_76d6e3f1ded9e3d8",
+            "SECC_79de85a200f37f1a",
+            "SECC_8b60de823a47f52a",
+            "SECC_8c97a6fd0d2cd579",
+            "SECC_923e16b6eb47999c",
+            "SECC_994bb2068d8eea2f",
+            "SECC_9a6dce3abc4127dc",
+            "SECC_a0cfd6d580a70468",
+            "SECC_a31f6cbe4509b067",
+            "SECC_a36922d76cd8bd93",
+            "SECC_ad73615741573271",
+            "SECC_b039cfe12df4c40b",
+            "SECC_b53a20b9f74b6193",
+            "SECC_b6d4e992ebde41d0",
+            "SECC_b7c6a505fb31e87d",
+            "SECC_c003a6c003af1006",
+            "SECC_cb2a6fd4e4abf92a",
+            "SECC_d05af03b0748090b",
+            "SECC_f6516b88d877b725",
+            "SECC_fb17132db8ad14ee"
+          ],
+          "appearing_families": [
+            "bbgV_S__BOX$F3$17225_mt_mb_mw"
+          ]
+        },
+        {
+          "sector_id": "SECC_dfa72884d219589e",
+          "representative_integral": "CanonInt[\"AAg_ZAg__BOX$A1$134_mb\", {1,1,0,1,0,1,0,1,0}]",
+          "family_id": "AAg_ZAg__BOX$A1$134_mb",
+          "family_group": "AAg_ZAg",
+          "n_props": 5,
+          "active_masses": [
+            "0",
+            "mb",
+            "0",
+            "0",
+            "mb"
+          ],
+          "own_unique_mi_count": 1,
+          "covered_subsector_count": 4,
+          "covered_total_sectors": 5,
+          "covered_unique_mi_count": 5,
+          "subsector_ids": [
+            "SECC_1c45a4d888d7f5d1",
+            "SECC_52fd2dc5718b9e68",
+            "SECC_7f834963fd14f3bb",
+            "SECC_e9c049b40d08174a"
+          ],
+          "appearing_families": [
+            "AAg_ZAg__BOX$A1$134_mb",
+            "AAg_ZAg__BOX$D1$196_mb"
+          ]
+        },
+        {
+          "sector_id": "SECC_c49cc0c9bdc30794",
+          "representative_integral": "CanonInt[\"bbgV_S__BOX$A2$11188_mb_mh\", {1,0,1,0,0,1,0,1,1}]",
+          "family_id": "bbgV_S__BOX$A2$11188_mb_mh",
+          "family_group": "bbgV_S",
+          "n_props": 5,
+          "active_masses": [
+            "mb",
+            "mb",
+            "mb",
+            "mh",
+            "mb"
+          ],
+          "own_unique_mi_count": 1,
+          "covered_subsector_count": 9,
+          "covered_total_sectors": 10,
+          "covered_unique_mi_count": 11,
+          "subsector_ids": [
+            "SECC_032b9bf8f642f3bd",
+            "SECC_156f0fa61aadfd75",
+            "SECC_329179cbb574168c",
+            "SECC_444b4e03570d83fb",
+            "SECC_6f440f78c360c3fc",
+            "SECC_d10d2e7515e169a0",
+            "SECC_dd455c98841634a7",
+            "SECC_e9c049b40d08174a",
+            "SECC_f1bf67536261a5cb"
+          ],
+          "appearing_families": [
+            "bbgV_S__BOX$A2$11188_mb_mh"
+          ]
+        },
+        {
+          "sector_id": "SECC_eb44c6b6f11287e1",
+          "representative_integral": "CanonInt[\"bbgV_S__BOX$A2$11188_mb_mz\", {1,0,1,0,0,1,0,1,1}]",
+          "family_id": "bbgV_S__BOX$A2$11188_mb_mz",
+          "family_group": "bbgV_S",
+          "n_props": 5,
+          "active_masses": [
+            "mb",
+            "mb",
+            "mb",
+            "mz",
+            "mb"
+          ],
+          "own_unique_mi_count": 1,
+          "covered_subsector_count": 9,
+          "covered_total_sectors": 10,
+          "covered_unique_mi_count": 11,
+          "subsector_ids": [
+            "SECC_156f0fa61aadfd75",
+            "SECC_329179cbb574168c",
+            "SECC_37986f3669b2425d",
+            "SECC_6ec8db68db54adb6",
+            "SECC_6f440f78c360c3fc",
+            "SECC_882d4aa3bf5734bb",
+            "SECC_9e8a95d72a9d0120",
+            "SECC_d24a4869f233c2e0",
+            "SECC_e9c049b40d08174a"
+          ],
+          "appearing_families": [
+            "bbgV_S__BOX$A2$11188_mb_mz"
+          ]
+        },
+        {
+          "sector_id": "SECC_9c13117968c2acfd",
+          "representative_integral": "CanonInt[\"bbgV_S__BOX$A3$197689_mb_mw_mt\", {1,1,1,0,0,1,0,0,1}]",
+          "family_id": "bbgV_S__BOX$A3$197689_mb_mw_mt",
+          "family_group": "bbgV_S",
+          "n_props": 5,
+          "active_masses": [
+            "mb",
+            "mw",
+            "mt",
+            "mb",
+            "mt"
+          ],
+          "own_unique_mi_count": 3,
+          "covered_subsector_count": 16,
+          "covered_total_sectors": 17,
+          "covered_unique_mi_count": 28,
+          "subsector_ids": [
+            "SECC_16cfb525f2038f57",
+            "SECC_22f797561bd70fd5",
+            "SECC_333d4117411bfb1d",
+            "SECC_3af7656596db2f57",
+            "SECC_60aaed9ff4529848",
+            "SECC_60f3c61afd5b9484",
+            "SECC_667a5432b91032f8",
+            "SECC_69e041dcff95cfdd",
+            "SECC_721539aacd727877",
+            "SECC_76d6e3f1ded9e3d8",
+            "SECC_923e16b6eb47999c",
+            "SECC_a0cfd6d580a70468",
+            "SECC_aa854e7245426d12",
+            "SECC_b53a20b9f74b6193",
+            "SECC_d05af03b0748090b",
+            "SECC_f6516b88d877b725"
+          ],
+          "appearing_families": [
+            "bbgV_S__BOX$A3$197689_mb_mw_mt"
+          ]
+        },
+        {
+          "sector_id": "SECC_769aad1ebbcf5c42",
+          "representative_integral": "CanonInt[\"bbgV_S__BOX$A3$230417_mt_mw_mb\", {1,0,1,0,0,1,0,1,1}]",
+          "family_id": "bbgV_S__BOX$A3$230417_mt_mw_mb",
+          "family_group": "bbgV_S",
+          "n_props": 5,
+          "active_masses": [
+            "mt",
+            "mt",
+            "mt",
+            "mw",
+            "mb"
+          ],
+          "own_unique_mi_count": 1,
+          "covered_subsector_count": 14,
+          "covered_total_sectors": 15,
+          "covered_unique_mi_count": 19,
+          "subsector_ids": [
+            "SECC_1b161d7353c73d24",
+            "SECC_22f797561bd70fd5",
+            "SECC_333d4117411bfb1d",
+            "SECC_60f3c61afd5b9484",
+            "SECC_667a5432b91032f8",
+            "SECC_8b60de823a47f52a",
+            "SECC_923e16b6eb47999c",
+            "SECC_a0cfd6d580a70468",
+            "SECC_a31f6cbe4509b067",
+            "SECC_b53a20b9f74b6193",
+            "SECC_c003a6c003af1006",
+            "SECC_c3f2f4ca91f199ea",
+            "SECC_d05af03b0748090b",
+            "SECC_f6516b88d877b725"
+          ],
+          "appearing_families": [
+            "bbgV_S__BOX$A3$230417_mt_mw_mb"
+          ]
+        },
+        {
+          "sector_id": "SECC_643d928309c16ff9",
+          "representative_integral": "CanonInt[\"bbgV_S__BOX$A3$35881_mh_mb_mz\", {1,1,1,0,0,1,0,0,1}]",
+          "family_id": "bbgV_S__BOX$A3$35881_mh_mb_mz",
+          "family_group": "bbgV_S",
+          "n_props": 5,
+          "active_masses": [
+            "mh",
+            "mb",
+            "mb",
+            "mz",
+            "0"
+          ],
+          "own_unique_mi_count": 4,
+          "covered_subsector_count": 11,
+          "covered_total_sectors": 12,
+          "covered_unique_mi_count": 29,
+          "subsector_ids": [
+            "SECC_08b619060f0ab10b",
+            "SECC_37913dc3d9065525",
+            "SECC_63c3932cb5c58dee",
+            "SECC_92767b572e866831",
+            "SECC_9c08960a2a35ab91",
+            "SECC_9e8a95d72a9d0120",
+            "SECC_d10d2e7515e169a0",
+            "SECC_d7069bbdbeb174fa",
+            "SECC_dd455c98841634a7",
+            "SECC_e9c049b40d08174a",
+            "SECC_fd95238dba5003e3"
+          ],
+          "appearing_families": [
+            "bbgV_S__BOX$A3$35881_mh_mb_mz",
+            "bbgV_S__BOX$C3$11305_mh_mb_mz"
+          ]
+        },
+        {
+          "sector_id": "SECC_38202f9e38fb58b9",
+          "representative_integral": "CanonInt[\"bbgV_S__BOX$A3$35881_mh_mb_mz\", {1,1,1,0,0,1,0,1,0}]",
+          "family_id": "bbgV_S__BOX$A3$35881_mh_mb_mz",
+          "family_group": "bbgV_S",
+          "n_props": 5,
+          "active_masses": [
+            "mh",
+            "mb",
+            "mb",
+            "mz",
+            "mb"
+          ],
+          "own_unique_mi_count": 1,
+          "covered_subsector_count": 13,
+          "covered_total_sectors": 14,
+          "covered_unique_mi_count": 19,
+          "subsector_ids": [
+            "SECC_032b9bf8f642f3bd",
+            "SECC_156f0fa61aadfd75",
+            "SECC_37986f3669b2425d",
+            "SECC_444b4e03570d83fb",
+            "SECC_644f4d96d878b773",
+            "SECC_92767b572e866831",
+            "SECC_9e8a95d72a9d0120",
+            "SECC_c458121ee5e4eb6c",
+            "SECC_d10d2e7515e169a0",
+            "SECC_d7069bbdbeb174fa",
+            "SECC_dd455c98841634a7",
+            "SECC_e9c049b40d08174a",
+            "SECC_fd95238dba5003e3"
+          ],
+          "appearing_families": [
+            "bbgV_S__BOX$A3$35881_mh_mb_mz"
+          ]
+        },
+        {
+          "sector_id": "SECC_c8a5fe6fd60ae966",
+          "representative_integral": "CanonInt[\"bbgV_S__BOX$A3$35881_mz_mb_mh\", {1,1,1,0,0,1,0,0,1}]",
+          "family_id": "bbgV_S__BOX$A3$35881_mz_mb_mh",
+          "family_group": "bbgV_S",
+          "n_props": 5,
+          "active_masses": [
+            "mz",
+            "mb",
+            "mb",
+            "mh",
+            "0"
+          ],
+          "own_unique_mi_count": 5,
+          "covered_subsector_count": 11,
+          "covered_total_sectors": 12,
+          "covered_unique_mi_count": 30,
+          "subsector_ids": [
+            "SECC_08b619060f0ab10b",
+            "SECC_3d212c2404a26899",
+            "SECC_48c43daad0121f94",
+            "SECC_63c3932cb5c58dee",
+            "SECC_7919dcd9b8379c16",
+            "SECC_882d4aa3bf5734bb",
+            "SECC_9c08960a2a35ab91",
+            "SECC_9e8a95d72a9d0120",
+            "SECC_dd455c98841634a7",
+            "SECC_e9c049b40d08174a",
+            "SECC_fd95238dba5003e3"
+          ],
+          "appearing_families": [
+            "bbgV_S__BOX$A3$35881_mz_mb_mh",
+            "bbgV_S__BOX$C3$11305_mh_mb_mz"
+          ]
+        },
+        {
+          "sector_id": "SECC_b6b05e4701b5d918",
+          "representative_integral": "CanonInt[\"bbgV_S__BOX$A3$35881_mz_mb_mh\", {1,1,1,0,0,1,0,1,0}]",
+          "family_id": "bbgV_S__BOX$A3$35881_mz_mb_mh",
+          "family_group": "bbgV_S",
+          "n_props": 5,
+          "active_masses": [
+            "mz",
+            "mb",
+            "mb",
+            "mh",
+            "mb"
+          ],
+          "own_unique_mi_count": 1,
+          "covered_subsector_count": 13,
+          "covered_total_sectors": 14,
+          "covered_unique_mi_count": 19,
+          "subsector_ids": [
+            "SECC_032b9bf8f642f3bd",
+            "SECC_156f0fa61aadfd75",
+            "SECC_37986f3669b2425d",
+            "SECC_3d212c2404a26899",
+            "SECC_7919dcd9b8379c16",
+            "SECC_882d4aa3bf5734bb",
+            "SECC_9e8a95d72a9d0120",
+            "SECC_c458121ee5e4eb6c",
+            "SECC_d24a4869f233c2e0",
+            "SECC_d9b98b05cb896dbd",
+            "SECC_dd455c98841634a7",
+            "SECC_e9c049b40d08174a",
+            "SECC_fd95238dba5003e3"
+          ],
+          "appearing_families": [
+            "bbgV_S__BOX$A3$35881_mz_mb_mh"
+          ]
+        },
+        {
+          "sector_id": "SECC_21e4ed889b30a11d",
+          "representative_integral": "CanonInt[\"bbgV_S__BOX$C2$5350_mb_mh\", {1,1,0,0,0,1,1,1,0}]",
+          "family_id": "bbgV_S__BOX$C2$5350_mb_mh",
+          "family_group": "bbgV_S",
+          "n_props": 5,
+          "active_masses": [
+            "mb",
+            "mb",
+            "mb",
+            "mb",
+            "mh"
+          ],
+          "own_unique_mi_count": 1,
+          "covered_subsector_count": 8,
+          "covered_total_sectors": 9,
+          "covered_unique_mi_count": 9,
+          "subsector_ids": [
+            "SECC_032b9bf8f642f3bd",
+            "SECC_6f440f78c360c3fc",
+            "SECC_99454ec0e39ea0dc",
+            "SECC_dd455c98841634a7",
+            "SECC_e91dcdf4da9f8d16",
+            "SECC_e9c049b40d08174a",
+            "SECC_ea7c610f0a8c74c3",
+            "SECC_f1bf67536261a5cb"
+          ],
+          "appearing_families": [
+            "bbgV_S__BOX$C2$5350_mb_mh"
+          ]
+        },
+        {
+          "sector_id": "SECC_bed824a25ea0fb1e",
+          "representative_integral": "CanonInt[\"bbgV_S__BOX$C2$5350_mb_mz\", {1,1,0,0,0,1,1,1,0}]",
+          "family_id": "bbgV_S__BOX$C2$5350_mb_mz",
+          "family_group": "bbgV_S",
+          "n_props": 5,
+          "active_masses": [
+            "mb",
+            "mb",
+            "mb",
+            "mb",
+            "mz"
+          ],
+          "own_unique_mi_count": 1,
+          "covered_subsector_count": 8,
+          "covered_total_sectors": 9,
+          "covered_unique_mi_count": 9,
+          "subsector_ids": [
+            "SECC_016a1c72d9e1f05a",
+            "SECC_37986f3669b2425d",
+            "SECC_6ec8db68db54adb6",
+            "SECC_6f440f78c360c3fc",
+            "SECC_9e8a95d72a9d0120",
+            "SECC_c0e8c0a4bc4039fd",
+            "SECC_e91dcdf4da9f8d16",
+            "SECC_e9c049b40d08174a"
+          ],
+          "appearing_families": [
+            "bbgV_S__BOX$C2$5350_mb_mz"
+          ]
+        },
+        {
+          "sector_id": "SECC_1513eb53e3812f1d",
+          "representative_integral": "CanonInt[\"bbgV_S__BOX$C2$5350_mt_mw\", {1,1,0,0,0,1,1,1,0}]",
+          "family_id": "bbgV_S__BOX$C2$5350_mt_mw",
+          "family_group": "bbgV_S",
+          "n_props": 5,
+          "active_masses": [
+            "mt",
+            "mt",
+            "mt",
+            "mt",
+            "mw"
+          ],
+          "own_unique_mi_count": 1,
+          "covered_subsector_count": 8,
+          "covered_total_sectors": 9,
+          "covered_unique_mi_count": 9,
+          "subsector_ids": [
+            "SECC_1b161d7353c73d24",
+            "SECC_2f881da0f0f47272",
+            "SECC_3282957473779647",
+            "SECC_333d4117411bfb1d",
+            "SECC_60f3c61afd5b9484",
+            "SECC_8b60de823a47f52a",
+            "SECC_b6d4e992ebde41d0",
+            "SECC_d05af03b0748090b"
+          ],
+          "appearing_families": [
+            "bbgV_S__BOX$C2$5350_mt_mw"
+          ]
+        },
+        {
+          "sector_id": "SECC_252f45231e5fd343",
+          "representative_integral": "CanonInt[\"bbgV_S__BOX$C2$994_mb_mh\", {1,1,1,0,0,1,1,0,0}]",
+          "family_id": "bbgV_S__BOX$C2$994_mb_mh",
+          "family_group": "bbgV_S",
+          "n_props": 5,
+          "active_masses": [
+            "mb",
+            "mb",
+            "mh",
+            "mb",
+            "mb"
+          ],
+          "own_unique_mi_count": 1,
+          "covered_subsector_count": 8,
+          "covered_total_sectors": 9,
+          "covered_unique_mi_count": 11,
+          "subsector_ids": [
+            "SECC_3d212c2404a26899",
+            "SECC_6f440f78c360c3fc",
+            "SECC_99454ec0e39ea0dc",
+            "SECC_d10d2e7515e169a0",
+            "SECC_dd455c98841634a7",
+            "SECC_df0ed8ddd5b600d3",
+            "SECC_e91dcdf4da9f8d16",
+            "SECC_e9c049b40d08174a"
+          ],
+          "appearing_families": [
+            "bbgV_S__BOX$C2$994_mb_mh"
+          ]
+        },
+        {
+          "sector_id": "SECC_4fe33a2c8ebc5b68",
+          "representative_integral": "CanonInt[\"bbgV_S__BOX$C2$994_mb_mz\", {1,1,1,0,0,1,1,0,0}]",
+          "family_id": "bbgV_S__BOX$C2$994_mb_mz",
+          "family_group": "bbgV_S",
+          "n_props": 5,
+          "active_masses": [
+            "mb",
+            "mb",
+            "mz",
+            "mb",
+            "mb"
+          ],
+          "own_unique_mi_count": 1,
+          "covered_subsector_count": 8,
+          "covered_total_sectors": 9,
+          "covered_unique_mi_count": 11,
+          "subsector_ids": [
+            "SECC_016a1c72d9e1f05a",
+            "SECC_44a5f9a02078b712",
+            "SECC_6f440f78c360c3fc",
+            "SECC_882d4aa3bf5734bb",
+            "SECC_92767b572e866831",
+            "SECC_9e8a95d72a9d0120",
+            "SECC_e91dcdf4da9f8d16",
+            "SECC_e9c049b40d08174a"
+          ],
+          "appearing_families": [
+            "bbgV_S__BOX$C2$994_mb_mz"
+          ]
+        },
+        {
+          "sector_id": "SECC_16a5704cfa7403a2",
+          "representative_integral": "CanonInt[\"bbgV_S__BOX$C3$11305_mh_mb_mz\", {1,1,1,0,0,1,1,0,0}]",
+          "family_id": "bbgV_S__BOX$C3$11305_mh_mb_mz",
+          "family_group": "bbgV_S",
+          "n_props": 5,
+          "active_masses": [
+            "mh",
+            "mb",
+            "mb",
+            "mz",
+            "mb"
+          ],
+          "own_unique_mi_count": 1,
+          "covered_subsector_count": 16,
+          "covered_total_sectors": 17,
+          "covered_unique_mi_count": 21,
+          "subsector_ids": [
+            "SECC_016a1c72d9e1f05a",
+            "SECC_3d212c2404a26899",
+            "SECC_44a5f9a02078b712",
+            "SECC_6f440f78c360c3fc",
+            "SECC_7919dcd9b8379c16",
+            "SECC_882d4aa3bf5734bb",
+            "SECC_92767b572e866831",
+            "SECC_99454ec0e39ea0dc",
+            "SECC_9e8a95d72a9d0120",
+            "SECC_c7f0bcd447d64b68",
+            "SECC_d10d2e7515e169a0",
+            "SECC_d7069bbdbeb174fa",
+            "SECC_dd455c98841634a7",
+            "SECC_df0ed8ddd5b600d3",
+            "SECC_e9c049b40d08174a",
+            "SECC_fd95238dba5003e3"
+          ],
+          "appearing_families": [
+            "bbgV_S__BOX$C3$11305_mh_mb_mz"
+          ]
+        },
+        {
+          "sector_id": "SECC_8fa283efb6c28f27",
+          "representative_integral": "CanonInt[\"bbgV_S__BOX$C3$9273_mb_mt_mw\", {1,1,1,0,0,1,1,0,0}]",
+          "family_id": "bbgV_S__BOX$C3$9273_mb_mt_mw",
+          "family_group": "bbgV_S",
+          "n_props": 5,
+          "active_masses": [
+            "mb",
+            "mt",
+            "mw",
+            "mb",
+            "mt"
+          ],
+          "own_unique_mi_count": 1,
+          "covered_subsector_count": 12,
+          "covered_total_sectors": 13,
+          "covered_unique_mi_count": 16,
+          "subsector_ids": [
+            "SECC_3af7656596db2f57",
+            "SECC_60aaed9ff4529848",
+            "SECC_76d6e3f1ded9e3d8",
+            "SECC_8c97a6fd0d2cd579",
+            "SECC_a0cfd6d580a70468",
+            "SECC_aa854e7245426d12",
+            "SECC_b53a20b9f74b6193",
+            "SECC_b6d4e992ebde41d0",
+            "SECC_c003a6c003af1006",
+            "SECC_d05af03b0748090b",
+            "SECC_f2f42262f979a07f",
+            "SECC_f6516b88d877b725"
+          ],
+          "appearing_families": [
+            "bbgV_S__BOX$C3$9273_mb_mt_mw"
+          ]
+        },
+        {
+          "sector_id": "SECC_d85356bde8d45267",
+          "representative_integral": "CanonInt[\"fact_VVnoeL_bbg__BOX$C2$406_mb_mw\", {1,1,0,0,1,1,1,0,0}]",
+          "family_id": "fact_VVnoeL_bbg__BOX$C2$406_mb_mw",
+          "family_group": "fact_VVnoeL_bbg",
+          "n_props": 5,
+          "active_masses": [
+            "mb",
+            "0",
+            "mw",
+            "mb",
+            "0"
+          ],
+          "own_unique_mi_count": 1,
+          "covered_subsector_count": 5,
+          "covered_total_sectors": 6,
+          "covered_unique_mi_count": 6,
+          "subsector_ids": [
+            "SECC_3af7656596db2f57",
+            "SECC_7f834963fd14f3bb",
+            "SECC_a0cfd6d580a70468",
+            "SECC_bc0f772f3cf6a28f",
+            "SECC_cacf7c386a9d2673"
+          ],
+          "appearing_families": [
+            "fact_VVnoeL_bbg__BOX$C2$406_mb_mw"
+          ]
+        },
+        {
+          "sector_id": "SECC_8b0e2c8b68cb25c4",
+          "representative_integral": "CanonInt[\"fact_VVnoeL_bbg__BOX$C2$406_mb_mz\", {1,1,0,0,1,1,1,0,0}]",
+          "family_id": "fact_VVnoeL_bbg__BOX$C2$406_mb_mz",
+          "family_group": "fact_VVnoeL_bbg",
+          "n_props": 5,
+          "active_masses": [
+            "mb",
+            "0",
+            "mz",
+            "mb",
+            "0"
+          ],
+          "own_unique_mi_count": 1,
+          "covered_subsector_count": 5,
+          "covered_total_sectors": 6,
+          "covered_unique_mi_count": 6,
+          "subsector_ids": [
+            "SECC_016a1c72d9e1f05a",
+            "SECC_7f834963fd14f3bb",
+            "SECC_8094c388a2c487f0",
+            "SECC_9e8a95d72a9d0120",
+            "SECC_bc0f772f3cf6a28f"
+          ],
+          "appearing_families": [
+            "fact_VVnoeL_bbg__BOX$C2$406_mb_mz"
+          ]
+        },
+        {
+          "sector_id": "SECC_88d1a08b1e12ee6f",
+          "representative_integral": "CanonInt[\"VV2L__BOX$C0$0_0\", {1,1,0,0,0,1,1,0,0}]",
+          "family_id": "VV2L__BOX$C0$0_0",
+          "family_group": "VV2L",
+          "n_props": 4,
+          "active_masses": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "own_unique_mi_count": 1,
+          "covered_subsector_count": 0,
+          "covered_total_sectors": 1,
+          "covered_unique_mi_count": 1,
+          "subsector_ids": [],
+          "appearing_families": [
+            "VV2L__BOX$C0$0_0"
+          ]
+        },
+        {
+          "sector_id": "SECC_3edb9e32d366a5a9",
+          "representative_integral": "CanonInt[\"fact_VVeL_bbg__BOX$C2$1708_mb_me\", {1,1,0,0,0,1,1,0,0}]",
+          "family_id": "fact_VVeL_bbg__BOX$C2$1708_mb_me",
+          "family_group": "fact_VVeL_bbg",
+          "n_props": 4,
+          "active_masses": [
+            "mb",
+            "me",
+            "mb",
+            "me"
+          ],
+          "own_unique_mi_count": 1,
+          "covered_subsector_count": 3,
+          "covered_total_sectors": 4,
+          "covered_unique_mi_count": 4,
+          "subsector_ids": [
+            "SECC_caf4082539aeaa74",
+            "SECC_e59e35e316b3b3c3",
+            "SECC_ec763c0f553f7aa0"
+          ],
+          "appearing_families": [
+            "fact_VVeL_bbg__BOX$C2$1708_mb_me"
+          ]
+        },
+        {
+          "sector_id": "SECC_c40925ddd6ab1a1a",
+          "representative_integral": "CanonInt[\"fact_VVnoeL_bbg__BOX$C2$1708_mb_ml\", {1,1,0,0,0,1,1,0,0}]",
+          "family_id": "fact_VVnoeL_bbg__BOX$C2$1708_mb_ml",
+          "family_group": "fact_VVnoeL_bbg",
+          "n_props": 4,
+          "active_masses": [
+            "mb",
+            "ml",
+            "mb",
+            "ml"
+          ],
+          "own_unique_mi_count": 1,
+          "covered_subsector_count": 3,
+          "covered_total_sectors": 4,
+          "covered_unique_mi_count": 4,
+          "subsector_ids": [
+            "SECC_102d45fbcdc6f1fc",
+            "SECC_2ff25e10d002db75",
+            "SECC_ee98b34a237623e6"
+          ],
+          "appearing_families": [
+            "fact_VVnoeL_bbg__BOX$C2$1708_mb_ml"
+          ]
+        },
+        {
+          "sector_id": "SECC_27fc9e6a894367b4",
+          "representative_integral": "CanonInt[\"fact_VVnoeL_bbg__BOX$C2$1708_mb_mm\", {1,1,0,0,0,1,1,0,0}]",
+          "family_id": "fact_VVnoeL_bbg__BOX$C2$1708_mb_mm",
+          "family_group": "fact_VVnoeL_bbg",
+          "n_props": 4,
+          "active_masses": [
+            "mb",
+            "mm",
+            "mb",
+            "mm"
+          ],
+          "own_unique_mi_count": 1,
+          "covered_subsector_count": 3,
+          "covered_total_sectors": 4,
+          "covered_unique_mi_count": 4,
+          "subsector_ids": [
+            "SECC_15c66f49d0f5fc4f",
+            "SECC_bbe51407a374f079",
+            "SECC_dea43098a18de2e5"
+          ],
+          "appearing_families": [
+            "fact_VVnoeL_bbg__BOX$C2$1708_mb_mm"
+          ]
+        },
+        {
+          "sector_id": "SECC_60ecd44546c9c437",
+          "representative_integral": "CanonInt[\"VV2L__BOX$C0$0_0\", {0,1,1,0,0,1,0,0,0}]",
+          "family_id": "VV2L__BOX$C0$0_0",
+          "family_group": "VV2L",
+          "n_props": 3,
+          "active_masses": [
+            "0",
+            "0",
+            "0"
+          ],
+          "own_unique_mi_count": 1,
+          "covered_subsector_count": 0,
+          "covered_total_sectors": 1,
+          "covered_unique_mi_count": 1,
+          "subsector_ids": [],
+          "appearing_families": [
+            "VV2L__BOX$C0$0_0"
+          ]
+        }
+      ]
+    }
+  },
+  "resource_pre": {
+    "mem_total_gib": 3023.2848,
+    "mem_available_gib": 2718.3717,
+    "disk_total_gib": 7392.1902,
+    "disk_free_gib": 576.9515,
+    "min_mem_available_gib": 130.0,
+    "hard_mem_redline_gib": 105.0,
+    "min_disk_free_gib": 120.0,
+    "hard_disk_redline_gib": 105.0,
+    "mem_ok": true,
+    "disk_ok": true,
+    "can_dispatch": true,
+    "emergency_stop": false,
+    "reason": null
+  },
+  "resource_post": {
+    "mem_total_gib": 3023.2848,
+    "mem_available_gib": 2717.3768,
+    "disk_total_gib": 7392.1902,
+    "disk_free_gib": 576.9515,
+    "min_mem_available_gib": 130.0,
+    "hard_mem_redline_gib": 105.0,
+    "min_disk_free_gib": 120.0,
+    "hard_disk_redline_gib": 105.0,
+    "mem_ok": true,
+    "disk_ok": true,
+    "can_dispatch": true,
+    "emergency_stop": false,
+    "reason": null
+  },
+  "passed": true
+}
