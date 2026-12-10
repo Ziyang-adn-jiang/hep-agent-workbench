@@ -57,7 +57,7 @@ It couples a persistent, human-gated **LangGraph** state machine and Linux **Lan
 
 - **Wolfram Engine / Mathematica** (`>= 13.0`, CLI `WolframKernel`)
 - **FeynArts 3.12**
-- **OceaNN / ABISS** (`Abiss.m`, bound via `"abiss_original"` in `config/tools.json`)
+- **OceaNN / ABISS** (`Abiss.m`, bound via `"abiss_original"` in `config/tools.json`. Notice current ABISS is a private package developed by Tommaso Armadillo, Simone Devoto, Michele Dradi, and Alessandro Vicini. To obtain this test package, one can contact the auther or replace the package to open source package.)
 - **LiteRed 2** (including `RNL/` and `FermatCode/`)
 - **Kira 3** (built with **FireFly**) and **Fermat** (`fer64`)
 - **AMFlow 2.0** (`AMFlow.m` and compiled C++ `diffeq_solver/desolver`, plus optional `SeaSyde.m`)
