@@ -4,7 +4,7 @@
 
 It couples a persistent, human-gated **LangGraph** state machine and Linux **Landlock + `libseccomp`** execution sandbox with an end-to-end six-stage multi-loop calculation pipeline (`ProcessCalculationSpec` v2) and a clean-room generated two-loop Standard Model (`SMbgfQCD_CMS_2Loop`).
 
-<img src="fig1_architecture.png" width=900px">
+<img src="fig1_architecture.png" width="900">
 
 ---
 
