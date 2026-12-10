@@ -1,6 +1,0 @@
-{
-  "rejected": true,
-  "reason": "Native output is not compatible with the historical channel convention; no conversion was applied",
-  "dimrem_report": "/mnt/WG1/ziyanghuang/agent_build/runs/native-gz-101-2-v1/native_abiss/attempts/raw-004/dimrem/native_report.json",
-  "job_created": false
-}
