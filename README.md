@@ -58,7 +58,7 @@ We summarized the key features and functions for the agent below. However to get
 
 - **Wolfram Engine / Mathematica** (`>= 13.0`, CLI `WolframKernel`)
 - **FeynArts 3.12**
-- **OceaNN / ABISS** (`Abiss.m`, bound via `"abiss_original"` in `config/tools.json`. Notice, currently, ABISS is still a unreleased private package developed by Tommaso Armadillo, Simone Devoto, Michele Dradi, and Alessandro Vicini. To obtain this private package, one can contact the auther list before or just replace the package to another open source package. In next version of the agent, we will replace this private package into a open source package.)
+- **OceaNN / ABISS** (`Abiss.m`, bound via `"abiss_original"` in `config/tools.json`. Notice, currently, **ABISS** is still a **unreleased private package **developed by Tommaso Armadillo, Simone Devoto, Michele Dradi, and Alessandro Vicini. To obtain this private package, one can contact the auther list before or just replace the package to another open source package. In next version of the agent, we will replace this private package into a open source package.)
 - **LiteRed 2** (including `RNL/` and `FermatCode/`)
 - **Kira 3** (built with **FireFly**) and **Fermat** (`fer64`)
 - **AMFlow 2.0** (`AMFlow.m` and compiled C++ `diffeq_solver/desolver`, plus optional `SeaSyde.m`)
