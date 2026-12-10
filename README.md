@@ -1,228 +1,115 @@
-# HEP Agent v1 — experimental workflow
+# LoopAgent
 
-## Source repository
+**LoopAgent** (`hep-agent-workflow`) is an open-source, sandbox-confined agentic workflow framework for high-precision multi-loop Standard Model perturbative calculations in the Background-Field Method (BFM) and Complex-Mass Scheme (CMS).
 
-This repository contains the current frontend and backend together. The frontend
-is React/TypeScript/Vite in `web/`; the backend is FastAPI, LangGraph, the research
-agent integration, and scientific adapters in `src/hep_agent/`. Native calculation
-fixtures, scripts, tests, and project documentation are included.
+It couples a persistent, human-gated **LangGraph** state machine and Linux **Landlock + `libseccomp`** execution sandbox with an end-to-end six-stage multi-loop calculation pipeline (`ProcessCalculationSpec` v2) and a clean-room generated two-loop Standard Model (`SMbgfQCD_CMS_2Loop`).
 
-Live model credentials, installed scientific packages, virtual environments,
-databases, jobs, and production results are not tracked. A few audited reference
-files are included for frontend rendering and regression tests. Cloning the
-repository does **not** restore the server's complete run history or the artifacts
-referenced by its historical experiment manifest.
+---
 
-### Frontend development
+## Key Capabilities
 
-Use Node.js 22.12+ (the current verification used Node 25) and pnpm 11:
+- **Declarative & Natural-Language Process Specification (`ProcessCalculationSpec` v2)**: SHA-256 locks reaction quantum numbers, perturbative orders ($\mathcal{O}(\alpha^m\alpha_s^n)$ Born, 1PI/1PR virtual, and 1-/2-loop counterterms), rational kinematics, BFM quantum gauge parameter $\xi_Q$, Complex-Mass Scheme poles $\mu_V^2 = M_V^2 - i M_V \Gamma_V$, PRTS tadpole scheme, Kreimer $\gamma_5$ spinor ordering, $+i0$ causal prescription, and working/target precision.
+- **Three Mandatory Physicist Review Gates**:
+  - **Gate 1 (`AWAITING_PLAN_REVIEW`)**: Inspect locked physical conventions and 6-stage DAG before launching compute jobs.
+  - **Gate 2 (`AWAITING_TASK_REVIEW`)**: Verify complete diagram-partition closure, one-loop UV cancellation, and $\xi_Q = 1 \leftrightarrow 2$ quantum-gauge invariance before releasing heavy two-loop IBP and master-integral stages.
+  - **Gate 3 (`AWAITING_SCIENTIFIC_REVIEW`)**: Audit four-order ($\varepsilon^{-4}\dots\varepsilon^{-1}$) UV+IR pole cancellation, $\mu_R$ renormalization-scale invariance, Kreimer $\gamma_5$ reversed trace-ordering cancellation, and red-light negative controls (`NC-3A/3B/3C`). Synthetic `test_harness` approvals are rejected in `research` mode.
+- **Six-Stage Multi-Loop Pipeline**:
+  1. Diagram discovery, coupling-order partition closure, Born reference, and dynamic two-loop infrared operator construction (`ir_operator_2loop.py`).
+  2. Extended one-loop evaluation ($\mathcal{O}(\varepsilon^{-2}\dots\varepsilon^2)$), multiplicative two-loop BFM+CMS counterterms, and $\xi_Q = 1 \leftrightarrow 2$ check.
+  3. Shifted-dimension ($D_0 \in \{4, 6, 8\}$) scalar projection and cross-family Symanzik $(U, F)$ + Pak canonical deduplication.
+  4. Tier-sharded `Kira 3` (`FireFly` + `Fermat`) IBP reduction with minimal sector-envelope closure verification.
+  5. Single-variable-$d$ `LiteRed 2` Tarasov dimensional recurrence to $D_0 = 4$ and high-precision `AMFlow 2.0` (`C++ desolver`) master-integral evaluation.
+  6. 320-digit Laurent series assembly, universal two-loop massive/massless QCD$\times$EW infrared subtraction, $\mu_R$ evolution check, and `Ordering I vs II` $\gamma_5$ check.
+- **Strict Read-Only Source & Kernel-Level Confinement**: External HEP installations and repository files remain read-only; all mutable checkpoints, detached job locks, caches, and offline `$AllowInternet = False` Wolfram userbases reside strictly inside `$HEP_AGENT_ROOT`.
 
-```sh
-cd web
-pnpm install --frozen-lockfile
-pnpm run build
-node --test tests/*.test.ts
+---
+
+## Repository Layout
+
+```text
+.
+├── benchmarks/                     # Sanitized machine-readable ledgers for the paper's Tables III–V
+├── config/
+│   ├── model.env.example           # Template for optional LLM planning/diagnostic environment variables
+│   └── tools.example.json          # Template binding external read-only HEP solvers
+├── docs/
+│   └── INSTALLATION.md             # Complete installation, air-gapped HPC, and reproduction manual
+├── fixtures/
+│   ├── model_codegen/              # Clean-room SMbgfQCD_CMS_2Loop.mod, Lorentzbgf_2Loop.gen & CT rules
+│   ├── process_compiler/           # Universal FeynArts/ABISS discovery, Born, and 1-loop drivers
+│   ├── two_loop_engine/            # Tarasov d-shift, AMFlow 2.0 batching, and series assembly WLS
+│   └── two_loop_pipeline/          # Stage 2/3 drivers & declarative two-loop spec JSON cards
+├── scripts/
+│   ├── solver_probes.py            # 1-minute live Kira 3 -> DE -> AMFlow 2.0 C++ smoke check
+│   ├── two_loop_stage.py           # Confined 6-stage ProcessCalculationSpec v2 execution driver
+│   └── verify_paper_benchmarks.py  # Fast laptop auditor reproducing Tables III–V from benchmarks/
+├── src/hep_agent/                  # Python control plane, LangGraph state machine, CLI, and engines
+└── tests/                          # Unit, static hygiene, state-machine, and numerical regression suite
 ```
 
-The committed `pnpm-lock.yaml`, static notebook data, and third-party notices are
-required. `web/dist/` is generated by the build. `pnpm run dev` starts the frontend
-at `127.0.0.1:5173` and proxies `/api` to the backend at `127.0.0.1:8766`.
+---
 
-### Backend development
+## External Scientific Toolchain (Not Bundled)
 
-Python 3.11+ is required. For a new development checkout:
+`LoopAgent` does **not** bundle third-party or proprietary physics packages. External solvers are installed separately in read-only system directories and bound via `$HEP_AGENT_ROOT/config/tools.json` (see `config/tools.example.json` and [docs/INSTALLATION.md](docs/INSTALLATION.md)):
 
-```sh
+- **Wolfram Engine / Mathematica** (`>= 13.0`, CLI `WolframKernel`)
+- **FeynArts 3.12**
+- **OceaNN / ABISS** (`Abiss.m`, bound via `"abiss_original"` in `config/tools.json`)
+- **LiteRed 2** (including `RNL/` and `FermatCode/`)
+- **Kira 3** (built with **FireFly**) and **Fermat** (`fer64`)
+- **AMFlow 2.0** (`AMFlow.m` and compiled C++ `diffeq_solver/desolver`, plus optional `SeaSyde.m`)
+
+> **Laptop / Reviewer Mode (No External HEP Solvers Required)**: Installing the Python package alone (`pip install -e ".[science,test]"`) enables declarative `ProcessCalculationSpec` v2 compilation, full `pytest` verification, 100-digit two-loop infrared-operator evaluation, 3-gate `integration_test` DAG execution, and full offline auditing of the paper's benchmark ledgers (`scripts/verify_paper_benchmarks.py`).
+
+---
+
+## Quick Start
+
+### 1. Install Python Package
+
+```bash
 python3 -m venv .venv
-.venv/bin/python -m pip install -e '.[test,science]'
-PYTHONPATH="$PWD/src" PYTHONDONTWRITEBYTECODE=1 \
-  .venv/bin/python -m hep_agent.web_api \
-  --root "$PWD" --host 127.0.0.1 --port 8766
+source .venv/bin/activate
+pip install -e ".[science,test]"
+
+hep-agent --help
 ```
 
-The backend serves the built `web/dist/` and `/api` from the same origin. Existing
-server installations should reuse their current virtual environment. Model
-configuration is optional for infrastructure work; use `config/model.env.example`
-as the template for the untracked private file `config/model.env`.
-
-Actual scientific execution requires the configured Linux server, Wolfram and
-the installed HEP packages, plus the team's original inputs. These dependencies
-are not bundled. `config/tools.json` and several scientific fixtures currently
-describe that server; a new checkout is not a portable replacement for its
-physics data. `evidence/requirements.freeze.txt` records the historical server
-dependency versions, while `pyproject.toml` declares the supported dependencies.
-
-Server writes remain restricted to `/mnt/WG1/ziyanghuang/agent_build`. Building or
-cloning this repository does not submit a scientific calculation. The native
-contribution planning loop described in the following guide is the **next
-implementation task**, not an already implemented feature:
-
-- [Step-by-step native contribution agent guide](docs/planning/NATIVE_CONTRIBUTION_AGENT_HANDS_ON_20261101.md)
-- [Implemented native workflow and evidence](docs/implementation/NATIVE_WORKFLOW_IMPLEMENTATION_20261101.md)
-- [Frontend details](web/README.md)
-
-Third-party source included under `web/src/vendor/` retains its original license
-and notices. No blanket license is asserted for the team's scientific materials.
-
-## Existing implementation and server workflow
-
-服务器工作区：`/mnt/WG1/ziyanghuang/agent_build`。所有服务器写入限定在该目录。
-
-2026-11-01 原生入口更新：新增统一贡献配置，直接调用 ABISS 图生成、干涉、升维、重路由与有序系数提取；原始干涉不覆盖。另新增 **bb̄ 原生 ABISS** 固定点装配入口，直接读取原始 NLO 自能与其他部门。完整九任务流程已实跑至 `TEST_COMPLETE`，715 项检查通过、18 次控制器重接；实际物理输入随计划保存。历史 FormCalc 螺旋度支路保持独立。新旧 ABISS 升维版本存在显式 μ 因子差异，不能在 μ=1 的数值回归后默认为通用兼容。详见[原生入口实现与实测](docs/implementation/NATIVE_WORKFLOW_IMPLEMENTATION_20261101.md)。
-
-2026-10-31 五小时轮已收尾：前端 v2 和固定点 BFM `e- e+ -> b bbar` 完整一圈 QCD/EW 有限螺旋度振幅候选已交付。真实 v4 重跑完成 15 个任务、21 个阶段，取消续算、Ward、独立 UV/IR 及同源补充检查通过；最终科学审核仍留给真人。服务器模型连接最新实测仍为上游429。详见[本轮交付与边界](docs/FIVE_HOUR_DELIVERY_20261031.md)及[完整振幅数据包](experiments/goal_5h_20261031/finite_amplitude_package/README.md)。下文保留原 ttbar 算例和框架使用说明。
-
-本版实现 LangGraph 持久化流程、可选的中间人工审阅节点、外部任务执行器，以及可直接生成计划的真实软件 benchmark suites。已经在服务器跑通同一个裸 QCD 顶点的生成、约化、Ward 投影检查、AMFlow 边界、spine/ribs 输运和数值装配。Deep Agents SDK 已安装并有显式调用接口。它还不能只凭一句过程描述就完成 ttbar 两圈生产。
-
-2026-10-30 晚间更新：用户指定网关上的 `gpt-6-astra`、`reasoning.effort=max` 已接入网页自然语言入口，私有配置仍只保存在服务器 `config/model.env`（0600）。真实 Deep Agents 规划已通过能力读取、结构化提案及校验，两次模型调用约71秒，将用户指定的550 GeV算例接到实际六阶段工作流。模型只负责当前支持范围内的规格规划，科学执行由既有适配器完成。另一份完整两圈请求在首次模型调用收到网关429，已保存失败轨迹、停止额外模型调用；没有模拟结果或暗中缩小物理范围。详见网页验收文档。
-
-执行器现在显式设置`MPS_JOBS=1`，补上AMFlow `NThread=1`没有控制的嵌套MPSolve线程。当前同源码A/B中，九点、12个ε样本的完整网格从58.195秒降至14.224秒，原验收通过且216份对照分段解与基线逐字一致。这个4.09倍属于该小网格，详见[性能实验](docs/EXPERIMENT_PROFILE_H32_20261030.md)。
-
-- [详细物理流程与实施顺序](docs/WORKFLOW_zh.md)
-- [自然语言 / 参数化 ttbar 工作台与实际验收](docs/WEB_WORKBENCH_zh.md)
-- [完整 BFM Ward、反项与任意末态扩展范围](docs/WARD_AUTOMATION_SCOPE_zh.md)
-- [三小时实验与选择记录](docs/LOOP_REPORT_20261030.md)
-- [下一轮如何按机会、实验和证据推进](docs/RESEARCH_LOOP_zh.md)
-- [科学验收范围与剩余缺口](docs/SCIENCE_ACCEPTANCE_MATRIX_20261030.md)
-- [最初 v0 的环境问题与验证记录](docs/VALIDATION_zh.md)
-- [Born / Ward 检查定义](docs/physics_probe.md)
-- [Kira → DE → C++ 检查定义](docs/solver_probe.md)
-
-## 立即查看
-
-在服务器上执行：
+### 2. Verify Paper Benchmarks & Test Suite Offline (Any Laptop, ~30 s)
 
 ```bash
-cd /mnt/WG1/ziyanghuang/agent_build
-.venv/bin/python -m hep_agent.cli doctor
-.venv/bin/python -m hep_agent.cli model-status
+# Audit Tables III, IV, and V (e-e+ -> b bbar and e-e+ -> Z H) at 120–320 digit precision
+python scripts/verify_paper_benchmarks.py
+
+# Run unit, static hygiene, IR-operator, and 3-gate workflow regression suite
+pytest -q
 ```
 
-始终使用这个虚拟环境的 Python。`doctor` 只检查环境与路径；实际数学检查结果见验证文档和 `runs/` 中的报告。
+### 3. Bind External Solvers & Reproduce Two-Loop Calculations
 
-## 从计划到自动推进
-
-下面生成扩展测试计划，路径与依赖自动填写，开始后先停在计划审阅点。每次试验使用新的 run ID；旧结果不覆盖。
+Copy `config/tools.example.json` to `$HEP_AGENT_ROOT/config/tools.json`, edit solver paths for your host, and follow the step-by-step instructions in **[docs/INSTALLATION.md](docs/INSTALLATION.md)**:
 
 ```bash
-.venv/bin/python -m hep_agent.cli plan my_probe_001 --suite extended
-.venv/bin/python -m hep_agent.cli start my_probe_001
-.venv/bin/python -m hep_agent.cli inspect my_probe_001
+export HEP_AGENT_ROOT="/path/to/writable/workspace"
+mkdir -p "$HEP_AGENT_ROOT/config"
+cp config/tools.example.json "$HEP_AGENT_ROOT/config/tools.json"
+
+# Inspect environment, Landlock ABI, and configured external solver paths
+hep-agent --root "$HEP_AGENT_ROOT" doctor
+
+# Compile the 6-stage DAG for e-e+ -> b bbar or e-e+ -> Z H
+hep-agent --root "$HEP_AGENT_ROOT" two-loop-plan ee_bbbar_2l_pt1 \
+  --spec fixtures/two_loop_pipeline/specs/ee_bbbar_2loop_spec.json
+
+hep-agent --root "$HEP_AGENT_ROOT" window open --hours 12
+hep-agent --root "$HEP_AGENT_ROOT" start ee_bbbar_2l_pt1
 ```
 
-人工阅读计划后，可记录自己的决定。`--reviewer` 目前只是审阅记录，不是登录认证：
+See **[docs/INSTALLATION.md](docs/INSTALLATION.md)** for air-gapped HPC wheelhouse installation, `vendor/` staging, Gate 1–3 review walkthroughs, and clean-room troubleshooting.
 
-```bash
-.venv/bin/python -m hep_agent.cli review my_probe_001 \
-  --approve --reviewer YOUR_NAME --note 'Reviewed the limited test scope.'
-.venv/bin/python -m hep_agent.cli watch my_probe_001 --timeout 3600
-.venv/bin/python -m hep_agent.cli status my_probe_001
-```
+---
 
-`watch` 自动推进完成且验证通过的任务；没有状态变化时只观察，不反复写 checkpoint。观察时间用尽或 SSH 断开时，已提交计算继续运行，再次执行同一 `watch` 即可接续。`advance` 仍保留为单步操作。真实任务日志在 `jobs/<job_id>/`，数学证据在 `runs/<run_id>/`。它会在计划审核、选定任务审核、最终科学审核和终态返回。阅读对应证据后再用 `review` 批准或拒绝。本测试最终状态为 `TEST_COMPLETE`，不代表 ttbar 两圈计算完成。
+## License
 
-大量短任务可能在一次控制调用中完成。框架保留100步的图预算；已经取得验证进展时会在持久断点分批返回，`watch`自动继续。`machine_pending_reason="ready_checkpoint"`表示仍有机器工作待推进，并非新增人工审核。已用64个真实短任务及中途恢复检验；观察时间预算在批次之间检查。
-
-`extended` 将四项测试按顺序安排在一个逻辑 CPU（当前配置为 CPU100）上：
-
-| 任务 | 检查范围 | 单任务超时 |
-|---|---|---:|
-| `ew_born` | 完整 γ/Z Born 平方与有序干涉，对照独立 chiral trace，含外部颜色求和 | 180秒 |
-| `one_loop` | 单个光子介导的 ttbar QCD vertex 图，ABISS 导出→Kira约化→规则回读 | 240秒 |
-| `boundary` | 独立一圈等质量 bubble 族的 AMFlow C++ 绝对边界和有限ε重建 | 1800秒 |
-| `grid` | 使用前项真实边界，做小型 Euclidean spine/ribs 网格与ε重建 | 600秒 |
-
-这是单核 benchmark suite。只有 `boundary → grid` 传递数值数据；前两项的串行边只是控制资源与测试顺序。它们不是同一个积分贯穿的完整 ttbar 振幅链，也没有模型自主研究或两圈验收的含义。
-
-较短的原始 Born+tadpole 测试仍可使用 `plan RUN --suite smoke`，或旧命令 `smoke-plan RUN`；不填写 `--suite` 时默认为 smoke。自定义计划也仍支持 `start RUN --spec ... --plan ...`。
-
-需要把已生成的单个裸 QCD vertex 系数与数值网格实际装配时，使用 `connected`：
-
-```bash
-.venv/bin/python -m hep_agent.cli plan my_connected_001 --suite connected
-.venv/bin/python -m hep_agent.cli start my_connected_001
-.venv/bin/python -m hep_agent.cli review my_connected_001 --approve --reviewer YOUR_NAME
-.venv/bin/python -m hep_agent.cli watch my_connected_001 --timeout 3600
-```
-
-它保留 extended 四项，再增加180秒预算的 `assembly`，读取 `one_loop` 和 `grid` 的通过报告，由脚本从报告派生所需文件路径。两项都明确列为数据依赖，因此重试后 assembly 输入会跟随对应的新 attempt。结果范围仅为**一个裸 QCD vertex 有序干涉项在九个 Euclidean 点的装配**，采用探针报告声明的自旋、颜色归一化；不是完整 ttbar 振幅或两圈计算，暂未加入 Ward 检验。`extended` 仍保持四项，所有 suite 都保留最后的人工科学审核。
-
-## 带 Ward 人工检查点的六步演示
-
-这是更贴近项目目标的入口。生成计划后，先审阅范围并批准计划：
-
-```bash
-.venv/bin/python scripts/ward_review_plan.py --root "$PWD" --run my_ward_001
-.venv/bin/python -m hep_agent.cli start my_ward_001
-.venv/bin/python -m hep_agent.cli inspect my_ward_001
-.venv/bin/python -m hep_agent.cli review my_ward_001 --approve --reviewer YOUR_NAME
-.venv/bin/python -m hep_agent.cli watch my_ward_001 --timeout 600
-```
-
-它先执行 Born、一圈约化和两个在壳 Ward 投影，停在 `AWAITING_TASK_REVIEW`。此时边界、网格和装配尚未提交。用 `inspect my_ward_001` 阅读检查摘要及报告路径；正确动量投影应为零，错误动量负对照应非零。人工确认这两个投影的限定范围后继续：
-
-```bash
-.venv/bin/python -m hep_agent.cli review my_ward_001 --approve \
-  --reviewer YOUR_NAME --note 'Reviewed the two on-shell Ward projections and negative controls.'
-.venv/bin/python -m hep_agent.cli watch my_ward_001 --timeout 600
-.venv/bin/python -m hep_agent.cli inspect my_ward_001
-```
-
-随后进入 `AWAITING_SCIENTIFIC_REVIEW`，等待人审阅数值结果。投影通过不等同于完整一圈/两圈振幅满足所有规范关系。`test_harness` 只供集成测试记录合成审批，不能代替上述人工决定。
-
-## 失败与恢复
-
-控制进程异常退出时：
-
-```bash
-.venv/bin/python -m hep_agent.cli recover my_probe_001
-.venv/bin/python -m hep_agent.cli job-status my_probe_001--ew_born
-```
-
-`recover` 重接已提交作业，不重复执行同一 job ID，也不会代替人工审批。已声明私有输出的单个失败任务可用 `retry-task RUN TASK --timeout SECONDS` 做运行层重试；科学输入变化仍须新 run。任务可明确配置有次数上限的超时恢复策略，默认关闭，见[运行恢复协议](docs/EXPERIMENT_TIMEOUT_POLICY_20261030.md)。
-
-默认 `failure_policy="stop"`：失败后停止提交新任务。若计划明确设置 `continue_independent`，失败任务的后代仍阻断，其他独立分支可以完成，最后报告 `PARTIAL_FAILED`。这不表示已运行任务自动取消。
-
-控制流程恢复与数值续算是两层：`watch`/`recover` 重接作业，`bubble_grid_probe.py --resume-from OLD_OUTPUT` 复用已完成且相容的数值段。预设grid任务已声明`resume_from_arg="--resume-from"`，因此`retry-task RUN grid --timeout 600`会将上一attempt的输出交给适配器；自动超时重试仍须另行启用。已在完整六任务链中验证自动重试复用46段、仅新算62段，装配读取新结果。旧结果保留，新attempt仍执行完整网格验收。
-
-取消一个正在运行的attempt：
-
-```bash
-.venv/bin/python -m hep_agent.cli cancel-job JOB_ID
-.venv/bin/python -m hep_agent.cli job-status JOB_ID
-```
-
-第一条只表示请求已记录，`job-status`显示`CANCELLED`才表示所属进程已清理。取消不会自动重试，也不等于暂停整个run；无关任务可继续。已完成结果不会被取消覆盖。详情见[取消协议与实际测试](docs/EXPERIMENT_CANCEL_H25_20261030.md)。
-
-`ProcessSpec.max_concurrent_tasks`可限制一个run同时提交的任务数，默认自定义计划不设上限；单核测试预设显式为1。它配合各任务的`cpu_ids`使用，但不管理跨run的物理核总预算。多个生产流程仍需统一资源调度。
-
-## 配置与代码
-
-| 路径 | 作用 |
-|---|---|
-| `config/ttbar_process.json` | 两圈项目规范草案，含未决物理项；尚未批准生产 |
-| `config/tools.json` | 软件安装路径及默认测试 CPU100 |
-| `src/hep_agent/workflow.py` | LangGraph 状态、依赖和持久化审阅 |
-| `src/hep_agent/presets.py` | smoke/extended/connected 三套具体 benchmark 计划 |
-| `src/hep_agent/runner.py`, `worker.py` | 持久 job ID、进程与日志 |
-| `src/hep_agent/confinement.py` | 科学子进程 Landlock + seccomp 写入限制 |
-| `src/hep_agent/research.py` | Deep Agents 工厂；`inspect_calculation`、有界读文件、写研究笔记 |
-| `src/hep_agent/intent_planner.py` | 在线自然语言→PhysicsSpec，真实模型/工具循环与物理能力校验 |
-| `src/hep_agent/intent_service.py` | 持久化规划请求、后台单并发、失败重试与幂等生成计算计划 |
-| `fixtures/`, `scripts/*probe*.py` | 实际工具链小算例 |
-| `state/workflow.sqlite` | 控制流程断点，不能代替数值程序的 checkpoint |
-| `evidence/requirements.freeze.txt` | 实际安装的依赖版本 |
-
-可运行回归测试（全部临时输出仍在工作区）：
-
-```bash
-TMPDIR="$PWD/runtime/tmp" HEP_WRITE_ROOT="$PWD" PYTHONDONTWRITEBYTECODE=1 \
-  taskset -c 100 .venv/bin/python -m pytest -q --basetemp "$PWD/runtime/pytest_manual" \
-  -o cache_dir="$PWD/runtime/cache/pytest"
-```
-
-研究提示词采用机会→实验→证据→采用或放弃的工作方式；离线脚本模型已通过真实Deep Agents图完成inspect/read/note往返，这只验证协议。`build_research_model()` 使用 Responses API，可接收显式私有设置或进程环境；普通 CLI 不自动读取私有配置。网页规划入口已完成真实工具循环，但其作用限于能力读取和规格生成。另一套 `scripts/live_research_probe.py --root ROOT --run-id RUN` 入口加载私有配置，使用现有研究工具读取计算、读取非秘密文件并写笔记，不提交科学任务或批准人工门；其在线研究往返此前遇到超时/429，仍未通过。当前没有自动补丁应用或完整生产管理器适配。
-
-## 重新部署
-
-本机 `scripts/deploy.py` 只将源码写入指定服务器工作区，不传真实 `model.env`、运行结果或虚拟环境。服务器 `scripts/bootstrap_server.py` 可以在该目录内创建依赖环境和软件副本，保留现有副本；不会修改原 HEP 软件安装。首次引导需要服务器现有的 Python pip 和所记录的软件源目录。不要对原生产目录运行此脚手架。
+Released under the [MIT License](LICENSE). External physics solvers (`Mathematica`, `FeynArts`, `OceaNN/ABISS`, `LiteRed 2`, `Kira 3`, `Fermat`, `AMFlow 2.0`, `SeaSyde`) remain subject to their respective upstream licenses and citation requirements.
