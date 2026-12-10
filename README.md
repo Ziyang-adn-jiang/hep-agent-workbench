@@ -3,7 +3,7 @@
 **LoopAgent** (`hep-agent-workflow`) is an open-source, sandbox-confined agentic workflow framework for high-precision multi-loop Standard Model perturbative calculations with the Background-Field Method (BFM) and Complex-Mass Scheme (CMS).
 
 It couples a persistent, human-gated **LangGraph** state machine and Linux **Landlock + `libseccomp`** execution sandbox with an end-to-end six-stage multi-loop calculation pipeline (`ProcessCalculationSpec` v2) and a clean-room generated two-loop Standard Model (`SMbgfQCD_CMS_2Loop`).
-<img src="https://github.com/Ziyang-adn-jiang/hep-agent-workbench/main/blob/fig1_architecture.png" width="400px">
+<img src="https://raw.githubusercontent.com/Ziyang-adn-jiang/hep-agent-workbench/main/fig1_architecture.png" width="400">
 
 ---
 
