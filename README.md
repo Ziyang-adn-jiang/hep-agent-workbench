@@ -18,9 +18,9 @@ It couples a persistent, human-gated **LangGraph** state machine and Linux **Lan
 - **Six-Stage Multi-Loop Pipeline**:
   1. Model file generation, kinematics preparation, and process independent IR subtraction term construction (`ir_operator_2loop.py`).
   2. Extended one-loop evaluation, one-loop ward identities check, and two-loop BFM+CMS counterterms computation.
-  3. Diagram and Amplitude generation, integral families identification.
-  4. IBP reduction rules derivation and Integral decomposition to master integral.
-  5. Master-integral evaluation.
+  3. Diagram and Amplitude generation, integral families identification(with FeynArt and ABISS).
+  4. IBP reduction rules derivation and Integral decomposition to master integral(with Kira and FireFly).
+  5. Master-integral evaluation(with AMFlow).
   6. The verification of physical condition (including two-loop UV-IR pole cancellation, two-loop ward identities testing,...) .
 - **Strict Read-Only Source & Kernel-Level Confinement**: External HEP installations and repository files remain read-only; all mutable checkpoints, detached job locks, caches, and offline `$AllowInternet = False` Wolfram userbases reside strictly inside `$HEP_AGENT_ROOT`.
 
