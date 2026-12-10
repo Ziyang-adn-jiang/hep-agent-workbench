@@ -71,7 +71,7 @@ It couples a persistent, human-gated **LangGraph** state machine and Linux **Lan
 ### 1. Install Python Package
 
 ```bash
-git clone https://github.com/<repository>/LoopAgent.git
+git clone https://github.com/Ziyang-adn-jiang/hep-agent-workbench/tree/main/LoopAgent.git
 cd LoopAgent
 python3 -m venv .venv
 source .venv/bin/activate
